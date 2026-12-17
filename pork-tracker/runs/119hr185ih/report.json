@@ -1,0 +1,2023 @@
+{
+ "meta": {
+  "official_title": "To advance responsible policies.",
+  "legis_num": "H. R. 185",
+  "stage": "Introduced-in-House",
+  "short_titles": [
+   "Responsible Legislating Act"
+  ],
+  "word_count": 28059,
+  "parts": {
+   "(no title)": 10,
+   "Title I": 47,
+   "Title II": 225,
+   "Title III": 2441,
+   "Title IV": 20144,
+   "Title V": 1107,
+   "Title VI": 545,
+   "Title VII": 1160,
+   "Title VIII": 568,
+   "Title IX": 405,
+   "Title X": 179,
+   "Title XI": 124,
+   "Title XII": 287,
+   "Title XIII": 317,
+   "Title XIV": 63,
+   "Title XV": 227,
+   "Title XVI": 210
+  },
+  "title_vague": true,
+  "main_part": [
+   "Title IV",
+   72
+  ]
+ },
+ "units": [
+  {
+   "enum": "1",
+   "header": "Short title",
+   "path": "",
+   "own_text": "This Act may be cited as the [quoted text] .",
+   "cites": [],
+   "start_word": 0,
+   "words": 10,
+   "page": 1,
+   "flags": {
+    "position": 0
+   },
+   "in_title": "n/a",
+   "in_summary": "n/a",
+   "score": 0
+  },
+  {
+   "enum": "101",
+   "header": "Livestock mandatory reporting extension",
+   "path": "Title I",
+   "own_text": "(a)In generalSection 260 of the Agricultural Marketing Act of 1946 (7 U.S.C. 1636i) is amended by striking [quoted text] and inserting [quoted text] . (b)Conforming amendmentSection 942 of the Livestock Mandatory Reporting Act of 1999 (7 U.S.C. 1635 note; Public Law 106\u201378) is amended by striking [quoted text] and inserting [quoted text] .",
+   "cites": [
+    "usc/7/1636i",
+    "usc/7/1635",
+    "pl/106/78"
+   ],
+   "start_word": 10,
+   "words": 47,
+   "page": 2,
+   "flags": {
+    "amends/repeals other law": true,
+    "position": 0
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "201",
+   "header": "Education for separating members of the armed forces regarding registered apprenticeships",
+   "path": "Title II",
+   "own_text": "Section 1144(b)(1) of title 10, United States Code, is amended by inserting [quoted text] after [quoted text] .",
+   "cites": [],
+   "start_word": 57,
+   "words": 47,
+   "page": 2,
+   "flags": {
+    "amends/repeals other law": true,
+    "position": 0
+   },
+   "in_title": "No",
+   "in_summary": "Partly",
+   "score": 3
+  },
+  {
+   "enum": "202",
+   "header": "Websites regarding apprenticeship programs",
+   "path": "Title II",
+   "own_text": "(a)Website under the jurisdiction of secretary of laborThe Assistant Secretary of Labor for Veterans\u2019 Employment and Training, in coordination with the Secretary of Veterans Affairs, shall establish a user-friendly website (or update an existing website) that is available to the public on which veterans can find information about apprenticeship programs registered under the Act of August 16, 1937 (50 Stat. 664; commonly referred to as the [quoted text] ) and approved under chapters 30 through 36 of title 38, United States Code. Such information shall be searchable and sortable by occupation and location, and include, with regard to each such program, the following: (1)A description, including any cost to a veteran. (2)Contact information. (3)Whether the program has been endorsed by a veterans service organization or nonprofit organization that caters to veterans. (4)Whether the program prefers to hire veterans. (5)Each certification or degree an individual earns by completing the program. (b)Coordination with other websiteThe Assistant Secretary shall update all information regarding programs for veterans listed on apprenticeship.gov (or any successor website) to include the information specified under subsection (a).",
+   "cites": [],
+   "start_word": 104,
+   "words": 178,
+   "page": 2,
+   "flags": {
+    "new authority": true,
+    "position": 1
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "301",
+   "header": "Sense of congress",
+   "path": "Title III",
+   "own_text": "It is the sense of Congress that\u2014 (1)it is in the best national and homeland security interests of the United States for Federal agencies to retain the specialized knowledge and experience of individuals who suffer an injury or illness while serving in a covered position (as defined under the amendments made by this Act); and (2)Federal agencies should ensure, to the greatest extent possible, that an individual who can no longer carry out the duties of a covered position, and is reappointed to a position in the civil service that is not a covered position, is reappointed within the same Federal agency, in the same geographic location, and at a level of pay commensurate to the position which the individual held immediately prior to such injury or illness.",
+   "cites": [],
+   "start_word": 282,
+   "words": 128,
+   "page": 4,
+   "flags": {
+    "position": 1
+   },
+   "in_title": "n/a",
+   "in_summary": "n/a",
+   "score": 0
+  },
+  {
+   "enum": "302",
+   "header": "Retirement for certain employees",
+   "path": "Title III",
+   "own_text": "(a)CSRSSection 8336(c) of title 5, United States Code, is amended by adding at the end the following: [quoted text] (b)FERS (1)In generalSection 8412(d) of title 5, United States Code, is amended\u2014 (A)by redesignating paragraphs (1) and (2) as subparagraphs (A) and (B), respectively; (B)by inserting [quoted text] before [quoted text] ; and (C)by adding at the end the following: [quoted text] (2)Technical and conforming amendments (A)Chapter 84 of title 5, United States Code, is amended\u2014 (i)in section 8414(b)(3), by inserting [quoted text] after [quoted text] ; (ii)in section 8415\u2014 (I)in subsection (e), in the matter preceding paragraph (1), by inserting [quoted text] after [quoted text] ; and (II)in subsection (h)(2)(A), by striking [quoted text] and inserting [quoted text] ; (iii)in section 8421(a)(1), by inserting [quoted text] after [quoted text] ; (iv)in section 8421a(b)(4)(B)(ii), by inserting [quoted text] after [quoted text] ; (v)in section 8425, by inserting [quoted text] after [quoted text] each place it appears; and (vi)in section 8462(c)(3)(B)(ii), by inserting [quoted text] after [quoted text] . (B)Title VIII of the Foreign Service Act of 1980 (22 U.S.C. 4041 et seq.) is amended\u2014 (i)in section 805(d)(5) (22 U.S.C. 4045(d)(5)), by inserting [quoted text] after [quoted text] ; and (ii)in section 812(a)(2)(B) (22 U.S.C. 4052(a)(2)(B)), by inserting [quoted text] after [quoted text] . (c)CIA employeesSection 302 of the Central Intelligence Agency Retirement Act (50 U.S.C. 2152) is amended by adding at the end the following: [quoted text] (d)Foreign service retirement and disability systemSection 806(a)(6) of the Foreign Service Act of 1980 (22 U.S.C. 4046(a)(6)) is amended by adding at the end the following: [quoted text] (e)Implementation (1)Office of personnel managementNot later than 1 year after the date of enactment of this Act, the Director of the Office of Personnel Management shall promulgate regulations to carry out the amendments made by subsections (a) and (b). (2)CIA employeesThe Director of the Central Intelligence Agency shall promulgate regulations to carry out the amendment made by subsection (c). (3)Foreign service retirement and disability systemThe Secretary of State shall promulgate regulations to carry out the amendment made by subsection (d). (4)Agency certificationThe regulations promulgated to carry out the amendments made by this Act shall include a requirement that the head of the agency at which an affected employee or special agent (as the case may be) incurred the applicable illness or injury certifies that such illness or injury\u2014 (A)was incurred in the course of the employee\u2019s or special agent\u2019s duties; and (B)permanently precludes the employee or special agent from rendering useful and efficient service in the covered position but would not preclude the employee or special agent from continuing to serve in the Federal service. (5)Agency reappointmentThe regulations promulgated to carry out the amendments made by this Act shall ensure that, to the greatest extent possible, the head of each agency appoints affected employees or special agents to supervisory or administrative positions related to the activities of the former covered position of the employee or special agent. (6)Treatment of serviceThe regulations promulgated to carry out the amendments made by this Act shall ensure that the creditable service of an affected employee or special agent (as the case may be) that is not in a covered position pursuant to an election made under such amendments shall be treated as the same type of service as the covered position in which the employee or agent suffered the qualifying illness or injury. (f)Effective date; applicabilityThe amendments made by this Act\u2014 (1)shall take effect on the date of enactment of this Act; and (2)shall apply to an individual who suffers an illness or injury described in section 8336(c)(3)(A)(i)(II) or section 8412(d)(2)(A)(i)(II) of title 5, United States Code, as amended by this section, section 302(d)(1)(A)(ii) of the Central Intelligence Agency Retirement Act, as amended by this section, or section 806(a)(6)(D)(i)(I)(bb) of the Foreign Service Act of 1980, as amended by this section, on or after the date that is 2 years after the date of enactment of this Act.",
+   "cites": [
+    "usc-chapter/5/84",
+    "usc/22/4041",
+    "usc/22/4045",
+    "usc/22/4052",
+    "usc/50/2152",
+    "usc/22/4044",
+    "usc/22/4046"
+   ],
+   "start_word": 410,
+   "words": 2313,
+   "page": 4,
+   "flags": {
+    "amends/repeals other law": true,
+    "deadline": true,
+    "deadlines": [
+     "Not later than 1 year after the date of enactment of this Act"
+    ],
+    "position": 6
+   },
+   "in_title": "Yes",
+   "in_summary": "Partly",
+   "score": 0
+  },
+  {
+   "enum": "401",
+   "header": "Expanding automatic enrollment in retirement plans",
+   "path": "Title IV",
+   "own_text": "(a)In generalSubpart B of part I of subchapter D of chapter 1 of the Internal Revenue Code of 1986 is amended by inserting after section 414 the following new section: [quoted text] (b)Clerical amendmentThe table of sections for subpart B of part I of subchapter D of chapter 1 of such Code is amended by inserting after the item relating to section 414 the following new item: [quoted text] (c)Effective dateThe amendments made by this section shall apply to plan years beginning after December 31, 2025.",
+   "cites": [
+    "usc-chapter/26/1"
+   ],
+   "start_word": 2723,
+   "words": 769,
+   "page": 21,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "exemption/carve-out": true,
+    "deadlines": [
+     "before January 1, 2027",
+     "after December 31, 2025"
+    ],
+    "position": 11
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 2
+  },
+  {
+   "enum": "402",
+   "header": "Modification of credit for small employer pension plan startup costs",
+   "path": "Title IV",
+   "own_text": "(a)Increase in credit percentage for smaller employersSection 45E(e) of the Internal Revenue Code of 1986 is amended by adding at the end the following new paragraph: [quoted text] (b)Additional credit for employer contributions by certain small employersSection 45E of such Code, as amended by subsection (a), is amended by adding at the end the following new subsection: [quoted text] (c)Disallowance of deductionSection 45E(e)(2) of such Code is amended to read as follows: [quoted text] (d)Effective dateThe amendments made by this section shall apply to taxable years beginning after December 31, 2024.",
+   "cites": [
+    "usc/26/45E"
+   ],
+   "start_word": 3492,
+   "words": 532,
+   "page": 26,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "exemption/carve-out": true,
+    "dollar amounts": true,
+    "amounts": [
+     "$1,000"
+    ],
+    "deadlines": [
+     "after December 31, 2024"
+    ],
+    "position": 13
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 3
+  },
+  {
+   "enum": "403",
+   "header": "Promotion of saver\u2019s credit",
+   "path": "Title IV",
+   "own_text": "(a)In generalThe Secretary of the Treasury shall take such steps as the Secretary determines are necessary and appropriate to increase public awareness of the credit provided under section 25B of the Internal Revenue Code of 1986. (b)Report to congress (1)In generalNot later than 90 days after the date of the enactment of this Act, the Secretary shall provide a report to Congress to summarize the anticipated promotion efforts of the Treasury under subsection (a). (2)ContentsSuch report shall include\u2014 (A)a description of plans for\u2014 (i)the development and distribution of digital and print materials, including the distribution of such materials to States for participants in State facilitated retirement savings programs; and (ii)the translation of such materials into the 10 most commonly spoken languages in the United States after English (as determined by reference to the most recent American Community Survey of the Bureau of the Census); and (B)such other information as the Secretary determines is necessary",
+   "cites": [
+    "usc/26/25B"
+   ],
+   "start_word": 4024,
+   "words": 154,
+   "page": 30,
+   "flags": {
+    "deadline": true,
+    "deadlines": [
+     "Not later than 90 days after the date of the enactment of this Act"
+    ],
+    "position": 15
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "404",
+   "header": "Enhancement of saver\u2019s credit",
+   "path": "Title IV",
+   "own_text": "(a)50 percent credit rateSection 25B(a) of the Internal Revenue Code of 1986 is amended by striking [quoted text] and inserting [quoted text] . (b)Adjusted gross income phaseoutsSection 25B(b) of such Code is amended to read as follows: [quoted text] (c)Effective dateThe amendments made by this section shall apply to taxable years beginning after December 31, 2028.",
+   "cites": [
+    "usc/26/25B"
+   ],
+   "start_word": 4178,
+   "words": 351,
+   "page": 31,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "dollar amounts": true,
+    "amounts": [
+     "$48,000 (x2)",
+     "$35,000 (x2)",
+     "$500 (x2)"
+    ],
+    "deadlines": [
+     "after December 31, 2028"
+    ],
+    "position": 16
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 2
+  },
+  {
+   "enum": "405",
+   "header": "Enhancement of 403(b) plans",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 403(b)(7)(A) of the Internal Revenue Code of 1986 is amended by striking [quoted text] and inserting [quoted text] . (b)Conforming amendmentThe heading of paragraph (7) of section 403(b) of such Code is amended by striking [quoted text] . (c)Effective dateThe amendments made by this section shall apply to amounts invested after December 31, 2024.",
+   "cites": [
+    "usc/26/403"
+   ],
+   "start_word": 4529,
+   "words": 110,
+   "page": 33,
+   "flags": {
+    "amends/repeals other law": true,
+    "deadline": true,
+    "deadlines": [
+     "after December 31, 2024"
+    ],
+    "position": 16
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "406",
+   "header": "Increase in age for required beginning date for mandatory distributions",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 401(a)(9)(C)(i)(I) of the Internal Revenue Code of 1986 is amended by striking [quoted text] and inserting [quoted text] . (b)Spouse beneficiaries; special rule for ownersSubparagraphs (B)(iv)(I) and (C)(ii)(I) of section 401(a)(9) of such Code are each amended by striking [quoted text] and inserting [quoted text] . (c)Applicable ageSection 401(a)(9)(C) of such Code is amended by adding at the end the following new clause: [quoted text] (d)Conforming amendmentsThe last sentence of section 408(b) of such Code is amended by striking [quoted text] and inserting [quoted text] . (e)Effective dateThe amendments made by this section shall apply to distributions required to be made after December 31, 2024, with respect to individuals who attain age 72 after such date.",
+   "cites": [
+    "usc/26/401"
+   ],
+   "start_word": 4639,
+   "words": 203,
+   "page": 34,
+   "flags": {
+    "amends/repeals other law": true,
+    "deadline": true,
+    "deadlines": [
+     "after December 31, 2024",
+     "before January 1, 2032",
+     "after December 31, 2031",
+     "before January 1, 2035"
+    ],
+    "position": 17
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "407",
+   "header": "Indexing ira catch-up limit",
+   "path": "Title IV",
+   "own_text": "(a)In generalSubparagraph (C) of section 219(b)(5) of the Internal Revenue Code of 1986 is amended by adding at the end the following new clause: [quoted text] (b)Effective dateThe amendments made by this section shall apply to taxable years beginning after December 31, 2025.",
+   "cites": [
+    "usc/26/219"
+   ],
+   "start_word": 4842,
+   "words": 134,
+   "page": 35,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "dollar amounts": true,
+    "amounts": [
+     "$1,000",
+     "$100 (x2)"
+    ],
+    "deadlines": [
+     "after December 31, 2025"
+    ],
+    "position": 17
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 2
+  },
+  {
+   "enum": "408",
+   "header": "Higher catch-up limit to apply at age 62, 63, and 64",
+   "path": "Title IV",
+   "own_text": "(a)In general (1)Plans other than simple plansSection 414(v)(2)(B)(i) of the Internal Revenue Code of 1986 is amended by inserting the following before the period: [quoted text] . (2)Simple plansSection 414(v)(2)(B)(ii) of such Code is amended by inserting the following before the period: [quoted text] . (b)Cost-of-Living adjustmentsSubparagraph (C) of section 414(v)(2) of such Code is amended by adding at the end the following: [quoted text] . (c)Effective dateThe amendments made by this section shall apply to taxable years beginning after December 31, 2025.",
+   "cites": [
+    "usc/26/414"
+   ],
+   "start_word": 4976,
+   "words": 188,
+   "page": 36,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "exemption/carve-out": true,
+    "dollar amounts": true,
+    "amounts": [
+     "$10,000 (x2)",
+     "$5,000 (x2)"
+    ],
+    "deadlines": [
+     "after December 31, 2023",
+     "after December 31, 2025"
+    ],
+    "position": 18
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 3
+  },
+  {
+   "enum": "409",
+   "header": "Pooled employer plans modification",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 3(43)(B)(ii) of the Employee Retirement Income Security Act of 1974 (29 U.S.C. 1002(43)(B)(ii)) is amended to read as follows: [quoted text] (b)Effective dateThe amendments made by this section shall apply to plan years beginning after December 31, 2024.",
+   "cites": [
+    "usc/29/1002"
+   ],
+   "start_word": 5164,
+   "words": 74,
+   "page": 37,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "deadlines": [
+     "after December 31, 2024"
+    ],
+    "position": 19
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "410",
+   "header": "Multiple employer 403(b) plans",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 403(b) of the Internal Revenue Code of 1986 is amended by adding at the end the following new paragraph: [quoted text] (b)Annual registration for 403(b) multiple employer planSection 6057 of such Code is amended by redesignating subsection (g) as subsection (h) and by inserting after subsection (f) the following new subsection: [quoted text] (c)Annual information returns for 403(b) multiple employer planSection 6058 of such Code is amended by redesignating subsection (f) as subsection (g) and by inserting after subsection (e) the following new subsection: [quoted text] (d)Amendments to employee retirement income security act of 1974 (1)In generalSection 3(43)(A) of the Employee Retirement Income Security Act of 1974 is amended\u2014 (A)in clause (ii), by striking [quoted text] and inserting [quoted text] ; and (B)in the flush text at the end, by striking [quoted text] and inserting [quoted text] . (2)Conforming amendmentsSections 3(43)(B)(v)(II) and 3(44)(A)(i)(I) of the Employee Retirement Income Security Act of 1974 are each amended by striking [quoted text] and inserting [quoted text] . (e)Regulations relating to employer failure To meet multiple employer plan requirementsThe Secretary of the Treasury (or the Secretary\u2019s delegate) shall prescribe such regulations as may be necessary to clarify, in the case of plans to which section 403(b)(15) of the Internal Revenue Code of 1986 applies, the treatment of an employer departing such plan in connection with such employer\u2019s failure to meet multiple employer plan requirements. (f)Modification of model plan language, etc (1)Plan notificationsThe Secretary of the Treasury (or the Secretary\u2019s delegate) shall modify the model plan language published under section 413(e)(5) of the Internal Revenue Code of 1986 to include language that notifies participating employers described in section 501(c)(3), and which are exempt from tax under section 501(a), that the plan is subject to the Employee Retirement Income Security Act of 1974 and that such employer is a plan sponsor with respect to its employees participating in the multiple employer plan and, as such, has certain fiduciary duties with respect to the plan and to its employees. (2)Model plans for multiple employer 403(b) non-governmental plansFor plans to which section 403(b)(15)(A) of the Internal Revenue Code of 1986 applies (other than a plan maintained for its employees by a State, a political subdivision of a State, or an agency or instrumentality of any one or more of the foregoing), the Secretary of the Treasury shall publish model plan language similar to model plan language published under section 413(e)(5) of such Code. (3)Educational outreach to employers exempt from taxThe Secretary of the Treasury (or the Secretary\u2019s delegate) shall provide education and outreach to increase awareness to employers described in section 501(c)(3) of the Internal Revenue Code of 1986, and which are exempt from tax under section 501(a) of such Code, that multiple employer plans are subject to the Employee Retirement Income Security Act of 1974 and that such employer is a plan sponsor with respect to its employees participating in the multiple employer plan and, as such, has certain fiduciary duties with respect to the plan and to its employees. (g)No inference with respect to church plansRegarding any application of section 403(b) of the Internal Revenue Code of 1986 to an annuity contract purchased under a church plan (as defined in section 414(e) of such Code) maintained by more than 1 employer, or to any application of rules similar to section 413(e) of such Code to such a plan, no inference shall be made from section 403(b)(15)(A) of such Code (as added by this Act) not applying to such plans. (h)Effective date (1)In generalThe amendments made by this section shall apply to plan years beginning after December 31, 2024. (2)Rule of constructionNothing in the amendments made by subsection (a) shall be construed as limiting the authority of the Secretary of the Treasury or the Secretary\u2019s delegate (determined without regard to such amendment) to provide for the proper treatment of a failure to meet any requirement applicable under the Internal Revenue Code of 1986 with respect to one employer (and its employees) in the case of a plan to which section 403(b)(15) of the Internal Revenue Code of 1986 applies.",
+   "cites": [
+    "usc/26/403",
+    "usc/26/413",
+    "usc/26/501"
+   ],
+   "start_word": 5238,
+   "words": 1070,
+   "page": 38,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "exemption/carve-out": true,
+    "deadlines": [
+     "after December 31, 2024"
+    ],
+    "position": 21
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 2
+  },
+  {
+   "enum": "411",
+   "header": "Treatment of student loan payments as elective deferrals for purposes of matching contributions",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 401(m)(4)(A) of the Internal Revenue Code of 1986 is amended by striking [quoted text] at the end of clause (i), by striking the period at the end of clause (ii) and inserting [quoted text] , and by adding at the end the following new clause: [quoted text] (b)Qualified student loan paymentSection 401(m)(4) of such Code is amended by adding at the end the following new subparagraph: [quoted text] (c)Matching contributions for qualified student loan paymentsSection 401(m) of such Code is amended by redesignating paragraph (13) as paragraph (14), and by inserting after paragraph (12) the following new paragraph: [quoted text] (d)Simple retirement accountsSection 408(p)(2) of such Code is amended by adding at the end the following new subparagraph: [quoted text] (e)403(b) plansSection 403(b)(12)(A) of such Code is amended by adding at the end the following: [quoted text] . (f)457(b) plansSection 457(b) of such Code is amended by adding at the end the following: [quoted text] . (g)Regulatory authorityThe Secretary shall prescribe regulations for purposes of implementing the amendments made by this section, including regulations\u2014 (1)permitting a plan to make matching contributions for qualified student loan payments, as defined in sections 401(m)(4)(D) and 408(p)(2)(F) of the Internal Revenue Code of 1986, as added by this section, at a different frequency than matching contributions are otherwise made under the plan, provided that the frequency is not less than annually; (2)permitting employers to establish reasonable procedures to claim matching contributions for such qualified student loan payments under the plan, including an annual deadline (not earlier than 3 months after the close of each plan year) by which a claim must be made; and (3)promulgating model amendments which plans may adopt to implement matching contributions on such qualified student loan payments for purposes of sections 401(m), 408(p), 403(b), and 457(b) of the Internal Revenue Code of 1986. (h)Effective dateThe amendments made by this section shall apply to contributions made for plan years beginning after December 31, 2024.",
+   "cites": [
+    "usc/26/401"
+   ],
+   "start_word": 6308,
+   "words": 1213,
+   "page": 44,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "deadlines": [
+     "after December 31, 2024"
+    ],
+    "position": 25
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "412",
+   "header": "Application of credit for small employer pension plan startup costs to employers which join an existing plan",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 45E(d)(3)(A) of the Internal Revenue Code of 1986 is amended by striking [quoted text] and inserting [quoted text] . (b)Effective dateThe amendment made by this section shall take effect as if included in the enactment of section 104 of the Setting Every Community Up for Retirement Enhancement Act of 2019.",
+   "cites": [
+    "usc/26/45E"
+   ],
+   "start_word": 7521,
+   "words": 55,
+   "page": 53,
+   "flags": {
+    "amends/repeals other law": true,
+    "position": 27
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "413",
+   "header": "Military spouse retirement plan eligibility credit for small employers",
+   "path": "Title IV",
+   "own_text": "(a)In generalSubpart D of part IV of subchapter A of chapter 1 of the Internal Revenue Code of 1986 is amended by adding at the end the following new section: [quoted text] (b)Credit allowed as part of general business creditSection 38(b) of such Code is amended by striking [quoted text] at the end of paragraph (32), by striking the period at the end of paragraph (33) and inserting [quoted text] , and by adding at the end the following new paragraph: [quoted text] (c)Specified credit for purposes of certified professional employer organizationsSection 3511(d)(2) of such Code is amended by redesignating subparagraphs (F), (G), and (H) as subparagraphs (G), (H), and (I), respectively, and by inserting after subparagraph (E) the following new subparagraph: [quoted text] (d)Clerical amendmentThe table of sections for subpart D of part IV of subchapter A of chapter 1 of such Code is amended by adding at the end the following new item: [quoted text] (e)Effective dateThe amendments made by this section shall apply to taxable years beginning after the date of the enactment of this Act.",
+   "cites": [
+    "usc-chapter/26/1"
+   ],
+   "start_word": 7576,
+   "words": 721,
+   "page": 53,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "dollar amounts": true,
+    "amounts": [
+     "$250 (x2)"
+    ],
+    "deadlines": [
+     "not later than the date which is 2 months after the date on which such indi"
+    ],
+    "position": 28
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 2
+  },
+  {
+   "enum": "414",
+   "header": "Small immediate financial incentives for contributing to a plan",
+   "path": "Title IV",
+   "own_text": "(a)In generalSubparagraph (A) of section 401(k)(4) of the Internal Revenue Code of 1986 is amended by inserting [quoted text] after [quoted text] . (b)Section 403(b) plansSubparagraph (A) of section 403(b)(12) of such Code, as amended by the preceding provisions of this Act, is amended by adding at the end the following: [quoted text] . (c)Exemption from prohibited transaction rulesSubsection (d) of section 4975 of such Code is amended by striking [quoted text] at the end of paragraph (22), by striking the period at the end of paragraph (23) and inserting [quoted text] , and by adding at the end the following new paragraph: [quoted text] (d)Amendment of employee retirement income security act of 1974Subsection (b) of section 408 of the Employee Retirement Income Security Act of 1974 (29 U.S.C. 1108(b)) is amended by adding at the end the following new paragraph: [quoted text] (e)Effective dateThe amendments made by this section shall apply with respect to plan years beginning after the date of enactment of this Act.",
+   "cites": [
+    "usc/26/401",
+    "usc/29/1108",
+    "usc/26/403"
+   ],
+   "start_word": 8297,
+   "words": 231,
+   "page": 58,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "exemption/carve-out": true,
+    "position": 30
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 2
+  },
+  {
+   "enum": "415",
+   "header": "Safe harbor for corrections of employee elective deferral failures",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 414 of the Internal Revenue Code of 1986 is amended by adding at the end the following new subsection: [quoted text] (b)Effective dateThe amendment made by this section shall apply with respect to any errors with respect to which the date referred to in section 414(aa) (as added by this section) is after the date of enactment of this Act.",
+   "cites": [
+    "usc/26/414"
+   ],
+   "start_word": 8528,
+   "words": 251,
+   "page": 59,
+   "flags": {
+    "amends/repeals other law": true,
+    "position": 31
+   },
+   "in_title": "Yes",
+   "in_summary": "Partly",
+   "score": 0
+  },
+  {
+   "enum": "416",
+   "header": "Improving coverage for part-time workers",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 202 of the Employee Retirement Income Security Act of 1974 (29 U.S.C. 1052) is amended by adding at the end the following new subsection: [quoted text] (b)VestingSection 203(b) of the Employee Retirement Income Security Act of 1974 (29 U.S.C. 1053(a)) is amended by redesignating paragraph (4) as paragraph (5) and by inserting after paragraph (3) the following new paragraph: [quoted text] (c)Reduction in period service requirement for qualified cash and deferred arrangementsSection 401(k)(2)(D)(ii) of the Internal Revenue Code of 1986 is amended by striking [quoted text] and inserting [quoted text] . (d)Pre-2021 serviceSection 112(b) of the Setting Every Community Up for Retirement Enhancement Act of 2019 (26 U.S.C. 401 note) is amended by striking [quoted text] and inserting [quoted text] . (e)Effective dates (1)In generalExcept as provided in paragraph (2), the amendments made by this section shall apply to plan years beginning after December 31, 2024. (2)Subsection (d)The amendment made by subsection (d) shall take effect as if included in the enactment of section 112 of the Setting Every Community Up for Retirement Enhancement Act of 2019.",
+   "cites": [
+    "usc/29/1052",
+    "usc/26/401",
+    "usc/26/410",
+    "usc/26/416",
+    "usc/29/1053"
+   ],
+   "start_word": 8779,
+   "words": 630,
+   "page": 61,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "exemption/carve-out": true,
+    "deadlines": [
+     "before January 1, 2023",
+     "after December 31, 2024"
+    ],
+    "position": 32
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 2
+  },
+  {
+   "enum": "417",
+   "header": "Deferral of tax for certain sales of employer stock to employee stock ownership plan sponsored by s corporation",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 1042(c)(1)(A) of the Internal Revenue Code of 1986 is amended by striking [quoted text] and inserting [quoted text] . (b)10 percent limitation on application of gain on sale of s corporation stockSection 1042 of such Code is amended by adding at the end the following new subsection: [quoted text] (c)Effective dateThe amendments made by this section shall apply to sales after December 31, 2029.",
+   "cites": [
+    "usc/26/1042"
+   ],
+   "start_word": 9409,
+   "words": 178,
+   "page": 65,
+   "flags": {
+    "amends/repeals other law": true,
+    "deadline": true,
+    "deadlines": [
+     "after December 31, 2029"
+    ],
+    "position": 34
+   },
+   "in_title": "Yes",
+   "in_summary": "Partly",
+   "score": 0
+  },
+  {
+   "enum": "418",
+   "header": "Certain securities treated as publicly traded in case of employee stock ownership plans",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 401(a)(35) of the Internal Revenue Code of 1986 is amended by adding at the end the following new subparagraph: [quoted text] (b)Effective dateThe amendments made by this section shall apply to plan years beginning after December 31, 2029.",
+   "cites": [
+    "usc/26/401"
+   ],
+   "start_word": 9587,
+   "words": 392,
+   "page": 66,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "exemption/carve-out": true,
+    "dollar amounts": true,
+    "amounts": [
+     "$1,000,000"
+    ],
+    "deadlines": [
+     "after December 31, 2029"
+    ],
+    "named beneficiary": [
+     "Public Company"
+    ],
+    "position": 35
+   },
+   "in_title": "Yes",
+   "in_summary": "Partly",
+   "score": 5
+  },
+  {
+   "enum": "419",
+   "header": "Remove required minimum distribution barriers for life annuities",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 401(a)(9) of the Internal Revenue Code of 1986 is amended by adding at the end the following new subparagraph: [quoted text] (b)Effective dateThis section shall apply to calendar years ending after the date of the enactment of this Act.",
+   "cites": [
+    "usc/26/401"
+   ],
+   "start_word": 9979,
+   "words": 322,
+   "page": 69,
+   "flags": {
+    "amends/repeals other law": true,
+    "position": 36
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "420",
+   "header": "Qualifying longevity annuity contracts",
+   "path": "Title IV",
+   "own_text": "(a)In generalNot later than the date which is 1 year after the date of the enactment of this Act, the Secretary of the Treasury or the Secretary\u2019s delegate (hereafter in this section referred to as the [quoted text] ) shall amend the regulation issued by the Department of the Treasury relating to [quoted text] (79 Fed. Reg. 37633 (July 2, 2014)), as follows: (1)Repeal 25-percent premium limitThe Secretary shall amend Q&A\u201317(b)(3) of Treasury Regulation section 1.401(a)(9)\u20136 and Q&A\u201312(b)(3) of Treasury Regulation section 1.408\u20138 to eliminate the requirement that premiums for qualifying longevity annuity contracts be limited to a percentage of an individual\u2019s account balance, and to make such corresponding changes to the regulations and related forms as are necessary to reflect the elimination of this requirement. (2)Facilitate joint and survivor benefitsThe Secretary shall amend Q&A\u201317(c) of Treasury Regulation section 1.401(a)(9)\u20136, and make such corresponding changes to the regulations and related forms as are necessary, to provide that, in the case of a qualifying longevity annuity contract which was purchased with joint and survivor annuity benefits for the individual and the individual\u2019s spouse which were permissible under the regulations at the time the contract was originally purchased, a divorce occurring after the original purchase and before the annuity payments commence under the contract will not affect the permissibility of the joint and survivor annuity benefits or other benefits under the contract, or require any adjustment to the amount or duration of benefits payable under the contract, provided that any qualified domestic relations order (within the meaning of section 414(p) of the Internal Revenue Code of 1986) or, in the case of an arrangement not subject to section 414(p) of such Code or section 206(d) of the Employee Retirement Income Security Act of 1974 (29 U.S.C. 1056(d)), any divorce or separation instrument (as defined in subsection (b))\u2014 (A)provides that the former spouse is entitled to the survivor benefits under the contract; (B)does not modify the treatment of the former spouse as the beneficiary under the contract who is entitled to the survivor benefits; or (C)does not modify the treatment of the former spouse as the measuring life for the survivor benefits under the contract. (3)Permit short free look periodThe Secretary shall amend Q&A\u201317(a)(4) of Treasury Regulation section 1.401(a)(9)\u20136 to ensure that such Q&A does not preclude a contract from including a provision under which an employee may rescind the purchase of the contract within a period not exceeding 90 days from the date of purchase. (b)Divorce or separation instrumentFor purposes of subsection (a)(2), the term divorce or separation instrument means\u2014 (1)a decree of divorce or separate maintenance or a written instrument incident to such a decree, (2)a written separation agreement, or (3)a decree (not described in paragraph (1)) requiring a spouse to make payments for the support or maintenance of the other spouse. (c)Effective dates, enforcement, and interpretations (1)Effective dates (A)Paragraph (1) of subsection (a) shall be effective with respect to contracts purchased or received in an exchange on or after the date of the enactment of this Act. (B)Paragraphs (2) and (3) of subsection (a) shall be effective with respect to contracts purchased or received in an exchange on or after July 2, 2016. (2)Enforcement and interpretationsPrior to the date on which the Secretary issues final regulations pursuant to subsection (a)\u2014 (A)the Secretary (or delegate) shall administer and enforce the law in accordance with subsection (a) and the effective dates in paragraph (1) of this subsection; and (B)taxpayers may rely upon their reasonable good faith interpretations of subsection (a). (d)Regulatory successor provisionAny reference to a regulation under this section shall be treated as including a reference to any successor regulation thereto.",
+   "cites": [
+    "usc/26/414",
+    "usc/29/1056"
+   ],
+   "start_word": 10301,
+   "words": 609,
+   "page": 71,
+   "flags": {
+    "deadline": true,
+    "deadlines": [
+     "Not later than the date which is 1 year after the date of the enactment of",
+     "after July 2, 2016"
+    ],
+    "position": 38
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "421",
+   "header": "Insurance-dedicated exchange-traded funds",
+   "path": "Title IV",
+   "own_text": "(a)In generalNot later than the date which is 7 years after the date of the enactment of this Act, the Secretary of the Treasury (or the Secretary\u2019s delegate) shall amend the regulation issued by the Department of the Treasury relating to [quoted text] , 54 Fed. Reg. 8728 (March 2, 1989), and make any necessary corresponding amendments to other regulations, in order to facilitate the use of exchange-traded funds as investment options under variable contracts within the meaning of section 817(d) of the Internal Revenue Code of 1986, in accordance with subsections (b) and (c) of this section. (b)Designate certain authorized participants and market makers as eligible investorsThe Secretary of the Treasury (or the Secretary\u2019s delegate) shall amend Treasury Regulation section 1.817\u20135(f)(3) to provide that satisfaction of the requirements in Treasury Regulation section 1.817\u20135(f)(2)(i) with respect to an exchange-traded fund shall not be prevented by reason of beneficial interests in such a fund being held by 1 or more authorized participants or market makers. (c)Define relevant termsIn amending Treasury Regulation section 1.817\u20135(f)(3) in accordance with subsections (b) of this section, the Secretary of the Treasury (or the Secretary\u2019s delegate) shall provide definitions consistent with the following: (1)Exchange-traded fundThe term exchange-traded fund means a regulated investment company, partnership, or trust\u2014 (A)that is registered with the Securities and Exchange Commission as an open-end investment company or a unit investment trust; (B)the shares of which can be purchased or redeemed directly from the fund only by an authorized participant; and (C)the shares of which are traded throughout the day on a national stock exchange at market prices that may or may not be the same as the net asset value of the shares. (2)Authorized participantThe term authorized participant means a financial institution that is a member or participant of a clearing agency registered under section 17A(b) of the Securities Exchange Act of 1934 that enters into a contractual relationship with an exchange-traded fund pursuant to which the financial institution is permitted to purchase and redeem shares directly from the fund and to sell such shares to third parties, but only if the contractual arrangement or applicable law precludes the financial institution from\u2014 (A)purchasing the shares for its own investment purposes rather than for the exclusive purpose of creating and redeeming such shares on behalf of third parties; and (B)selling the shares to third parties who are not market makers or otherwise described in paragraphs (2) and (3) of Treasury Regulation section 1.817\u20135(f). (3)Market makerThe term market maker means a financial institution that is a registered broker or dealer under section 15(b) of the Securities Exchange Act of 1934 that maintains liquidity for an exchange-traded fund on a national stock exchange by being always ready to buy and sell shares of such fund on the market, but only if the financial institution is contractually or legally precluded from selling or buying such shares to or from persons who are not authorized participants or otherwise described in paragraphs (2) and (3) of Treasury Regulations section 1.817\u20135(f). (d)Effective dateSubsections (b) and (c) shall apply to segregated asset account investments made on or after the date that is 7 years after the date of the enactment of this Act.",
+   "cites": [
+    "usc/26/817"
+   ],
+   "start_word": 10910,
+   "words": 541,
+   "page": 75,
+   "flags": {
+    "deadline": true,
+    "deadlines": [
+     "Not later than the date which is 7 years after the date of the enactment of"
+    ],
+    "position": 40
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "422",
+   "header": "Recovery of retirement plan overpayments",
+   "path": "Title IV",
+   "own_text": "(a)Overpayments under ERISASection 206 of the Employee Retirement Income Security Act of 1974 (29 U.S.C. 1056) is amended by adding at the end the following new subsection: [quoted text] (b)Overpayments under internal revenue code of 1986 (1)Qualification requirementsSection 414 of the Internal Revenue Code of 1986, as amended by this preceding provisions of this Act, is amended by adding at the end the following new subsection: [quoted text] (2)RolloversSection 402(c) of such Code is amended by adding at the end the following new paragraph: [quoted text] (c)Effective dateThe amendments made by this section shall apply as of the date of the enactment of this Act. (d)Certain actions before date of enactmentPlans, fiduciaries, employers, and plan sponsors are entitled to rely on\u2014 (1)a good faith interpretation of then existing administrative guidance for inadvertent benefit overpayment recoupments and recoveries that commenced before the date of enactment of this Act, and (2)determinations made before the date of enactment of this Act by the responsible plan fiduciary, in the exercise of its fiduciary discretion, not to seek recoupment or recovery of all or part of an inadvertent benefit overpayment.In the case of a benefit overpayment that occurred prior to the date of enactment of this Act, any installment payments by the participant or beneficiary to the plan or any reduction in periodic benefit payments to the participant or beneficiary, which were made in recoupment of such overpayment and which commenced prior to such date, may continue after such date. Nothing in this subsection shall relieve a fiduciary from responsibility for an overpayment that resulted from a breach of its fiduciary duties.",
+   "cites": [
+    "usc/29/1056",
+    "usc/26/414"
+   ],
+   "start_word": 11451,
+   "words": 1786,
+   "page": 78,
+   "flags": {
+    "new authority": true,
+    "overrides other law": true,
+    "amends/repeals other law": true,
+    "exemption/carve-out": true,
+    "position": 44
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 4
+  },
+  {
+   "enum": "423",
+   "header": "Reduction in excise tax on certain accumulations in qualified retirement plans",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 4974(a) of the Internal Revenue Code of 1986 is amended by striking [quoted text] and inserting [quoted text] . (b)Reduction in excise tax on failures To take required minimum distributionsSection 4974 of such Code is amended by adding at the end the following new subsection: [quoted text] (c)Effective dateThe amendments made by this section shall apply to taxable years beginning after December 31, 2024.",
+   "cites": [
+    "usc/26/4974"
+   ],
+   "start_word": 13237,
+   "words": 224,
+   "page": 90,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "deadlines": [
+     "after December 31, 2024"
+    ],
+    "position": 48
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "424",
+   "header": "Performance benchmarks for asset allocation funds",
+   "path": "Title IV",
+   "own_text": "(a)In generalNot later than 1 year after the date of enactment of this Act, the Secretary of Labor shall provide that, in the case of a designated investment alternative that contains a mix of asset classes, the administrator of a plan may, but is not required to, use a benchmark that is a blend of different broad-based securities market indices if\u2014 (1)the blend is reasonably representative of the asset class holdings of the designated investment alternative; (2)for purposes of determining the blend\u2019s returns for 1-, 5-, and 10-calendar-year periods (or for the life of the alternative, if shorter), the blend is modified at least once per year to reflect changes in the asset class holdings of the designated investment alternative; (3)the blend is furnished to participants and beneficiaries in a manner that is reasonably designed to be understandable; and (4)each securities market index that is used for an associated asset class would separately satisfy the requirements of such regulation for such asset class. (b)StudyNot later than 3 years after the date of enactment of this Act, the Secretary of Labor shall deliver a report to the Committees on Finance and Health, Education, Labor, and Pensions of the Senate and the Committees on Ways and Means and Education and Labor of the House of Representatives regarding the utilization, effectiveness, and participants\u2019 understanding of the benchmarking requirements under this section.",
+   "cites": [],
+   "start_word": 13461,
+   "words": 228,
+   "page": 91,
+   "flags": {
+    "deadline": true,
+    "deadlines": [
+     "Not later than 1 year after the date of enactment of this Act",
+     "Not later than 3 years after the date of enactment of this Act"
+    ],
+    "position": 48
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "425",
+   "header": "Review and report to congress relating to reporting and disclosure requirements",
+   "path": "Title IV",
+   "own_text": "(a)StudyAs soon as practicable after the date of enactment of this Act, the Secretary of Labor, the Secretary of the Treasury, and the Director of the Pension Benefit Guaranty Corporation shall review the reporting and disclosure requirements as applicable to each such agency head, of\u2014 (1)the Employee Retirement Income Security Act of 1974 applicable to pension plans (as defined in section 3(2) of such Act (29 U.S.C. 1002(2)); and (2)the Internal Revenue Code of 1986 applicable to qualified retirement plans (as defined in section 4974(c) of such Code, without regard to paragraphs (4) and (5) of such section). (b)Report (1)In generalNot later than 2 years after the date of enactment of this Act, the Secretary of Labor, the Secretary of the Treasury, and the Director of the Pension Benefit Guaranty Corporation, jointly, and after consultation with a balanced group of participant and employer representatives, shall with respect to plans referenced in subsection (a) report on the effectiveness of the applicable reporting and disclosure requirements and make such recommendations as may be appropriate to the Committee on Education and Labor and the Committee on Ways and Means of the House of Representatives and the Committee on Health, Education, Labor, and Pensions and the Committee on Finance of the Senate to consolidate, simplify, standardize, and improve such requirements so as to simplify reporting for such plans and ensure that plans can furnish and participants and beneficiaries timely receive and better understand the information they need to monitor their plans, plan for retirement, and obtain the benefits they have earned. (2)Analysis of effectivenessTo assess the effectiveness of the applicable reporting and disclosure requirements, the report shall include an analysis, based on plan data, of how participants and beneficiaries are providing preferred contact information, the methods by which plan sponsors and plans are furnishing disclosures, and the rate at which participants and beneficiaries (grouped by key demographics) are receiving, accessing, understanding, and retaining disclosures. (3)Collection of informationThe agencies shall conduct appropriate surveys and data collection to obtain any needed information.",
+   "cites": [
+    "usc/29/1002"
+   ],
+   "start_word": 13689,
+   "words": 336,
+   "page": 93,
+   "flags": {
+    "deadline": true,
+    "deadlines": [
+     "Not later than 2 years after the date of enactment of this Act"
+    ],
+    "names": [
+     "Pension Benefit Guaranty Corporation"
+    ],
+    "position": 49
+   },
+   "in_title": "Yes",
+   "in_summary": "Yes",
+   "score": 0
+  },
+  {
+   "enum": "426",
+   "header": "Eliminating unnecessary plan requirements related to unenrolled participants",
+   "path": "Title IV",
+   "own_text": "(a)Amendment of employee retirement income security act of 1974 (1)In generalPart 1 of subtitle B of subchapter I of the Employee Retirement Income Security Act of 1974 is amended by redesignating section 111 as section 112 and by inserting after section 110 the following new section: [quoted text] (2)Clerical amendmentThe table of contents in section 1 of the Employee Retirement Income Security Act of 1974 is amended by striking the item relating to section 111 and by inserting after the item relating to section 110 the following new items: [quoted text] (b)Amendment of internal revenue code of 1986Section 414 of the Internal Revenue Code of 1986, as amended by the preceding provisions of this Act, is amended by adding at the end the following new subsection: [quoted text] (c)Effective dateThe amendments made by this section shall apply to plan years beginning after December 31, 2024.",
+   "cites": [
+    "usc/26/414"
+   ],
+   "start_word": 14025,
+   "words": 788,
+   "page": 95,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "deadlines": [
+     "after December 31, 2024"
+    ],
+    "position": 51
+   },
+   "in_title": "Yes",
+   "in_summary": "Partly",
+   "score": 0
+  },
+  {
+   "enum": "427",
+   "header": "Retirement savings lost and found",
+   "path": "Title IV",
+   "own_text": "(a)In general (1)Establishment of retirement savings lost and foundPart 5 of title I of the Employee Retirement Income Security Act of 1974 (29 U.S.C. 1341 et seq.) is amended by adding at the end the following: [quoted text] (3)Conforming amendmentThe table of contents for the Employee Retirement Income Security Act of 1974 (29 U.S.C. 1001 et seq.) is amended by inserting after the item relating to section 522 the following: [quoted text]",
+   "cites": [
+    "usc/29/1341",
+    "usc/26/6057",
+    "usc/29/1001"
+   ],
+   "start_word": 14813,
+   "words": 822,
+   "page": 100,
+   "flags": {
+    "new authority": true,
+    "deadline": true,
+    "amends/repeals other law": true,
+    "deadlines": [
+     "Not later than 2 years after the date of the enactment of this section"
+    ],
+    "names": [
+     "known as the Retirement Savings Lost"
+    ],
+    "position": 54
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 2
+  },
+  {
+   "enum": "428",
+   "header": "Updating dollar limit for mandatory distributions",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 203(e)(1) of the Employee Retirement Income Security Act of 1974 and sections 401(a)(31)(B)(ii) and 411(a)(11)(A) of the Internal Revenue Code of 1986 are each amended by striking [quoted text] and inserting [quoted text] . (b)Effective dateThe amendments made by this section shall apply to distributions made after December 31, 2024.",
+   "cites": [],
+   "start_word": 15635,
+   "words": 49,
+   "page": 105,
+   "flags": {
+    "amends/repeals other law": true,
+    "dollar amounts": true,
+    "amounts": [
+     "$5,000",
+     "$7,000"
+    ],
+    "deadline": true,
+    "deadlines": [
+     "after December 31, 2024"
+    ],
+    "position": 56
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 2
+  },
+  {
+   "enum": "429",
+   "header": "Expansion of employee plans compliance resolution system",
+   "path": "Title IV",
+   "own_text": "(a)In generalExcept as otherwise provided in the Internal Revenue Code of 1986 or regulations prescribed by the Secretary of the Treasury or the Secretary\u2019s delegate (referred to in this section as the [quoted text] ), any eligible inadvertent failure to comply with the rules applicable under section 401(a), 403(a), 403(b), 408(p), or 408(k) of such Code may be self-corrected under the Employee Plans Compliance Resolution System (as described in Revenue Procedure 2021\u201330, or any successor guidance, and hereafter in this section referred to as the [quoted text] ), except to the extent that such failure was identified by the Secretary prior to any actions which demonstrate a commitment to implement a self-correction. Revenue Procedure 2021\u201330 is deemed amended as of the date of the enactment of this Act to provide that the correction period under section 9.02 of such Revenue Procedure (or any successor guidance) for an eligible inadvertent failure, except as otherwise provided under such Code or in regulations prescribed by the Secretary, is indefinite and has no last day, other than with respect to failures identified by the Secretary prior to any self-correction as described in the preceding sentence. (b)Loan errorsIn the case of an eligible inadvertent failure relating to a loan from a plan to a participant\u2014 (1)such failure may be self-corrected under subsection (a) according to the rules of section 6.07 of Revenue Procedure 2021\u201330 (or any successor guidance), including the provisions related to whether a deemed distribution must be reported on Form 1099\u2013R; and (2)the Secretary of Labor shall treat any such failure which is so self-corrected under subsection (a) as meeting the requirements of the Voluntary Fiduciary Correction Program of the Department of Labor if, with respect to the violation of the fiduciary standards of the Employee Retirement Income Security Act of 1974, there is a similar loan error eligible for correction under EPCRS and the loan error is corrected in such manner. (c)EPCRS for IRASThe Secretary shall expand the EPCRS to allow custodians of individual retirement plans (as defined in section 7701(a)(37) of the Internal Revenue Code of 1986) to address eligible inadvertent failures with respect to an individual retirement plan (as so defined), including (but not limited to)\u2014 (1)waivers of the excise tax which would otherwise apply under section 4974 of the Internal Revenue Code of 1986; (2)under the self-correction component of the EPCRS, waivers of the 60-day deadline for a rollover where the deadline is missed for reasons beyond the reasonable control of the account owner; and (3)rules permitting a nonspouse beneficiary to return distributions to an inherited individual retirement plan described in section 408(d)(3)(C) of the Internal Revenue Code of 1986 in a case where, due to an inadvertent error by a service provider, the beneficiary had reason to believe that the distribution could be rolled over without inclusion in income of any part of the distributed amount. (d)Additional safe harborsThe Secretary shall expand the EPCRS to provide additional safe harbor means of correcting eligible inadvertent failures described in subsection (a), including safe harbor means of calculating the earnings which must be restored to a plan in cases where plan assets have been depleted by reason of an eligible inadvertent failure. (e)Eligible inadvertent failureFor purposes of this section\u2014 (1)In generalExcept as provided in paragraph (2), the term eligible inadvertent failure means a failure that occurs despite the existence of practices and procedures which\u2014 (A)satisfy the standards set forth in section 4.04 of Revenue Procedure 2021\u201330 (or any successor guidance); or (B)satisfy similar standards in the case of an individual retirement plan. (2)ExceptionThe term eligible inadvertent failure shall not include any failure which is egregious, relates to the diversion or misuse of plan assets, or is directly or indirectly related to an abusive tax avoidance transaction. (f)Application of certain requirements for correcting errorsThis section shall not apply to any failure unless the correction of such failure under this section is made in conformity with the general principles that apply to corrections of such failures under the Internal Revenue Code of 1986, including regulations or other guidance issued thereunder and including those principles and corrections set forth in Revenue Procedure 2021\u201330 (or any successor guidance).",
+   "cites": [
+    "usc/26/7701",
+    "usc/26/4974",
+    "usc/26/408"
+   ],
+   "start_word": 15684,
+   "words": 689,
+   "page": 105,
+   "flags": {
+    "exemption/carve-out": true,
+    "position": 57
+   },
+   "in_title": "Yes",
+   "in_summary": "Partly",
+   "score": 1
+  },
+  {
+   "enum": "430",
+   "header": "Eliminate the",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 457(b)(4) of the Internal Revenue Code of 1986 is amended to read as follows: [quoted text] (b)Effective dateThe amendment made by this section shall apply to taxable years beginning after the date of the enactment of this Act.",
+   "cites": [
+    "usc/26/457"
+   ],
+   "start_word": 16373,
+   "words": 107,
+   "page": 109,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "position": 59
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "431",
+   "header": "One-time election for qualified charitable distribution to split-interest entity; increase in qualified charitable distribution limitation",
+   "path": "Title IV",
+   "own_text": "(a)One-Time election for qualified charitable distribution to split-Interest entitySection 408(d)(8) of the Internal Revenue Code of 1986 is amended by adding at the end the following new subparagraph: [quoted text] (b)Inflation adjustmentSection 408(d)(8) of such Code, as amended by subsection (a), is amended by adding at the end the following new subparagraph: [quoted text] (c)Effective dateThe amendment made by this section shall apply to distributions made in taxable years ending after the date of the enactment of this Act.",
+   "cites": [
+    "usc/26/408"
+   ],
+   "start_word": 16480,
+   "words": 606,
+   "page": 110,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "dollar amounts": true,
+    "amounts": [
+     "$50,000",
+     "$1,000 (x2)"
+    ],
+    "deadlines": [
+     "not later than 1 year from the date of funding"
+    ],
+    "position": 60
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 2
+  },
+  {
+   "enum": "432",
+   "header": "Distributions to firefighters",
+   "path": "Title IV",
+   "own_text": "(a)In generalSubparagraph (A) of section 72(t)(10) of the Internal Revenue Code of 1986 is amended by striking [quoted text] and inserting [quoted text] . (b)Conforming amendmentThe heading of paragraph (10) of section 72(t) of such Code is amended by striking [quoted text] and inserting [quoted text] . (c)Effective dateThe amendments made by this section shall apply to distributions made after December 31, 2024.",
+   "cites": [
+    "usc/26/72"
+   ],
+   "start_word": 17086,
+   "words": 85,
+   "page": 115,
+   "flags": {
+    "amends/repeals other law": true,
+    "deadline": true,
+    "deadlines": [
+     "after December 31, 2024"
+    ],
+    "position": 61
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "433",
+   "header": "Exclusion of certain disability-related first responder retirement payments",
+   "path": "Title IV",
+   "own_text": "(a)In generalPart III of subchapter B of chapter 1 of the Internal Revenue Code of 1986 is amended by inserting after section 139B the following new section: [quoted text] (b)Clerical amendmentThe table of sections for part III of subchapter B of chapter 1 of such Code is amended by inserting after the item relating to section 139B the following new item: [quoted text] (c)Effective dateThe amendments made by this section shall apply to amounts received with respect to taxable years beginning after December 31, 2029.",
+   "cites": [
+    "usc-chapter/26/1"
+   ],
+   "start_word": 17171,
+   "words": 385,
+   "page": 116,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "deadlines": [
+     "after December 31, 2029"
+    ],
+    "position": 62
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "434",
+   "header": "Individual retirement plan statute of limitations for excise tax on excess contributions and certain accumulations",
+   "path": "Title IV",
+   "own_text": "Section 6501(l) of the Internal Revenue Code of 1986 is amended by adding at the end the following new paragraph: [quoted text]",
+   "cites": [
+    "usc/26/6501"
+   ],
+   "start_word": 17556,
+   "words": 189,
+   "page": 118,
+   "flags": {
+    "amends/repeals other law": true,
+    "position": 63
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "435",
+   "header": "Requirement to provide paper statements in certain cases",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 105(a)(2) of the Employee Retirement Income Security Act of 1974 (29 U.S.C. 1025(a)(2)) is amended\u2014 (1)in subparagraph (A)(iv), by inserting [quoted text] before [quoted text] ; and (2)by adding at the end the following: [quoted text] (b)Implementation (1)In generalThe Secretary of Labor shall, not later than December 31, 2024, update section 2520.104b\u20131(c) of title 29, Code of Federal Regulations, to provide that a plan may furnish the statements referred to in subparagraph (E) of section 105(a)(2) by electronic delivery only if, in addition to meeting the other requirements under the regulations\u2014 (A)such plan furnishes each participant or beneficiary, including participants described in subparagraph (B), a one-time initial notice on paper in written form, prior to the electronic delivery of any pension benefit statement, of their right to request that all documents required to be disclosed under title I of the Employee Retirement Income Security Act of 1974 be furnished on paper in written form; and (B)such plan furnishes each participant who is separated from service with at least 1 pension benefit statement on paper in written form for each calendar year, unless, on election of the participant, the participant receives such statements electronically. (2)Other guidanceIn implementing the amendment made by subsection (a) with respect to a plan that discloses required documents or statements electronically, in accordance with applicable guidance governing electronic disclosure by the Department of Labor (with the exception of section 2520.104b\u20131(c) of title 29, Code of Federal Regulations), the Secretary of Labor shall, not later than December 31, 2024, update such guidance to the extent necessary to ensure that\u2014 (A)a participant or beneficiary under such a plan is permitted the opportunity to request that any disclosure required to be delivered on paper under applicable guidance by the Department of Labor shall be furnished by electronic delivery; (B)each paper statement furnished under such a plan pursuant to the amendment shall include\u2014 (i)an explanation of how to request that all such statements, and any other document required to be disclosed under title I of the Employee Retirement Income Security Act of 1974, be furnished by electronic delivery; and (ii)contact information for the plan sponsor, including a telephone number; (C)the plan may not charge any fee to a participant or beneficiary for the delivery of any paper statements; (D)each paper pension benefit statement shall identify each plan document required to be disclosed and shall include information about how a participant or beneficiary may access each such document; (E)each document required to be disclosed that is furnished by electronic delivery under such a plan shall include an explanation of how to request that all such documents be furnished on paper in written form; and (F)a plan is permitted to furnish a duplicate electronic statement in any case in which the plan furnishes a paper pension benefit statement. (c)Effective dateThe amendment made by subsection (a) shall apply with respect to plan years beginning after December 31, 2025.",
+   "cites": [
+    "usc/29/1025"
+   ],
+   "start_word": 17745,
+   "words": 620,
+   "page": 119,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "deadlines": [
+     "not later than December 31",
+     "after December 31, 2025"
+    ],
+    "position": 64
+   },
+   "in_title": "Yes",
+   "in_summary": "Partly",
+   "score": 0
+  },
+  {
+   "enum": "436",
+   "header": "Separate application of top heavy rules to defined contribution plans covering excludible employees",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 416(c)(2) of the Internal Revenue Code of 1986 is amended by adding at the end the following: [quoted text] (b)Effective dateThe amendment made by subsection (a) shall apply to plan years beginning after the date of the enactment of this Act.",
+   "cites": [
+    "usc/26/416"
+   ],
+   "start_word": 18365,
+   "words": 114,
+   "page": 124,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "position": 66
+   },
+   "in_title": "Yes",
+   "in_summary": "Partly",
+   "score": 0
+  },
+  {
+   "enum": "437",
+   "header": "Repayment of qualified birth or adoption distribution limited to 3 years",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 72(t)(2)(H)(v)(I) of the Internal Revenue Code of 1986 is amended by striking [quoted text] and inserting [quoted text] . (b)Effective dateThe amendment made by this section shall take effect as if included in the enactment of section 113 of the Setting Every Community Up for Retirement Enhancement Act of 2019.",
+   "cites": [
+    "usc/26/72"
+   ],
+   "start_word": 18479,
+   "words": 71,
+   "page": 124,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "position": 66
+   },
+   "in_title": "Yes",
+   "in_summary": "Partly",
+   "score": 0
+  },
+  {
+   "enum": "438",
+   "header": "Employer may rely on employee certifying that deemed hardship distribution conditions are met",
+   "path": "Title IV",
+   "own_text": "(a)Cash or deferred arrangementsSection 401(k)(14) of the Internal Revenue Code of 1986 is amended by adding at the end the following new subparagraph: [quoted text] (b)403(b) plans (1)Custodial accountsSection 403(b)(7) of such Code is amended by adding at the end the following new subparagraph: [quoted text] (2)Annuity contractsSection 403(b)(11) of such Code is amended by adding at the end the following: [quoted text] . (c)457(b) planSection 457(d) of such Code is amended by adding at the end the following new paragraph: [quoted text] (d)Effective dateThe amendments made by this section shall apply to plan years beginning after December 31, 2024.",
+   "cites": [
+    "usc/26/401"
+   ],
+   "start_word": 18550,
+   "words": 398,
+   "page": 125,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "deadlines": [
+     "after December 31, 2024"
+    ],
+    "position": 67
+   },
+   "in_title": "Yes",
+   "in_summary": "Partly",
+   "score": 0
+  },
+  {
+   "enum": "439",
+   "header": "Penalty-free withdrawals from retirement plans for individuals in case of domestic abuse",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 72(t)(2) of the Internal Revenue Code of 1986 is amended by adding at the end the following new subparagraph: [quoted text] (b)Effective dateThe amendments made by this section shall apply to distributions made after the date of the enactment of this Act.",
+   "cites": [
+    "usc/26/72"
+   ],
+   "start_word": 18948,
+   "words": 813,
+   "page": 127,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "exemption/carve-out": true,
+    "dollar amounts": true,
+    "amounts": [
+     "$10,000"
+    ],
+    "position": 69
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 3
+  },
+  {
+   "enum": "440",
+   "header": "Reform of family attribution rules",
+   "path": "Title IV",
+   "own_text": "(a)Controlled groupsSection 414(b) of the Internal Revenue Code of 1986 is amended\u2014 (1)by striking [quoted text] and inserting the following: [quoted text] (2)by adding at the end the following new paragraphs: [quoted text] (b)Affiliated service groupsSection 414(m)(6)(B) of such Code is amended\u2014 (1)by striking [quoted text] and inserting the following: [quoted text] (2)by adding at the end the following new clauses: [quoted text] (c)Effective dateThe amendments made by this section shall apply to plan years beginning on or after the date of the enactment of this Act.",
+   "cites": [
+    "usc/26/414"
+   ],
+   "start_word": 19761,
+   "words": 458,
+   "page": 134,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "position": 71
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "441",
+   "header": "Amendments to increase benefit accruals under plan for previous plan year allowed until employer tax return due date",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 401(b) of the Internal Revenue Code of 1986 is amended by adding at the end the following new paragraph: [quoted text] (b)Effective dateThe amendments made by this section shall apply to plan years beginning after December 31, 2025.",
+   "cites": [
+    "usc/26/401"
+   ],
+   "start_word": 20219,
+   "words": 158,
+   "page": 138,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "deadlines": [
+     "after December 31, 2025"
+    ],
+    "position": 72
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "442",
+   "header": "Retroactive first year elective deferrals for sole proprietors",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 401(b)(2) of the Internal Revenue Code of 1986 is amended by adding at the end the following: [quoted text] . (b)Effective dateThe amendment made by this section shall apply to plan years beginning after the date of the enactment of this Act.",
+   "cites": [
+    "usc/26/401"
+   ],
+   "start_word": 20377,
+   "words": 143,
+   "page": 139,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "position": 73
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "443",
+   "header": "Limiting cessation of ira treatment to portion of account involved in a prohibited transaction",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 408(e)(2)(A) of the Internal Revenue Code of 1986 is amended by striking [quoted text] and inserting the following: [quoted text] . (b)Conforming amendments (1)Section 408(e)(2)(B) of such Code is amended to read as follows: [quoted text] (A)by striking [quoted text] and all that follows through [quoted text] and inserting the following: [quoted text] ; and (B)by striking [quoted text] and inserting [quoted text] . (2)Section 4975(c)(3) of such Code is amended by striking [quoted text] and all that follows and inserting the following: [quoted text] . (c)Effective dateThe amendments made by this section shall apply to taxable years beginning after the date of the enactment of this Act.",
+   "cites": [
+    "usc/26/408"
+   ],
+   "start_word": 20520,
+   "words": 260,
+   "page": 140,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "position": 74
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "444",
+   "header": "Review of pension risk transfer interpretive bulletin",
+   "path": "Title IV",
+   "own_text": "Not later than 1 year after the date of enactment of this Act, the Secretary of Labor shall\u2014 (1)review section 2509.95\u20131 of title 29, Code of Federal Regulations (relating to the fiduciary standards under the Employee Retirement Income Security Act of 1974 when selecting an annuity provider for a defined benefit pension plan) to determine whether amendments to such section are warranted; and (2)report to Congress on the findings of such review, including an assessment of any risk to participants.",
+   "cites": [],
+   "start_word": 20780,
+   "words": 80,
+   "page": 141,
+   "flags": {
+    "deadline": true,
+    "deadlines": [
+     "Not later than 1 year after the date of enactment of this Act"
+    ],
+    "position": 74
+   },
+   "in_title": "Yes",
+   "in_summary": "Partly",
+   "score": 0
+  },
+  {
+   "enum": "445",
+   "header": "Amendments relating to setting every community up for retirement enhancement act of 2019",
+   "path": "Title IV",
+   "own_text": "(a)Technical amendments (1)Amendments relating to section 103 (A)Section 401(k)(12)(G) of the Internal Revenue Code of 1986 is amended by striking [quoted text] and inserting [quoted text] . (B)Section 401(k)(13)(D)(iv) of such Code is amended by striking [quoted text] and inserting [quoted text] . (C)Section 401(m)(12) of such Code is amended by striking [quoted text] at the end of subparagraph (A), by redesignating subparagraph (B) as subparagraph (C), and by inserting after subparagraph (A) (as so amended) the following new subparagraph: [quoted text] (2)Amendment relating to section 112Section 401(k)(15)(B)(i)(II) of such Code is amended by striking [quoted text] and inserting [quoted text] . (3)Amendment relating to section 114Section 401(a)(9)(C)(iii) of such Code is amended by striking [quoted text] and inserting [quoted text] . (4)Amendment relating to section 116Section 4973(b) of such Code is amended by adding at the end of the flush matter the following: [quoted text] . (5)Effective dateThe amendments made by this subsection shall take effect as if included in the section of the Setting Every Community Up for Retirement Enhancement Act of 2019 to which the amendment relates. (b)Clerical amendments (1)Section 408(o)(5)(A) of such Code is amended by striking [quoted text] and inserting [quoted text] . (2)Section 72(t)(2)(H)(vi)(IV) of such Code is amended by striking [quoted text] and inserting [quoted text] .",
+   "cites": [
+    "usc/26/401"
+   ],
+   "start_word": 20860,
+   "words": 278,
+   "page": 142,
+   "flags": {
+    "amends/repeals other law": true,
+    "position": 75
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "446",
+   "header": "Provisions relating to plan amendments",
+   "path": "Title IV",
+   "own_text": "(a)In generalIf this section applies to any retirement plan or contract amendment\u2014 (1)such retirement plan or contract shall be treated as being operated in accordance with the terms of the plan during the period described in subsection (b)(2)(A); and (2)except as provided by the Secretary of the Treasury (or the Secretary\u2019s delegate), such retirement plan shall not fail to meet the requirements of section 411(d)(6) of the Internal Revenue Code of 1986 and section 204(g) of the Employee Retirement Income Security Act of 1974 by reason of such amendment. (b)Amendments to which section applies (1)In generalThis section shall apply to any amendment to any retirement plan or annuity contract which is made\u2014 (A)pursuant to any amendment made by this Act or pursuant to any regulation issued by the Secretary of the Treasury or the Secretary of Labor (or a delegate of either such Secretary) under this Act; and (B)on or before the last day of the first plan year beginning on or after January 1, 2026, or such later date as the Secretary of the Treasury may prescribe.In the case of a governmental plan (as defined in section 414(d) of the Internal Revenue Code of 1986), or an applicable collectively bargained plan, this paragraph shall be applied by substituting [quoted text] for [quoted text] . For purposes of the preceding sentence, the term applicable collectively bargained plan means a plan maintained pursuant to 1 or more collective bargaining agreements between employee representatives and 1 or more employers ratified before the date of enactment of this Act. (2)ConditionsThis section shall not apply to any amendment unless\u2014 (A)during the period\u2014 (i)beginning on the date the legislative or regulatory amendment described in paragraph (1)(A) takes effect (or in the case of a plan or contract amendment not required by such legislative or regulatory amendment, the effective date specified by the plan); and (ii)ending on the date described in paragraph (1)(B) (as modified by the second sentence of paragraph (1)) (or, if earlier, the date the plan or contract amendment is adopted),the plan or contract is operated as if such plan or contract amendment were in effect; and (B)such plan or contract amendment applies retroactively for such period. (c)Coordination with other provisions relating to plan amendments (1)Secure actSection 601(b)(1) of the Setting Every Community Up for Retirement Enhancement Act of 2019 is amended\u2014 (A)by striking [quoted text] in subparagraph (B) and inserting [quoted text] , and (B)by striking [quoted text] in the flush matter at the end and inserting [quoted text] . (2)Cares act (A)Special rules for use of retirement fundsSection 2202(c)(2)(A) of the CARES Act is amended by striking [quoted text] in clause (ii) and inserting [quoted text] . (B)Temporary waiver of required minimum distributions rules for certain retirement plans and accountsSection 2203(c)(2)(B)(i) of the CARES Act is amended\u2014 (i)by striking [quoted text] in subclause (II) and inserting [quoted text] , and (ii)by striking [quoted text] in the flush matter at the end and inserting [quoted text] . (C)Taxpayer certainty and disaster tax relief act of 2020Section 302(d)(2)(A) of the Taxpayer Certainty and Disaster Tax Relief Act of 2020 is amended by striking [quoted text] in clause (ii) and inserting [quoted text] .",
+   "cites": [
+    "usc/26/411",
+    "usc/26/414"
+   ],
+   "start_word": 21138,
+   "words": 537,
+   "page": 144,
+   "flags": {
+    "new authority": true,
+    "deadline": true,
+    "amends/repeals other law": true,
+    "exemption/carve-out": true,
+    "deadlines": [
+     "after January 1, 2026"
+    ],
+    "position": 76
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 3
+  },
+  {
+   "enum": "447",
+   "header": "Simple and sep roth iras",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 408A of the Internal Revenue Code of 1986 is amended by striking subsection (f). (b)Rules relating to simplified employee pensions (1)ContributionsSection 402(h)(1) of such Code is amended by striking [quoted text] at the end of subparagraph (A), by striking the period at the end of subparagraph (B) and inserting [quoted text] , and by adding at the end the following new subparagraph: [quoted text] (2)DistributionsSection 402(h)(3) of such Code is amended by inserting [quoted text] before the period at the end. (3)Election requiredSection 408(k) of such Code is amended by redesignating paragraphs (7), (8), and (9) as paragraphs (8), (9), and (10), respectively, and by inserting the after paragraph (6) the following new paragraph: [quoted text] (c)Rules relating to simple retirement accounts (1)Election requiredSection 408(p) of such Code is amended by adding at the end the following new paragraph: [quoted text] (2)RolloversSection 408A(e) of such Code is amended by adding at the end the following new paragraph: [quoted text] (d)Coordination with roth contribution limitationSection 408A(c) of such Code is amended by adding at the end the following new paragraph: [quoted text] (e)Conforming amendmentSection 408A(d)(2)(B) of such Code is amended by inserting [quoted text] after [quoted text] . (f)Effective dateThe amendments made by this section shall apply to taxable years beginning after December 31, 2024.",
+   "cites": [
+    "usc/26/408A"
+   ],
+   "start_word": 21675,
+   "words": 599,
+   "page": 148,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "deadlines": [
+     "after December 31, 2024"
+    ],
+    "position": 78
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "448",
+   "header": "Hardship withdrawal rules for 403(b) plans",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 403(b) of the Internal Revenue Code of 1986, as amended by the preceding provisions of this Act, is amended by adding at the end the following new paragraph: [quoted text] (b)Conforming amendments (1)Section 403(b)(7)(A)(i)(V) of such Code is amended by striking [quoted text] and inserting [quoted text] . (2)Paragraph (11) of section 403(b) of such Code, as amended by the preceding provisions of this Act, is amended\u2014 (A)by striking [quoted text] in subparagraph (B) and inserting [quoted text] , and (B)by striking the penultimate sentence. (c)Effective dateThe amendments made by this section shall apply to plan years beginning after December 31, 2024.",
+   "cites": [
+    "usc/26/403"
+   ],
+   "start_word": 22274,
+   "words": 228,
+   "page": 151,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "deadlines": [
+     "after December 31, 2024"
+    ],
+    "position": 80
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "449",
+   "header": "Elective deferrals generally limited to regular contribution limit",
+   "path": "Title IV",
+   "own_text": "(a)Applicable employer plansSection 414(v)(1) of the Internal Revenue Code of 1986 is amended by adding at the end the following: [quoted text] . (b)Conforming amendments (1)Section 402(g)(1) of such Code is amended by striking subparagraph (C). (2)Section 457(e)(18)(A)(ii) of such Code is amended by inserting [quoted text] before [quoted text] . (c)Effective dateThe amendments made by this section shall apply to taxable years beginning after December 31, 2024.",
+   "cites": [
+    "usc/26/414"
+   ],
+   "start_word": 22502,
+   "words": 109,
+   "page": 153,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "deadlines": [
+     "after December 31, 2024"
+    ],
+    "position": 80
+   },
+   "in_title": "Yes",
+   "in_summary": "Partly",
+   "score": 0
+  },
+  {
+   "enum": "450",
+   "header": "Optional treatment of employer matching contributions as roth contributions",
+   "path": "Title IV",
+   "own_text": "(a)In generalSection 402A(a) of the Internal Revenue Code of 1986 is amended by redesignating paragraph (2) as paragraph (3), by striking [quoted text] at the end of paragraph (1), and by inserting after paragraph (1) the following new paragraph: [quoted text] (b)Matching included in qualified roth contribution programSection 402A(b)(1) of such Code is amended\u2014 (1)by inserting [quoted text] after [quoted text] , and (2)by inserting [quoted text] after [quoted text] . (c)Designated roth matching contributionsSection 402A(c)(1) of such Code is amended by inserting [quoted text] after [quoted text] . (d)Matching contribution definedSection 402A(e) of such Code is amended by adding at the end the following: [quoted text] (e)Effective dateThe amendments made by this section shall apply to contributions made after the date of the enactment of this Act.",
+   "cites": [
+    "usc/26/402A"
+   ],
+   "start_word": 22611,
+   "words": 256,
+   "page": 154,
+   "flags": {
+    "amends/repeals other law": true,
+    "exemption/carve-out": true,
+    "position": 81
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 2
+  },
+  {
+   "enum": "501",
+   "header": "Boots to business program",
+   "path": "Title V",
+   "own_text": "Section 32 of the Small Business Act (15 U.S.C. 657b) is amended by adding at the end the following: [quoted text]",
+   "cites": [
+    "usc/15/657b",
+    "usc/10/1071"
+   ],
+   "start_word": 22867,
+   "words": 1107,
+   "page": 156,
+   "flags": {
+    "deadline": true,
+    "amends/repeals other law": true,
+    "deadlines": [
+     "Not later than 30 days before the deadline for submitting applications for",
+     "Not later than 180 days after the date of enactment of this subsection"
+    ],
+    "names": [
+     "known as the Boots"
+    ],
+    "position": 83
+   },
+   "in_title": "Partly",
+   "in_summary": "No",
+   "score": 2
+  },
+  {
+   "enum": "601",
+   "header": "Increased punishment for human trafficking in school zones",
+   "path": "Title VI",
+   "own_text": "Section 1591 of title 18, United States Code, is amended\u2014 (1)by redesignating subsection (e) as subsection (f); and (2)by inserting after subsection (d) the following: [quoted text]",
+   "cites": [
+    "usc/20/1001"
+   ],
+   "start_word": 23974,
+   "words": 195,
+   "page": 165,
+   "flags": {
+    "amends/repeals other law": true,
+    "penalty": true,
+    "position": 86
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "602",
+   "header": "Increased punishment for coercion and enticement in school zones",
+   "path": "Title VI",
+   "own_text": "Section 2422 of title 18, United States Code, is amended\u2014 (1)in subsection (b), by striking [quoted text] and inserting [quoted text] ; and (2)by adding at the end the following: [quoted text]",
+   "cites": [
+    "usc/20/1001"
+   ],
+   "start_word": 24169,
+   "words": 350,
+   "page": 166,
+   "flags": {
+    "amends/repeals other law": true,
+    "penalty": true,
+    "position": 87
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "701",
+   "header": "Establishment of commission",
+   "path": "Title VII",
+   "own_text": "(a)In generalThere is established the Commission to Study the Potential Creation of a National Museum of Asian Pacific American History and Culture (hereafter in this Act referred to as the [quoted text] ). (b)MembershipThe Commission shall be composed of 8 members, of whom\u2014 (1)2 members shall be appointed by the majority leader of the Senate; (2)2 members shall be appointed by the Speaker of the House of Representatives; (3)2 members shall be appointed by the minority leader of the Senate; and (4)2 members shall be appointed by the minority leader of the House of Representatives. (c)QualificationsMembers of the Commission shall be appointed to the Commission from among individuals, or representatives of institutions or entities, who possess\u2014 (1) (A)a demonstrated commitment to the research, study, or promotion of Asian Pacific American history, art, political or economic status, or culture; and (B) (i)expertise in museum administration; (ii)expertise in fundraising for nonprofit or cultural institutions; (iii)experience in the study and teaching of Asian Pacific American history; (iv)experience in studying the issue of the representation of Asian Pacific Americans in art, life, history, and culture at the Smithsonian Institution; or (v)extensive experience in public or elected service; (2)experience in the administration of, or the planning for, the establishment of, museums; or (3)experience in the planning, design, or construction of museum facilities. (d)Deadline for initial appointmentThe initial members of the Commission shall be appointed not later than the date that is 90 days after the date of enactment of this Act. (e)VacanciesA vacancy in the Commission\u2014 (1)shall not affect the powers of the Commission; and (2)shall be filled in the same manner as the original appointment was made. (f)ChairpersonThe Commission shall, by majority vote of all of the members, select 1 member of the Commission to serve as the Chairperson of the Commission. (g)ProhibitionNo employee of the Federal Government may serve as a member of the Commission.",
+   "cites": [],
+   "start_word": 24519,
+   "words": 310,
+   "page": 168,
+   "flags": {
+    "deadline": true,
+    "deadlines": [
+     "not later than the date that is 90 days after the date of enactment of this"
+    ],
+    "names": [
+     "National Museum"
+    ],
+    "position": 88
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "702",
+   "header": "Duties of the commission",
+   "path": "Title VII",
+   "own_text": "(a)Reports (1)Plan of actionThe Commission shall submit to the President and Congress a report containing the recommendations of the Commission with respect to a plan of action regarding the feasibility of establishing and maintaining a National Museum of Asian Pacific American History and Culture in Washington, DC, and its environs (hereafter in this Act referred to as the [quoted text] ). (2)Report on issuesThe Commission shall submit to the President and Congress a report that addresses the following issues: (A)The availability and cost of collections to be acquired and housed in the Museum. (B)The impact of the Museum on existing Asian Pacific American history-related museums. (C)In consultation with the Smithsonian Institution, develop criteria for evaluating possible locations for the Museum in Washington, DC, and its environs. (D)The feasibility of the Museum becoming part of the Smithsonian Institution, taking into account the Museum\u2019s potential impact on the Smithsonian\u2019s existing facilities maintenance backlog, collections storage needs, and identified construction or renovation costs for new or existing museums. (E)The governance and organizational structure from which the Museum should operate. (F)Best practices for engaging Asian Pacific Americans in the development and design of the Museum. (G)The cost of constructing, operating, and maintaining the Museum. (3)DeadlineThe reports required under paragraphs (1) and (2) shall be submitted not later than the date that is 18 months after the date of the first meeting of the Commission. (b)Fundraising plan (1)In generalThe Commission shall develop a fundraising plan that will address the ability to support the establishment, operation, and maintenance of the Museum through contributions from the public. (2)ConsiderationsIn developing the fundraising plan under paragraph (1), the Commission shall consider issues relating to funding the operations and maintenance of the Museum in perpetuity without reliance on appropriations of Federal funds. (3)Independent reviewThe Commission shall obtain an independent review of the viability of the plan developed under paragraph (1) and such review shall include an analysis as to whether the plan is able to achieve the level of resources necessary to fund the construction of the Museum and the operations and maintenance of the Museum in perpetuity without reliance on appropriations of Federal funds. (4)SubmissionThe Commission shall submit the plan developed under paragraph (1) and the review conducted under paragraph (3) to the Committees on House Administration, Natural Resources, and Appropriations of the House of Representatives and the Committees on Rules and Administration, Energy and Natural Resources, and Appropriations of the Senate. (c)Legislation To carry out plan of actionBased on the recommendations contained in the report submitted under paragraphs (1) and (2) of subsection (a), the Commission shall submit for consideration to the Committees on House Administration, Natural Resources, and Appropriations of the House of Representatives and the Committees on Rules and Administration, Energy and Natural Resources, and Appropriations of the Senate recommendations for a legislative plan of action on the feasibility of establishing and constructing the Museum. (d)National conferenceNot later than 18 months after the date on which the initial members of the Commission are appointed under section 2, the Commission may, in carrying out the duties of the Commission under this section, convene a national conference relating to the Museum, to be comprised of individuals committed to the advancement of the life, art, history, and culture of Asian Pacific Americans.",
+   "cites": [],
+   "start_word": 24829,
+   "words": 541,
+   "page": 170,
+   "flags": {
+    "deadline": true,
+    "drafting check": [
+     "refers to section 2 of \"this Act\", which this bill does not have"
+    ],
+    "deadlines": [
+     "not later than the date that is 18 months after the date of the first meeti",
+     "Not later than 18 months after the date on which the initial members of the"
+    ],
+    "names": [
+     "National Museum"
+    ],
+    "position": 89
+   },
+   "in_title": "Partly",
+   "in_summary": "No",
+   "score": 4
+  },
+  {
+   "enum": "703",
+   "header": "Administrative provisions",
+   "path": "Title VII",
+   "own_text": "(a)Compensation (1)In generalA member of the Commission\u2014 (A)shall not be considered to be a Federal employee for any purpose by reason of service on the Commission; and (B)shall serve without pay. (2)Travel expensesA member of the Commission shall be allowed a per diem allowance for travel expenses, at rates consistent with those authorized under subchapter I of chapter 57 of title 5, United States Code. (3)Gifts, bequests, and devisesThe Commission may solicit, accept, use, and dispose of gifts, bequests, or devises of money, services, or real or personal property for the purpose of aiding or facilitating the work of the Commission. (4)Federal advisory committee actThe Commission shall not be subject to the Federal Advisory Committee Act (5 U.S.C. App.). (b)TerminationThe Commission shall terminate on the date that is 30 days after the date on which the final versions of the reports required under section 3 are submitted. (c)Funding (1)In generalThe Commission shall be solely responsible for acceptance of contributions for, and payment of the expenses of, the Commission. (2)ProhibitionNo Federal funds may be obligated to carry out this Act. (d)Director and staff of commission (1)Director and staff (A)In generalThe Commission may employ and compensate an executive director and any other additional personnel that are necessary to enable the Commission to perform the duties of the Commission. (B)Rates of payRates of pay for persons employed under subparagraph (A) shall be consistent with the rates of pay allowed for employees of a temporary organization under section 3161 of title 5, United States Code. (2)Not federal employmentAny individual employed under this section shall not be considered a Federal employee for the purpose of any law governing Federal employment. (3)Technical assistance (A)In generalSubject to subparagraph (B), on request of the Commission, the head of a Federal agency may provide technical assistance to the Commission. (B)ProhibitionNo Federal employees may be detailed to the Commission.",
+   "cites": [
+    "usc-chapter/5/57"
+   ],
+   "start_word": 25370,
+   "words": 309,
+   "page": 174,
+   "flags": {
+    "deadline": true,
+    "drafting check": [
+     "refers to section 3 of \"this Act\", which this bill does not have"
+    ],
+    "position": 91
+   },
+   "in_title": "No",
+   "in_summary": "Partly",
+   "score": 6
+  },
+  {
+   "enum": "801",
+   "header": "Selectusa defined",
+   "path": "Title VIII",
+   "own_text": "In this Act, the term SelectUSA means the SelectUSA program of the Department of Commerce established by Executive Order No. 13577 (76 Fed. Reg. 35715).",
+   "cites": [],
+   "start_word": 25679,
+   "words": 25,
+   "page": 176,
+   "flags": {
+    "position": 92
+   },
+   "in_title": "Partly",
+   "in_summary": "No",
+   "score": 2
+  },
+  {
+   "enum": "802",
+   "header": "Findings",
+   "path": "Title VIII",
+   "own_text": "Congress makes the following findings: (1)Semiconductors underpin the United States and global economies, including manufacturing sectors. Semiconductors are also essential to the national security of the United States. (2)A shortage of semiconductors, brought about by the COVID\u201319 pandemic and other complex factors impacting the overall supply chain, has threatened the economic recovery of the United States and industries that employ millions of United States citizens. (3)Addressing current challenges and building resilience against future risks requires ensuring a secure and stable supply chain for semiconductors that will support the economic and national security needs of the United States and its allies. (4)The supply chain for semiconductors is complex and global. While the United States plays a leading role in certain segments of the semiconductor industry, securing the supply chain requires onshoring, reshoring, or diversifying vulnerable segments, such as for\u2014 (A)fabrication; (B)advanced packaging; and (C)materials and equipment used to manufacture semiconductor products. (5)The Federal Government can leverage foreign direct investment and private dollars to grow the domestic manufacturing and production capacity of the United States for vulnerable segments of the semiconductor supply chain. (6)The SelectUSA program of the Department of Commerce, in coordination with other Federal agencies and State-level economic development organizations, is positioned to boost foreign direct investment in domestic manufacturing and to help secure the semiconductor supply chain of the United States.",
+   "cites": [],
+   "start_word": 25704,
+   "words": 222,
+   "page": 176,
+   "flags": {
+    "position": 92
+   },
+   "in_title": "n/a",
+   "in_summary": "n/a",
+   "score": 0
+  },
+  {
+   "enum": "803",
+   "header": "Coordination with state-level economic development organizations",
+   "path": "Title VIII",
+   "own_text": "Not later than 180 days after the date of the enactment of this Act, the Executive Director of SelectUSA shall solicit comments from State-level economic development organizations\u2014 (1)to review\u2014 (A)what efforts the Federal Government can take to support increased foreign direct investment in any segment of semiconductor-related production; (B)what barriers to such investment may exist and how to amplify State efforts to attract such investment; (C)public opportunities those organizations have identified to attract foreign direct investment to help increase investment described in subparagraph (A); (D)resource gaps or other challenges that prevent those organizations from increasing such investment; and (2)to develop recommendations for\u2014 (A)how SelectUSA can increase such investment independently or through partnership with those organizations; and (B)working with countries that are allies or partners of the United States to ensure that foreign adversaries (as defined in section 8(c)(2) of the Secure and Trusted Communications Networks Act of 2019 (47 U.S.C. 1607(c)(2))) do not benefit from United States efforts to increase such investment.",
+   "cites": [
+    "usc/47/1607"
+   ],
+   "start_word": 25926,
+   "words": 162,
+   "page": 178,
+   "flags": {
+    "deadline": true,
+    "deadlines": [
+     "Not later than 180 days after the date of the enactment of this Act"
+    ],
+    "position": 93
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "804",
+   "header": "Report on increasing foreign direct investment in semiconductor-related manufacturing and production",
+   "path": "Title VIII",
+   "own_text": "Not later than 2 years after the date of the enactment of this Act, the Executive Director of SelectUSA, in coordination with the Federal Interagency Investment Working Group established by Executive Order No. 13577 (76 Fed. Reg. 35,715; relating to establishment of the SelectUSA Initiative), shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Energy and Commerce of the House of Representatives a report that includes\u2014 (1)a review of the comments SelectUSA received from State-level economic development organizations under section 803; (2)a description of activities SelectUSA is engaged in to increase foreign direct investment in semiconductor-related manufacturing and production; and (3)an assessment of strategies SelectUSA may implement to achieve an increase in such investment and to help secure the United States supply chain for semiconductors, including by\u2014 (A)working with other relevant Federal agencies; and (B)working with State-level economic development organizations and implementing any strategies or recommendations SelectUSA received from those organizations.",
+   "cites": [],
+   "start_word": 26088,
+   "words": 159,
+   "page": 179,
+   "flags": {
+    "deadline": true,
+    "deadlines": [
+     "Not later than 2 years after the date of the enactment of this Act"
+    ],
+    "position": 93
+   },
+   "in_title": "Partly",
+   "in_summary": "No",
+   "score": 2
+  },
+  {
+   "enum": "901",
+   "header": "Approval of certain equipment",
+   "path": "Title IX",
+   "own_text": "(a)In generalSection 2008 of the Homeland Security Act of 2002 (6 U.S.C. 609) is amended\u2014 (1)in subsection (f)\u2014 (A)by striking [quoted text] and inserting the following: [quoted text] (B)by adding at the end the following new paragraphs: [quoted text] (2)by adding at the end the following new subsection: [quoted text] (b)Inspector general reportNot later than three years after the date of the enactment of this Act, the Inspector General of the Department of Homeland Security shall submit to the Committee on Homeland Security of the House of Representatives and the Committee on Homeland Security and Governmental Affairs of the Senate a report assessing the implementation of the review process established under paragraph (2) of subsection (f) of section 2008 of the Homeland Security Act of 2002 (as added by subsection (a) of this section), including information on the following: (1)The number of requests to purchase equipment or systems that do not meet or exceed any applicable consensus standard evaluated under such review process. (2)The capability gaps identified by applicants and the number of such requests granted or denied. (3)The processing time for the review of such requests.",
+   "cites": [
+    "usc/6/609",
+    "usc/6/747"
+   ],
+   "start_word": 26247,
+   "words": 405,
+   "page": 180,
+   "flags": {
+    "amends/repeals other law": true,
+    "deadline": true,
+    "deadlines": [
+     "Not later than three years after the date of the enactment of this Act"
+    ],
+    "position": 94
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "1001",
+   "header": "Findings",
+   "path": "Title X",
+   "own_text": "Congress finds the following: (1)NASA uses enhanced use leasing to enter into agreements with private sector entities, State and local governments, academic institutions, and other Federal agencies for lease of non-excess, underutilized NASA properties and facilities. (2)NASA uses enhanced use leasing authority to support responsible management of its real property, including to improve the use of underutilized property for activities that are compatible with NASA\u2019s mission and to reduce facility operating and maintenance costs. (3)In fiscal year 2019, under its enhanced use lease authority, NASA leased 65 real properties. (4)In fiscal year 2019, NASA\u2019s use of enhanced use leasing resulted in the collection of $10,843,025.77 in net revenue. (5)In fiscal year 2019, NASA used a portion of its enhanced use leasing revenues for repairs of facility control systems such as lighting and heating, ventilation, and air conditioning. (6)NASA\u2019s use of enhanced use leasing authority can contribute to reducing the rate of increase of the Agency\u2019s overall deferred maintenance cost.",
+   "cites": [],
+   "start_word": 26652,
+   "words": 159,
+   "page": 183,
+   "flags": {
+    "new authority": true,
+    "dollar amounts": true,
+    "amounts": [
+     "$10,843,025.77"
+    ],
+    "position": 95
+   },
+   "in_title": "n/a",
+   "in_summary": "n/a",
+   "score": 0
+  },
+  {
+   "enum": "1002",
+   "header": "Extension of authority to enter into leases of non-excess property of the national aeronautics and space administration",
+   "path": "Title X",
+   "own_text": "Section 20145(h) of title 51, United States Code, is amended by striking [quoted text] and inserting [quoted text] .",
+   "cites": [],
+   "start_word": 26811,
+   "words": 20,
+   "page": 184,
+   "flags": {
+    "amends/repeals other law": true,
+    "position": 96
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "1101",
+   "header": "Hearings",
+   "path": "Title XI",
+   "own_text": "(a)In generalEach standing committee of the House of Representatives shall hold a hearing on the implementation of this Act within one year of enactment. (b)Exercise of rulemaking authoritySubsection (a) is enacted\u2014 (1)as an exercise of rulemaking power of the House of Representatives, and, as such, shall be considered as part of the rules of the House, and such rules shall supersede any other rule of the House only to the extent that rule is inconsistent therewith; and (2)with full recognition of the constitutional right of either House to change such rules (so far as relating to the procedure in such House) at any time, in the same manner, and to the same extent as in the case of any other rule of the House.",
+   "cites": [],
+   "start_word": 26831,
+   "words": 124,
+   "page": 184,
+   "flags": {
+    "position": 96
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "1201",
+   "header": "Code of official conduct",
+   "path": "Title XII",
+   "own_text": "In rule XXIII of the Rules of the House of Representatives, strike clause 21 and insert the following: [quoted text]",
+   "cites": [],
+   "start_word": 26955,
+   "words": 287,
+   "page": 185,
+   "flags": {
+    "exemption/carve-out": true,
+    "position": 97
+   },
+   "in_title": "No",
+   "in_summary": "Partly",
+   "score": 5
+  },
+  {
+   "enum": "1301",
+   "header": "Study on foreign ports",
+   "path": "Title XIII",
+   "own_text": "(a)In generalNot later than 90 days after the date of enactment of this Act, the Chairman of the Federal Maritime Commission shall seek to enter into an agreement with a federally funded research and development center to evaluate how foreign ownership of marine terminals at the 15 largest United States container ports affects or could affect United States economic security. (b)ContentsIn carrying out the study under subsection (a), the center selected under such subsection shall\u2014 (1)consider\u2014 (A)changes in ownership of the 15 largest United States container ports over the past 10 years as well as announced ownership changes from 2025 and 2026; (B)instances of ownership in individual marine terminals and cumulative ownership by Chinese or Russian entities or nationals; (C)instances of ownership in individual marine terminals and cumulative ownership by any foreign entity; (D)the amount of\u2014 (i)Port Infrastructure Development Grant funds since fiscal year 2018 that have gone to ports and marine terminals that are owned wholly or partially foreign owned; and (ii)Port Security Grant funds since fiscal year 2003 that have gone to ports and marine terminals that are owned wholly or partially foreign owned; and (E)where ownership exists, a detailed description of foreign operational control including both affirmative and negative control; and (2)offer recommendations on\u2014 (A)policies by ports and marine terminal operators to prevent excessive foreign ownership that could threaten United States economic security; (B)whether ownership affords the foreign owner access to operational technology and information unique to the United States and otherwise unavailable; and (C)whether foreign ownership has or could affect the supply chain and policies related to the prioritization of certain cargoes. (c)ReportNot later than 1 year after the initiation of the evaluation under subsection (a), the Chairman of the Federal Maritime Commission shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives the results of such evaluation.",
+   "cites": [],
+   "start_word": 27242,
+   "words": 317,
+   "page": 187,
+   "flags": {
+    "deadline": true,
+    "deadlines": [
+     "Not later than 90 days after the date of enactment of this Act",
+     "Not later than 1 year after the initiation of the evaluation under subsecti"
+    ],
+    "position": 98
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "1401",
+   "header": "Determination of budgetary effects",
+   "path": "Title XIV",
+   "own_text": "The budgetary effects of this Act, for the purpose of complying with the Statutory Pay-As-You-Go-Act of 2010, shall be determined by reference to the latest statement titled [quoted text] for this Act, submitted for printing in the Congressional Record by the Chairman of the House Budget Committee, provided that such statement has been submitted prior to the vote on passage.",
+   "cites": [],
+   "start_word": 27559,
+   "words": 63,
+   "page": 189,
+   "flags": {
+    "position": 98
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "1501",
+   "header": "Frequency of board of directors meetings",
+   "path": "Title XV",
+   "own_text": "Section 113 of the Federal Credit Union Act (12 U.S.C. 1761b) is amended\u2014 (1)by striking [quoted text] each place such term appears; (2)in the matter preceding paragraph (1), by striking [quoted text] and inserting the following: [quoted text] (3)in subsection (a) (as so designated), by striking [quoted text] ; and (4)by adding at the end the following: [quoted text]",
+   "cites": [
+    "usc/12/1761b"
+   ],
+   "start_word": 27622,
+   "words": 227,
+   "page": 189,
+   "flags": {
+    "amends/repeals other law": true,
+    "position": 99
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "1601",
+   "header": "Appropriations",
+   "path": "Title XVI",
+   "own_text": "The following sums are hereby appropriated, out of any money in the Treasury not otherwise appropriated, for the fiscal year ending September 30, 2026, and for other purposes, namely:",
+   "cites": [],
+   "start_word": 27849,
+   "words": 29,
+   "page": 191,
+   "flags": {
+    "spending": true,
+    "position": 99
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 7
+  },
+  {
+   "enum": "\u00b6",
+   "header": "Department of Health and Human Services",
+   "path": "Title XVI",
+   "own_text": "",
+   "cites": [],
+   "start_word": 27878,
+   "words": 0,
+   "page": 191,
+   "flags": {
+    "position": 99
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "\u00b6",
+   "header": "Health resources and services administration",
+   "path": "Title XVI",
+   "own_text": "",
+   "cites": [],
+   "start_word": 27878,
+   "words": 0,
+   "page": 191,
+   "flags": {
+    "position": 99
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "\u00b6",
+   "header": "rural health",
+   "path": "Title XVI",
+   "own_text": " For an additional amount for the Telehealth Resource Center of the Federal Office of Rural Health Policy of the Office for the Advancement of Telehealth, to provide assistance with respect to technical, legal, regulatory service delivery or other related barriers to the development of telehealth technologies for skilled nursing facilities (as defined in section 1819 of the Social Security Act) and nursing facilities (as defined in section 1919 of such Act), $1,000,000 to remain available through September 30, 2025.",
+   "cites": [],
+   "start_word": 27878,
+   "words": 79,
+   "page": 191,
+   "flags": {
+    "deadline": true,
+    "dollar amounts": true,
+    "amounts": [
+     "$1,000,000"
+    ],
+    "deadlines": [
+     "through September 30, 2025"
+    ],
+    "position": 99
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 6
+  },
+  {
+   "enum": "\u00b6",
+   "header": "Department of Agriculture",
+   "path": "Title XVI",
+   "own_text": "",
+   "cites": [],
+   "start_word": 27957,
+   "words": 0,
+   "page": 192,
+   "flags": {
+    "position": 100
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "\u00b6",
+   "header": "Executive operations",
+   "path": "Title XVI",
+   "own_text": "",
+   "cites": [],
+   "start_word": 27957,
+   "words": 0,
+   "page": 192,
+   "flags": {
+    "position": 100
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "\u00b6",
+   "header": "office of budget and program analysis",
+   "path": "Title XVI",
+   "own_text": " For an additional amount for necessary expenses of the Office of Budget and Program Analysis, $1,000,000.",
+   "cites": [],
+   "start_word": 27957,
+   "words": 16,
+   "page": 192,
+   "flags": {
+    "dollar amounts": true,
+    "amounts": [
+     "$1,000,000"
+    ],
+    "position": 100
+   },
+   "in_title": "No",
+   "in_summary": "Partly",
+   "score": 5
+  },
+  {
+   "enum": "\u00b6",
+   "header": "Department of State",
+   "path": "Title XVI",
+   "own_text": "",
+   "cites": [],
+   "start_word": 27973,
+   "words": 0,
+   "page": 192,
+   "flags": {
+    "position": 100
+   },
+   "in_title": "n/a",
+   "in_summary": "n/a",
+   "score": 0
+  },
+  {
+   "enum": "\u00b6",
+   "header": "Capital investment fund",
+   "path": "Title XVI",
+   "own_text": " For an additional amount for necessary expenses of the Capital Investment Fund, as authorized, $1,000,000, to remain available until expended.",
+   "cites": [],
+   "start_word": 27973,
+   "words": 20,
+   "page": 192,
+   "flags": {
+    "dollar amounts": true,
+    "amounts": [
+     "$1,000,000"
+    ],
+    "position": 100
+   },
+   "in_title": "No",
+   "in_summary": "Partly",
+   "score": 5
+  },
+  {
+   "enum": "\u00b6",
+   "header": "Department of Defense",
+   "path": "Title XVI",
+   "own_text": "",
+   "cites": [],
+   "start_word": 27993,
+   "words": 0,
+   "page": 192,
+   "flags": {
+    "position": 100
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "\u00b6",
+   "header": "Operation and maintenance",
+   "path": "Title XVI",
+   "own_text": "",
+   "cites": [],
+   "start_word": 27993,
+   "words": 0,
+   "page": 192,
+   "flags": {
+    "position": 100
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "\u00b6",
+   "header": "operation and maintenance, army",
+   "path": "Title XVI",
+   "own_text": " For an additional amount for expenses, not otherwise provided for, necessary for the operation and maintenance of the Army, as authorized by law, $1,000,000.",
+   "cites": [],
+   "start_word": 27993,
+   "words": 24,
+   "page": 192,
+   "flags": {
+    "dollar amounts": true,
+    "amounts": [
+     "$1,000,000"
+    ],
+    "position": 100
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 6
+  },
+  {
+   "enum": "\u00b6",
+   "header": "Department of Homeland Security",
+   "path": "Title XVI",
+   "own_text": "",
+   "cites": [],
+   "start_word": 28017,
+   "words": 0,
+   "page": 193,
+   "flags": {
+    "position": 100
+   },
+   "in_title": "Yes",
+   "in_summary": "No",
+   "score": 1
+  },
+  {
+   "enum": "\u00b6",
+   "header": "Departmental management, intelligence, situational awareness, and oversight",
+   "path": "Title XVI",
+   "own_text": "",
+   "cites": [],
+   "start_word": 28017,
+   "words": 0,
+   "page": 193,
+   "flags": {
+    "position": 100
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "\u00b6",
+   "header": "management directorate",
+   "path": "Title XVI",
+   "own_text": "",
+   "cites": [],
+   "start_word": 28017,
+   "words": 0,
+   "page": 193,
+   "flags": {
+    "position": 100
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "\u00b6",
+   "header": "operations and support",
+   "path": "Title XVI",
+   "own_text": " For an additional amount for necessary expenses of the Management Directorate for operations and support, $1,000,000.",
+   "cites": [],
+   "start_word": 28017,
+   "words": 16,
+   "page": 193,
+   "flags": {
+    "dollar amounts": true,
+    "amounts": [
+     "$1,000,000"
+    ],
+    "position": 100
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 6
+  },
+  {
+   "enum": "\u00b6",
+   "header": "Department of Energy",
+   "path": "Title XVI",
+   "own_text": "",
+   "cites": [],
+   "start_word": 28033,
+   "words": 0,
+   "page": 193,
+   "flags": {
+    "position": 100
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "\u00b6",
+   "header": "Energy programs",
+   "path": "Title XVI",
+   "own_text": "",
+   "cites": [],
+   "start_word": 28033,
+   "words": 0,
+   "page": 193,
+   "flags": {
+    "position": 100
+   },
+   "in_title": "No",
+   "in_summary": "No",
+   "score": 5
+  },
+  {
+   "enum": "\u00b6",
+   "header": "energy information administration",
+   "path": "Title XVI",
+   "own_text": " For an additional amount for Department of Energy expenses necessary in carrying out the activities of the Energy Information Administration, $1,000,000, to remain available until expended.",
+   "cites": [],
+   "start_word": 28033,
+   "words": 26,
+   "page": 193,
+   "flags": {
+    "dollar amounts": true,
+    "amounts": [
+     "$1,000,000"
+    ],
+    "position": 100
+   },
+   "in_title": "No",
+   "in_summary": "Partly",
+   "score": 5
+  }
+ ]
+}
