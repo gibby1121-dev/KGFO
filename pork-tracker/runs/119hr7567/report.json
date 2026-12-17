@@ -102,7 +102,7 @@
    "cites": [],
    "start_word": 3886,
    "words": 19,
-   "page": 2,
+   "page": 14,
    "flags": {
     "position": 3
    },
@@ -120,7 +120,7 @@
    ],
    "start_word": 3905,
    "words": 23,
-   "page": 2,
+   "page": 15,
    "flags": {
     "also a separate bill": [
      "S 5526 (119th): Agricultural Act of 2026"
@@ -143,7 +143,7 @@
    ],
    "start_word": 3928,
    "words": 795,
-   "page": 2,
+   "page": 15,
    "flags": {
     "also a separate bill": [
      "HR 3009 (119th): TREES Act of 2025",
@@ -173,7 +173,7 @@
    ],
    "start_word": 4723,
    "words": 508,
-   "page": 2,
+   "page": 20,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -197,7 +197,7 @@
    ],
    "start_word": 5231,
    "words": 148,
-   "page": 2,
+   "page": 24,
    "flags": {
     "also a separate bill": [
      "S 5526 (119th): Agricultural Act of 2026"
@@ -222,7 +222,7 @@
    ],
    "start_word": 5379,
    "words": 62,
-   "page": 2,
+   "page": 25,
    "flags": {
     "amends/repeals other law": true,
     "position": 4
@@ -241,7 +241,7 @@
    ],
    "start_word": 5441,
    "words": 263,
-   "page": 2,
+   "page": 25,
    "flags": {
     "amends/repeals other law": true,
     "deadline": true,
@@ -264,7 +264,7 @@
    ],
    "start_word": 5704,
    "words": 74,
-   "page": 2,
+   "page": 27,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -288,7 +288,7 @@
    ],
    "start_word": 5778,
    "words": 141,
-   "page": 2,
+   "page": 27,
    "flags": {
     "also a separate bill": [
      "S 5526 (119th): Agricultural Act of 2026"
@@ -310,7 +310,7 @@
    ],
    "start_word": 5919,
    "words": 91,
-   "page": 2,
+   "page": 28,
    "flags": {
     "amends/repeals other law": true,
     "position": 5
@@ -329,7 +329,7 @@
    ],
    "start_word": 6010,
    "words": 151,
-   "page": 2,
+   "page": 29,
    "flags": {
     "also a separate bill": [
      "S 5526 (119th): Agricultural Act of 2026"
@@ -353,7 +353,7 @@
    ],
    "start_word": 6161,
    "words": 298,
-   "page": 2,
+   "page": 30,
    "flags": {
     "also a separate bill": [
      "S 5526 (119th): Agricultural Act of 2026"
@@ -376,7 +376,7 @@
    ],
    "start_word": 6459,
    "words": 24,
-   "page": 2,
+   "page": 32,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -397,7 +397,7 @@
    "cites": [],
    "start_word": 6483,
    "words": 171,
-   "page": 2,
+   "page": 32,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -421,7 +421,7 @@
    ],
    "start_word": 6654,
    "words": 94,
-   "page": 2,
+   "page": 34,
    "flags": {
     "added since earlier version": true,
     "also a separate bill": [
@@ -443,7 +443,7 @@
    ],
    "start_word": 6748,
    "words": 33,
-   "page": 2,
+   "page": 34,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -463,7 +463,7 @@
    ],
    "start_word": 6781,
    "words": 52,
-   "page": 2,
+   "page": 35,
    "flags": {
     "added since earlier version": true,
     "also a separate bill": [
@@ -489,7 +489,7 @@
    ],
    "start_word": 6833,
    "words": 301,
-   "page": 2,
+   "page": 35,
    "flags": {
     "amends/repeals other law": true,
     "names": [
@@ -511,7 +511,7 @@
    ],
    "start_word": 7134,
    "words": 43,
-   "page": 2,
+   "page": 37,
    "flags": {
     "spending": true,
     "new authority": true,
@@ -536,7 +536,7 @@
    ],
    "start_word": 7177,
    "words": 280,
-   "page": 2,
+   "page": 38,
    "flags": {
     "amends/repeals other law": true,
     "position": 6
@@ -555,7 +555,7 @@
    ],
    "start_word": 7457,
    "words": 20,
-   "page": 2,
+   "page": 40,
    "flags": {
     "amends/repeals other law": true,
     "position": 6
@@ -574,7 +574,7 @@
    ],
    "start_word": 7477,
    "words": 51,
-   "page": 2,
+   "page": 40,
    "flags": {
     "amends/repeals other law": true,
     "position": 6
@@ -593,7 +593,7 @@
    ],
    "start_word": 7528,
    "words": 761,
-   "page": 2,
+   "page": 41,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -617,7 +617,7 @@
    ],
    "start_word": 8289,
    "words": 24,
-   "page": 2,
+   "page": 47,
    "flags": {
     "amends/repeals other law": true,
     "position": 6
@@ -636,7 +636,7 @@
    ],
    "start_word": 8313,
    "words": 265,
-   "page": 2,
+   "page": 47,
    "flags": {
     "amends/repeals other law": true,
     "position": 6
@@ -655,7 +655,7 @@
    ],
    "start_word": 8578,
    "words": 24,
-   "page": 2,
+   "page": 49,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -675,7 +675,7 @@
    ],
    "start_word": 8602,
    "words": 191,
-   "page": 2,
+   "page": 49,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -695,7 +695,7 @@
    ],
    "start_word": 8793,
    "words": 193,
-   "page": 3,
+   "page": 51,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -718,7 +718,7 @@
    ],
    "start_word": 8986,
    "words": 647,
-   "page": 3,
+   "page": 52,
    "flags": {
     "spending": true,
     "new authority": true,
@@ -747,7 +747,7 @@
    ],
    "start_word": 9633,
    "words": 20,
-   "page": 3,
+   "page": 57,
    "flags": {
     "amends/repeals other law": true,
     "position": 7
@@ -769,7 +769,7 @@
    ],
    "start_word": 9653,
    "words": 830,
-   "page": 3,
+   "page": 57,
    "flags": {
     "also a separate bill": [
      "HR 3457 (119th): To amend the Food Security Act of 1985 with respect to the feral swine eradication and control program, and for other purposes."
@@ -805,7 +805,7 @@
    ],
    "start_word": 10483,
    "words": 696,
-   "page": 3,
+   "page": 63,
    "flags": {
     "amends/repeals other law": true,
     "position": 8
@@ -824,7 +824,7 @@
    ],
    "start_word": 11179,
    "words": 260,
-   "page": 3,
+   "page": 68,
    "flags": {
     "amends/repeals other law": true,
     "position": 9
@@ -844,7 +844,7 @@
    ],
    "start_word": 11439,
    "words": 564,
-   "page": 3,
+   "page": 69,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -869,7 +869,7 @@
    "cites": [],
    "start_word": 12003,
    "words": 166,
-   "page": 3,
+   "page": 73,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -889,7 +889,7 @@
    "cites": [],
    "start_word": 12169,
    "words": 52,
-   "page": 3,
+   "page": 74,
    "flags": {
     "added since earlier version": true,
     "position": 9
@@ -908,7 +908,7 @@
    ],
    "start_word": 12221,
    "words": 529,
-   "page": 3,
+   "page": 75,
    "flags": {
     "rewritten since earlier version": 58,
     "amends/repeals other law": true,
@@ -942,7 +942,7 @@
    ],
    "start_word": 12750,
    "words": 3444,
-   "page": 3,
+   "page": 79,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -973,7 +973,7 @@
    ],
    "start_word": 16194,
    "words": 811,
-   "page": 3,
+   "page": 108,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -998,7 +998,7 @@
    ],
    "start_word": 17005,
    "words": 63,
-   "page": 3,
+   "page": 114,
    "flags": {
     "amends/repeals other law": true,
     "position": 13
@@ -1018,7 +1018,7 @@
    ],
    "start_word": 17068,
    "words": 1172,
-   "page": 3,
+   "page": 115,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -1039,7 +1039,7 @@
    ],
    "start_word": 18240,
    "words": 588,
-   "page": 3,
+   "page": 124,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -1068,7 +1068,7 @@
    ],
    "start_word": 18828,
    "words": 694,
-   "page": 3,
+   "page": 129,
    "flags": {
     "amends/repeals other law": true,
     "exemption/carve-out": true,
@@ -1102,7 +1102,7 @@
    ],
    "start_word": 19522,
    "words": 4173,
-   "page": 3,
+   "page": 134,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -1133,7 +1133,7 @@
    ],
    "start_word": 23695,
    "words": 301,
-   "page": 3,
+   "page": 167,
    "flags": {
     "amends/repeals other law": true,
     "repeal": true,
@@ -1156,7 +1156,7 @@
    ],
    "start_word": 23996,
    "words": 86,
-   "page": 3,
+   "page": 169,
    "flags": {
     "amends/repeals other law": true,
     "position": 18
@@ -1175,7 +1175,7 @@
    ],
    "start_word": 24082,
    "words": 31,
-   "page": 3,
+   "page": 170,
    "flags": {
     "amends/repeals other law": true,
     "position": 19
@@ -1194,7 +1194,7 @@
    ],
    "start_word": 24113,
    "words": 340,
-   "page": 3,
+   "page": 170,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -1219,7 +1219,7 @@
    ],
    "start_word": 24453,
    "words": 75,
-   "page": 3,
+   "page": 173,
    "flags": {
     "also a separate bill": [
      "HR 387 (119th): Texas Agricultural Producers Assistance Act"
@@ -1241,7 +1241,7 @@
    ],
    "start_word": 24528,
    "words": 422,
-   "page": 3,
+   "page": 173,
    "flags": {
     "amends/repeals other law": true,
     "position": 19
@@ -1260,7 +1260,7 @@
    ],
    "start_word": 24950,
    "words": 346,
-   "page": 3,
+   "page": 176,
    "flags": {
     "amends/repeals other law": true,
     "exemption/carve-out": true,
@@ -1280,7 +1280,7 @@
    ],
    "start_word": 25296,
    "words": 121,
-   "page": 3,
+   "page": 179,
    "flags": {
     "rewritten since earlier version": 57,
     "amends/repeals other law": true,
@@ -1305,7 +1305,7 @@
    ],
    "start_word": 25417,
    "words": 517,
-   "page": 3,
+   "page": 179,
    "flags": {
     "amends/repeals other law": true,
     "repeal": true,
@@ -1329,7 +1329,7 @@
    ],
    "start_word": 25934,
    "words": 189,
-   "page": 3,
+   "page": 182,
    "flags": {
     "amends/repeals other law": true,
     "position": 20
@@ -1348,7 +1348,7 @@
    ],
    "start_word": 26123,
    "words": 13,
-   "page": 3,
+   "page": 184,
    "flags": {
     "amends/repeals other law": true,
     "repeal": true,
@@ -1368,7 +1368,7 @@
    ],
    "start_word": 26136,
    "words": 82,
-   "page": 3,
+   "page": 184,
    "flags": {
     "amends/repeals other law": true,
     "position": 20
@@ -1387,7 +1387,7 @@
    ],
    "start_word": 26218,
    "words": 81,
-   "page": 3,
+   "page": 185,
    "flags": {
     "amends/repeals other law": true,
     "position": 20
@@ -1406,7 +1406,7 @@
    ],
    "start_word": 26299,
    "words": 72,
-   "page": 3,
+   "page": 185,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -1429,7 +1429,7 @@
    ],
    "start_word": 26371,
    "words": 46,
-   "page": 3,
+   "page": 186,
    "flags": {
     "amends/repeals other law": true,
     "names": [
@@ -1451,7 +1451,7 @@
    ],
    "start_word": 26417,
    "words": 262,
-   "page": 3,
+   "page": 186,
    "flags": {
     "amends/repeals other law": true,
     "deadline": true,
@@ -1474,7 +1474,7 @@
    ],
    "start_word": 26679,
    "words": 19,
-   "page": 3,
+   "page": 188,
    "flags": {
     "amends/repeals other law": true,
     "position": 21
@@ -1493,7 +1493,7 @@
    ],
    "start_word": 26698,
    "words": 200,
-   "page": 3,
+   "page": 188,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -1515,7 +1515,7 @@
    "cites": [],
    "start_word": 26898,
    "words": 39,
-   "page": 3,
+   "page": 190,
    "flags": {
     "amends/repeals other law": true,
     "position": 21
@@ -1534,7 +1534,7 @@
    ],
    "start_word": 26937,
    "words": 39,
-   "page": 4,
+   "page": 190,
    "flags": {
     "amends/repeals other law": true,
     "position": 21
@@ -1553,7 +1553,7 @@
    ],
    "start_word": 26976,
    "words": 120,
-   "page": 4,
+   "page": 190,
    "flags": {
     "position": 21
    },
@@ -1574,7 +1574,7 @@
    ],
    "start_word": 27096,
    "words": 971,
-   "page": 4,
+   "page": 191,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -1609,7 +1609,7 @@
    ],
    "start_word": 28067,
    "words": 770,
-   "page": 4,
+   "page": 199,
    "flags": {
     "amends/repeals other law": true,
     "position": 22
@@ -1628,7 +1628,7 @@
    ],
    "start_word": 28837,
    "words": 221,
-   "page": 4,
+   "page": 205,
    "flags": {
     "amends/repeals other law": true,
     "position": 22
@@ -1647,7 +1647,7 @@
    ],
    "start_word": 29058,
    "words": 26,
-   "page": 4,
+   "page": 206,
    "flags": {
     "amends/repeals other law": true,
     "position": 22
@@ -1666,7 +1666,7 @@
    ],
    "start_word": 29084,
    "words": 127,
-   "page": 4,
+   "page": 206,
    "flags": {
     "amends/repeals other law": true,
     "position": 22
@@ -1685,7 +1685,7 @@
    ],
    "start_word": 29211,
    "words": 75,
-   "page": 4,
+   "page": 207,
    "flags": {
     "amends/repeals other law": true,
     "position": 22
@@ -1705,7 +1705,7 @@
    ],
    "start_word": 29286,
    "words": 27,
-   "page": 4,
+   "page": 208,
    "flags": {
     "amends/repeals other law": true,
     "position": 23
@@ -1724,7 +1724,7 @@
    ],
    "start_word": 29313,
    "words": 94,
-   "page": 4,
+   "page": 208,
    "flags": {
     "amends/repeals other law": true,
     "position": 23
@@ -1743,7 +1743,7 @@
    ],
    "start_word": 29407,
    "words": 395,
-   "page": 4,
+   "page": 209,
    "flags": {
     "spending": true,
     "new authority": true,
@@ -1769,7 +1769,7 @@
    "cites": [],
    "start_word": 29802,
    "words": 20,
-   "page": 4,
+   "page": 212,
    "flags": {
     "amends/repeals other law": true,
     "position": 23
@@ -1788,7 +1788,7 @@
    ],
    "start_word": 29822,
    "words": 75,
-   "page": 4,
+   "page": 212,
    "flags": {
     "amends/repeals other law": true,
     "position": 23
@@ -1808,7 +1808,7 @@
    ],
    "start_word": 29897,
    "words": 111,
-   "page": 4,
+   "page": 213,
    "flags": {
     "amends/repeals other law": true,
     "position": 23
@@ -1827,7 +1827,7 @@
    ],
    "start_word": 30008,
    "words": 22,
-   "page": 4,
+   "page": 214,
    "flags": {
     "amends/repeals other law": true,
     "position": 23
@@ -1844,7 +1844,7 @@
    "cites": [],
    "start_word": 30030,
    "words": 601,
-   "page": 4,
+   "page": 214,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -1870,7 +1870,7 @@
    "cites": [],
    "start_word": 30631,
    "words": 194,
-   "page": 4,
+   "page": 218,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -1893,7 +1893,7 @@
    ],
    "start_word": 30825,
    "words": 281,
-   "page": 4,
+   "page": 220,
    "flags": {
     "added since earlier version": true,
     "position": 24
@@ -1910,7 +1910,7 @@
    "cites": [],
    "start_word": 31106,
    "words": 350,
-   "page": 4,
+   "page": 222,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -1932,7 +1932,7 @@
    ],
    "start_word": 31456,
    "words": 115,
-   "page": 4,
+   "page": 225,
    "flags": {
     "amends/repeals other law": true,
     "position": 24
@@ -1951,7 +1951,7 @@
    ],
    "start_word": 31571,
    "words": 26,
-   "page": 4,
+   "page": 226,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -1974,7 +1974,7 @@
    ],
    "start_word": 31597,
    "words": 597,
-   "page": 4,
+   "page": 226,
    "flags": {
     "also a separate bill": [
      "HR 2811 (119th): SNAP Staffing Flexibility Act of 2025"
@@ -1998,7 +1998,7 @@
    "cites": [],
    "start_word": 32194,
    "words": 30,
-   "page": 4,
+   "page": 230,
    "flags": {
     "amends/repeals other law": true,
     "position": 25
@@ -2017,7 +2017,7 @@
    ],
    "start_word": 32224,
    "words": 100,
-   "page": 4,
+   "page": 230,
    "flags": {
     "amends/repeals other law": true,
     "position": 25
@@ -2036,7 +2036,7 @@
    ],
    "start_word": 32324,
    "words": 25,
-   "page": 4,
+   "page": 231,
    "flags": {
     "amends/repeals other law": true,
     "position": 25
@@ -2055,7 +2055,7 @@
    ],
    "start_word": 32349,
    "words": 21,
-   "page": 4,
+   "page": 232,
    "flags": {
     "amends/repeals other law": true,
     "position": 25
@@ -2074,7 +2074,7 @@
    ],
    "start_word": 32370,
    "words": 52,
-   "page": 4,
+   "page": 232,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -2094,7 +2094,7 @@
    "cites": [],
    "start_word": 32422,
    "words": 93,
-   "page": 4,
+   "page": 232,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -2116,7 +2116,7 @@
    ],
    "start_word": 32515,
    "words": 22,
-   "page": 4,
+   "page": 233,
    "flags": {
     "amends/repeals other law": true,
     "position": 25
@@ -2135,7 +2135,7 @@
    ],
    "start_word": 32537,
    "words": 209,
-   "page": 4,
+   "page": 233,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -2162,7 +2162,7 @@
    ],
    "start_word": 32746,
    "words": 134,
-   "page": 4,
+   "page": 234,
    "flags": {
     "rewritten since earlier version": 43,
     "amends/repeals other law": true,
@@ -2182,7 +2182,7 @@
    ],
    "start_word": 32880,
    "words": 21,
-   "page": 4,
+   "page": 235,
    "flags": {
     "amends/repeals other law": true,
     "position": 25
@@ -2201,7 +2201,7 @@
    ],
    "start_word": 32901,
    "words": 36,
-   "page": 4,
+   "page": 235,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -2219,7 +2219,7 @@
    "cites": [],
    "start_word": 32937,
    "words": 85,
-   "page": 4,
+   "page": 236,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -2243,7 +2243,7 @@
    ],
    "start_word": 33022,
    "words": 86,
-   "page": 4,
+   "page": 236,
    "flags": {
     "amends/repeals other law": true,
     "position": 25
@@ -2264,7 +2264,7 @@
    ],
    "start_word": 33108,
    "words": 563,
-   "page": 4,
+   "page": 237,
    "flags": {
     "spending": true,
     "new authority": true,
@@ -2295,7 +2295,7 @@
    ],
    "start_word": 33671,
    "words": 21,
-   "page": 4,
+   "page": 241,
    "flags": {
     "amends/repeals other law": true,
     "position": 26
@@ -2318,7 +2318,7 @@
    ],
    "start_word": 33692,
    "words": 618,
-   "page": 5,
+   "page": 241,
    "flags": {
     "spending": true,
     "new authority": true,
@@ -2350,7 +2350,7 @@
    ],
    "start_word": 34310,
    "words": 23,
-   "page": 5,
+   "page": 246,
    "flags": {
     "amends/repeals other law": true,
     "position": 26
@@ -2369,7 +2369,7 @@
    ],
    "start_word": 34333,
    "words": 263,
-   "page": 5,
+   "page": 246,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -2392,7 +2392,7 @@
    ],
    "start_word": 34596,
    "words": 266,
-   "page": 5,
+   "page": 248,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -2412,7 +2412,7 @@
    ],
    "start_word": 34862,
    "words": 151,
-   "page": 5,
+   "page": 250,
    "flags": {
     "amends/repeals other law": true,
     "position": 27
@@ -2431,7 +2431,7 @@
    ],
    "start_word": 35013,
    "words": 221,
-   "page": 5,
+   "page": 251,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -2456,7 +2456,7 @@
    ],
    "start_word": 35234,
    "words": 728,
-   "page": 5,
+   "page": 253,
    "flags": {
     "also a separate bill": [
      "HR 4782 (119th): Local Farmers Feeding our Communities Act"
@@ -2488,7 +2488,7 @@
    ],
    "start_word": 35962,
    "words": 22,
-   "page": 5,
+   "page": 258,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -2512,7 +2512,7 @@
    ],
    "start_word": 35984,
    "words": 1078,
-   "page": 5,
+   "page": 259,
    "flags": {
     "also a separate bill": [
      "HR 2326 (119th): Dietary Guidelines Reform Act of 2025"
@@ -2540,7 +2540,7 @@
    "cites": [],
    "start_word": 37062,
    "words": 244,
-   "page": 5,
+   "page": 267,
    "flags": {
     "added since earlier version": true,
     "position": 29
@@ -2563,7 +2563,7 @@
    ],
    "start_word": 37306,
    "words": 439,
-   "page": 5,
+   "page": 268,
    "flags": {
     "added since earlier version": true,
     "also a separate bill": [
@@ -2592,7 +2592,7 @@
    ],
    "start_word": 37745,
    "words": 233,
-   "page": 5,
+   "page": 272,
    "flags": {
     "amends/repeals other law": true,
     "position": 29
@@ -2611,7 +2611,7 @@
    ],
    "start_word": 37978,
    "words": 104,
-   "page": 5,
+   "page": 273,
    "flags": {
     "amends/repeals other law": true,
     "position": 29
@@ -2630,7 +2630,7 @@
    ],
    "start_word": 38082,
    "words": 384,
-   "page": 5,
+   "page": 274,
    "flags": {
     "amends/repeals other law": true,
     "position": 29
@@ -2651,7 +2651,7 @@
    ],
    "start_word": 38466,
    "words": 112,
-   "page": 5,
+   "page": 277,
    "flags": {
     "amends/repeals other law": true,
     "position": 30
@@ -2670,7 +2670,7 @@
    ],
    "start_word": 38578,
    "words": 57,
-   "page": 5,
+   "page": 278,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -2696,7 +2696,7 @@
    ],
    "start_word": 38635,
    "words": 182,
-   "page": 5,
+   "page": 278,
    "flags": {
     "amends/repeals other law": true,
     "position": 30
@@ -2715,7 +2715,7 @@
    ],
    "start_word": 38817,
    "words": 379,
-   "page": 5,
+   "page": 279,
    "flags": {
     "amends/repeals other law": true,
     "position": 30
@@ -2734,7 +2734,7 @@
    ],
    "start_word": 39196,
    "words": 66,
-   "page": 5,
+   "page": 281,
    "flags": {
     "amends/repeals other law": true,
     "position": 30
@@ -2754,7 +2754,7 @@
    ],
    "start_word": 39262,
    "words": 1030,
-   "page": 5,
+   "page": 282,
    "flags": {
     "spending": true,
     "new authority": true,
@@ -2783,7 +2783,7 @@
    ],
    "start_word": 40292,
    "words": 295,
-   "page": 5,
+   "page": 289,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -2811,7 +2811,7 @@
    ],
    "start_word": 40587,
    "words": 309,
-   "page": 5,
+   "page": 291,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -2834,7 +2834,7 @@
    ],
    "start_word": 40896,
    "words": 142,
-   "page": 5,
+   "page": 293,
    "flags": {
     "amends/repeals other law": true,
     "position": 31
@@ -2853,7 +2853,7 @@
    ],
    "start_word": 41038,
    "words": 57,
-   "page": 5,
+   "page": 294,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -2879,7 +2879,7 @@
    ],
    "start_word": 41095,
    "words": 21,
-   "page": 5,
+   "page": 294,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -2903,7 +2903,7 @@
    ],
    "start_word": 41116,
    "words": 21,
-   "page": 5,
+   "page": 295,
    "flags": {
     "amends/repeals other law": true,
     "position": 32
@@ -2922,7 +2922,7 @@
    ],
    "start_word": 41137,
    "words": 296,
-   "page": 5,
+   "page": 295,
    "flags": {
     "amends/repeals other law": true,
     "position": 32
@@ -2941,7 +2941,7 @@
    ],
    "start_word": 41433,
    "words": 21,
-   "page": 5,
+   "page": 297,
    "flags": {
     "amends/repeals other law": true,
     "position": 32
@@ -2960,7 +2960,7 @@
    ],
    "start_word": 41454,
    "words": 27,
-   "page": 5,
+   "page": 297,
    "flags": {
     "amends/repeals other law": true,
     "position": 32
@@ -2979,7 +2979,7 @@
    ],
    "start_word": 41481,
    "words": 21,
-   "page": 5,
+   "page": 297,
    "flags": {
     "amends/repeals other law": true,
     "position": 32
@@ -2998,7 +2998,7 @@
    ],
    "start_word": 41502,
    "words": 21,
-   "page": 5,
+   "page": 298,
    "flags": {
     "amends/repeals other law": true,
     "position": 32
@@ -3019,7 +3019,7 @@
    ],
    "start_word": 41523,
    "words": 155,
-   "page": 5,
+   "page": 298,
    "flags": {
     "amends/repeals other law": true,
     "position": 32
@@ -3038,7 +3038,7 @@
    ],
    "start_word": 41678,
    "words": 57,
-   "page": 6,
+   "page": 299,
    "flags": {
     "amends/repeals other law": true,
     "position": 32
@@ -3058,7 +3058,7 @@
    ],
    "start_word": 41735,
    "words": 182,
-   "page": 6,
+   "page": 300,
    "flags": {
     "amends/repeals other law": true,
     "exemption/carve-out": true,
@@ -3078,7 +3078,7 @@
    ],
    "start_word": 41917,
    "words": 133,
-   "page": 6,
+   "page": 301,
    "flags": {
     "amends/repeals other law": true,
     "names": [
@@ -3101,7 +3101,7 @@
    ],
    "start_word": 42050,
    "words": 36,
-   "page": 6,
+   "page": 301,
    "flags": {
     "amends/repeals other law": true,
     "position": 32
@@ -3120,7 +3120,7 @@
    ],
    "start_word": 42086,
    "words": 136,
-   "page": 6,
+   "page": 302,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -3142,7 +3142,7 @@
    ],
    "start_word": 42222,
    "words": 185,
-   "page": 6,
+   "page": 303,
    "flags": {
     "also a separate bill": [
      "S 5526 (119th): Agricultural Act of 2026"
@@ -3198,7 +3198,7 @@
    ],
    "start_word": 42407,
    "words": 1402,
-   "page": 6,
+   "page": 304,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -3222,7 +3222,7 @@
    "cites": [],
    "start_word": 43809,
    "words": 281,
-   "page": 6,
+   "page": 314,
    "flags": {
     "added since earlier version": true,
     "exemption/carve-out": true,
@@ -3246,7 +3246,7 @@
    ],
    "start_word": 44090,
    "words": 85,
-   "page": 6,
+   "page": 316,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -3267,7 +3267,7 @@
    ],
    "start_word": 44175,
    "words": 192,
-   "page": 6,
+   "page": 317,
    "flags": {
     "amends/repeals other law": true,
     "position": 34
@@ -3286,7 +3286,7 @@
    ],
    "start_word": 44367,
    "words": 53,
-   "page": 6,
+   "page": 319,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -3312,7 +3312,7 @@
    ],
    "start_word": 44420,
    "words": 1711,
-   "page": 6,
+   "page": 319,
    "flags": {
     "spending": true,
     "new authority": true,
@@ -3346,7 +3346,7 @@
    ],
    "start_word": 46131,
    "words": 24,
-   "page": 6,
+   "page": 333,
    "flags": {
     "amends/repeals other law": true,
     "position": 35
@@ -3366,7 +3366,7 @@
    ],
    "start_word": 46155,
    "words": 961,
-   "page": 6,
+   "page": 333,
    "flags": {
     "spending": true,
     "new authority": true,
@@ -3395,7 +3395,7 @@
    ],
    "start_word": 47116,
    "words": 109,
-   "page": 6,
+   "page": 340,
    "flags": {
     "amends/repeals other law": true,
     "position": 36
@@ -3414,7 +3414,7 @@
    ],
    "start_word": 47225,
    "words": 36,
-   "page": 6,
+   "page": 341,
    "flags": {
     "amends/repeals other law": true,
     "position": 36
@@ -3436,7 +3436,7 @@
    ],
    "start_word": 47261,
    "words": 1150,
-   "page": 6,
+   "page": 341,
    "flags": {
     "spending": true,
     "amends/repeals other law": true,
@@ -3463,7 +3463,7 @@
    ],
    "start_word": 48411,
    "words": 90,
-   "page": 6,
+   "page": 351,
    "flags": {
     "amends/repeals other law": true,
     "position": 37
@@ -3484,7 +3484,7 @@
    ],
    "start_word": 48501,
    "words": 1099,
-   "page": 6,
+   "page": 351,
    "flags": {
     "amends/repeals other law": true,
     "named beneficiary": [
@@ -3506,7 +3506,7 @@
    ],
    "start_word": 49600,
    "words": 625,
-   "page": 6,
+   "page": 359,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -3529,7 +3529,7 @@
    ],
    "start_word": 50225,
    "words": 441,
-   "page": 6,
+   "page": 364,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -3555,7 +3555,7 @@
    ],
    "start_word": 50666,
    "words": 692,
-   "page": 6,
+   "page": 367,
    "flags": {
     "spending": true,
     "new authority": true,
@@ -3589,7 +3589,7 @@
    ],
    "start_word": 51358,
    "words": 554,
-   "page": 6,
+   "page": 372,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -3617,7 +3617,7 @@
    ],
    "start_word": 51912,
    "words": 230,
-   "page": 6,
+   "page": 376,
    "flags": {
     "position": 40
    },
@@ -3635,7 +3635,7 @@
    ],
    "start_word": 52142,
    "words": 497,
-   "page": 6,
+   "page": 378,
    "flags": {
     "amends/repeals other law": true,
     "position": 40
@@ -3655,7 +3655,7 @@
    ],
    "start_word": 52639,
    "words": 128,
-   "page": 6,
+   "page": 381,
    "flags": {
     "amends/repeals other law": true,
     "position": 41
@@ -3674,7 +3674,7 @@
    ],
    "start_word": 52767,
    "words": 25,
-   "page": 6,
+   "page": 382,
    "flags": {
     "amends/repeals other law": true,
     "position": 41
@@ -3695,7 +3695,7 @@
    ],
    "start_word": 52792,
    "words": 657,
-   "page": 6,
+   "page": 383,
    "flags": {
     "spending": true,
     "new authority": true,
@@ -3724,7 +3724,7 @@
    ],
    "start_word": 53449,
    "words": 456,
-   "page": 6,
+   "page": 389,
    "flags": {
     "amends/repeals other law": true,
     "position": 41
@@ -3743,7 +3743,7 @@
    ],
    "start_word": 53905,
    "words": 25,
-   "page": 6,
+   "page": 392,
    "flags": {
     "amends/repeals other law": true,
     "position": 41
@@ -3762,7 +3762,7 @@
    ],
    "start_word": 53930,
    "words": 25,
-   "page": 6,
+   "page": 392,
    "flags": {
     "amends/repeals other law": true,
     "position": 41
@@ -3781,7 +3781,7 @@
    ],
    "start_word": 53955,
    "words": 25,
-   "page": 6,
+   "page": 393,
    "flags": {
     "amends/repeals other law": true,
     "position": 41
@@ -3800,7 +3800,7 @@
    ],
    "start_word": 53980,
    "words": 617,
-   "page": 6,
+   "page": 393,
    "flags": {
     "spending": true,
     "new authority": true,
@@ -3826,7 +3826,7 @@
    ],
    "start_word": 54597,
    "words": 116,
-   "page": 6,
+   "page": 397,
    "flags": {
     "also a separate bill": [
      "HR 3125 (119th): Rural Broadband Assistance Act"
@@ -3848,7 +3848,7 @@
    ],
    "start_word": 54713,
    "words": 46,
-   "page": 6,
+   "page": 398,
    "flags": {
     "also a separate bill": [
      "HR 10993 (119th): Solid Waste Management Improvement Act"
@@ -3870,7 +3870,7 @@
    ],
    "start_word": 54759,
    "words": 25,
-   "page": 6,
+   "page": 399,
    "flags": {
     "also a separate bill": [
      "HR 10994 (119th): Supporting Rural Business Development Act"
@@ -3892,7 +3892,7 @@
    ],
    "start_word": 54784,
    "words": 343,
-   "page": 7,
+   "page": 399,
    "flags": {
     "spending": true,
     "deadline": true,
@@ -3917,7 +3917,7 @@
    ],
    "start_word": 55127,
    "words": 317,
-   "page": 7,
+   "page": 401,
    "flags": {
     "amends/repeals other law": true,
     "position": 42
@@ -3936,7 +3936,7 @@
    ],
    "start_word": 55444,
    "words": 25,
-   "page": 7,
+   "page": 404,
    "flags": {
     "amends/repeals other law": true,
     "position": 43
@@ -3955,7 +3955,7 @@
    ],
    "start_word": 55469,
    "words": 140,
-   "page": 7,
+   "page": 404,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -3982,7 +3982,7 @@
    ],
    "start_word": 55609,
    "words": 21,
-   "page": 7,
+   "page": 405,
    "flags": {
     "amends/repeals other law": true,
     "position": 43
@@ -4001,7 +4001,7 @@
    ],
    "start_word": 55630,
    "words": 25,
-   "page": 7,
+   "page": 405,
    "flags": {
     "amends/repeals other law": true,
     "position": 43
@@ -4021,7 +4021,7 @@
    ],
    "start_word": 55655,
    "words": 1083,
-   "page": 7,
+   "page": 405,
    "flags": {
     "spending": true,
     "new authority": true,
@@ -4056,7 +4056,7 @@
    ],
    "start_word": 56738,
    "words": 221,
-   "page": 7,
+   "page": 414,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -4081,7 +4081,7 @@
    ],
    "start_word": 56959,
    "words": 25,
-   "page": 7,
+   "page": 415,
    "flags": {
     "amends/repeals other law": true,
     "position": 44
@@ -4100,7 +4100,7 @@
    ],
    "start_word": 56984,
    "words": 38,
-   "page": 7,
+   "page": 416,
    "flags": {
     "amends/repeals other law": true,
     "position": 44
@@ -4119,7 +4119,7 @@
    ],
    "start_word": 57022,
    "words": 25,
-   "page": 7,
+   "page": 416,
    "flags": {
     "amends/repeals other law": true,
     "position": 44
@@ -4138,7 +4138,7 @@
    ],
    "start_word": 57047,
    "words": 120,
-   "page": 7,
+   "page": 416,
    "flags": {
     "also a separate bill": [
      "HR 3125 (119th): Rural Broadband Assistance Act"
@@ -4165,7 +4165,7 @@
    ],
    "start_word": 57167,
    "words": 25,
-   "page": 7,
+   "page": 417,
    "flags": {
     "amends/repeals other law": true,
     "position": 44
@@ -4184,7 +4184,7 @@
    ],
    "start_word": 57192,
    "words": 25,
-   "page": 7,
+   "page": 417,
    "flags": {
     "amends/repeals other law": true,
     "position": 44
@@ -4206,7 +4206,7 @@
    ],
    "start_word": 57217,
    "words": 811,
-   "page": 7,
+   "page": 418,
    "flags": {
     "amends/repeals other law": true,
     "position": 44
@@ -4225,7 +4225,7 @@
    ],
    "start_word": 58028,
    "words": 21,
-   "page": 7,
+   "page": 425,
    "flags": {
     "amends/repeals other law": true,
     "position": 45
@@ -4244,7 +4244,7 @@
    ],
    "start_word": 58049,
    "words": 25,
-   "page": 7,
+   "page": 425,
    "flags": {
     "amends/repeals other law": true,
     "position": 45
@@ -4264,7 +4264,7 @@
    ],
    "start_word": 58074,
    "words": 62,
-   "page": 7,
+   "page": 425,
    "flags": {
     "amends/repeals other law": true,
     "position": 45
@@ -4283,7 +4283,7 @@
    ],
    "start_word": 58136,
    "words": 104,
-   "page": 7,
+   "page": 426,
    "flags": {
     "amends/repeals other law": true,
     "position": 45
@@ -4302,7 +4302,7 @@
    ],
    "start_word": 58240,
    "words": 20,
-   "page": 7,
+   "page": 427,
    "flags": {
     "amends/repeals other law": true,
     "position": 45
@@ -4321,7 +4321,7 @@
    ],
    "start_word": 58260,
    "words": 118,
-   "page": 7,
+   "page": 427,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -4341,7 +4341,7 @@
    ],
    "start_word": 58378,
    "words": 24,
-   "page": 7,
+   "page": 428,
    "flags": {
     "amends/repeals other law": true,
     "position": 45
@@ -4360,7 +4360,7 @@
    ],
    "start_word": 58402,
    "words": 74,
-   "page": 7,
+   "page": 428,
    "flags": {
     "amends/repeals other law": true,
     "position": 45
@@ -4379,7 +4379,7 @@
    ],
    "start_word": 58476,
    "words": 86,
-   "page": 7,
+   "page": 429,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -4402,7 +4402,7 @@
    ],
    "start_word": 58562,
    "words": 202,
-   "page": 7,
+   "page": 430,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -4427,7 +4427,7 @@
    ],
    "start_word": 58764,
    "words": 245,
-   "page": 7,
+   "page": 431,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -4451,7 +4451,7 @@
    ],
    "start_word": 59009,
    "words": 25,
-   "page": 7,
+   "page": 434,
    "flags": {
     "amends/repeals other law": true,
     "position": 45
@@ -4470,7 +4470,7 @@
    ],
    "start_word": 59034,
    "words": 25,
-   "page": 7,
+   "page": 434,
    "flags": {
     "amends/repeals other law": true,
     "position": 45
@@ -4489,7 +4489,7 @@
    ],
    "start_word": 59059,
    "words": 108,
-   "page": 7,
+   "page": 434,
    "flags": {
     "amends/repeals other law": true,
     "position": 45
@@ -4508,7 +4508,7 @@
    ],
    "start_word": 59167,
    "words": 25,
-   "page": 7,
+   "page": 435,
    "flags": {
     "amends/repeals other law": true,
     "position": 45
@@ -4527,7 +4527,7 @@
    ],
    "start_word": 59192,
    "words": 78,
-   "page": 7,
+   "page": 435,
    "flags": {
     "amends/repeals other law": true,
     "position": 46
@@ -4547,7 +4547,7 @@
    ],
    "start_word": 59270,
    "words": 96,
-   "page": 7,
+   "page": 436,
    "flags": {
     "amends/repeals other law": true,
     "position": 46
@@ -4566,7 +4566,7 @@
    ],
    "start_word": 59366,
    "words": 55,
-   "page": 7,
+   "page": 436,
    "flags": {
     "rewritten since earlier version": 43,
     "amends/repeals other law": true,
@@ -4589,7 +4589,7 @@
    ],
    "start_word": 59421,
    "words": 25,
-   "page": 7,
+   "page": 437,
    "flags": {
     "amends/repeals other law": true,
     "position": 46
@@ -4608,7 +4608,7 @@
    ],
    "start_word": 59446,
    "words": 25,
-   "page": 7,
+   "page": 437,
    "flags": {
     "amends/repeals other law": true,
     "position": 46
@@ -4627,7 +4627,7 @@
    ],
    "start_word": 59471,
    "words": 128,
-   "page": 8,
+   "page": 438,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -4656,7 +4656,7 @@
    ],
    "start_word": 59599,
    "words": 79,
-   "page": 8,
+   "page": 439,
    "flags": {
     "rewritten since earlier version": 52,
     "amends/repeals other law": true,
@@ -4677,7 +4677,7 @@
    ],
    "start_word": 59678,
    "words": 25,
-   "page": 8,
+   "page": 439,
    "flags": {
     "amends/repeals other law": true,
     "position": 46
@@ -4696,7 +4696,7 @@
    ],
    "start_word": 59703,
    "words": 162,
-   "page": 8,
+   "page": 439,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -4717,7 +4717,7 @@
    ],
    "start_word": 59865,
    "words": 719,
-   "page": 8,
+   "page": 441,
    "flags": {
     "amends/repeals other law": true,
     "repeal": true,
@@ -4737,7 +4737,7 @@
    ],
    "start_word": 60584,
    "words": 25,
-   "page": 8,
+   "page": 447,
    "flags": {
     "amends/repeals other law": true,
     "position": 47
@@ -4756,7 +4756,7 @@
    ],
    "start_word": 60609,
    "words": 34,
-   "page": 8,
+   "page": 447,
    "flags": {
     "amends/repeals other law": true,
     "position": 47
@@ -4775,7 +4775,7 @@
    ],
    "start_word": 60643,
    "words": 25,
-   "page": 8,
+   "page": 447,
    "flags": {
     "amends/repeals other law": true,
     "position": 47
@@ -4794,7 +4794,7 @@
    ],
    "start_word": 60668,
    "words": 84,
-   "page": 8,
+   "page": 447,
    "flags": {
     "amends/repeals other law": true,
     "position": 47
@@ -4815,7 +4815,7 @@
    ],
    "start_word": 60752,
    "words": 315,
-   "page": 8,
+   "page": 448,
    "flags": {
     "amends/repeals other law": true,
     "position": 47
@@ -4834,7 +4834,7 @@
    ],
    "start_word": 61067,
    "words": 25,
-   "page": 8,
+   "page": 450,
    "flags": {
     "amends/repeals other law": true,
     "position": 47
@@ -4853,7 +4853,7 @@
    ],
    "start_word": 61092,
    "words": 532,
-   "page": 8,
+   "page": 451,
    "flags": {
     "amends/repeals other law": true,
     "position": 47
@@ -4872,7 +4872,7 @@
    ],
    "start_word": 61624,
    "words": 117,
-   "page": 8,
+   "page": 455,
    "flags": {
     "rewritten since earlier version": 26,
     "amends/repeals other law": true,
@@ -4896,7 +4896,7 @@
    ],
    "start_word": 61741,
    "words": 25,
-   "page": 8,
+   "page": 456,
    "flags": {
     "amends/repeals other law": true,
     "position": 47
@@ -4916,7 +4916,7 @@
    ],
    "start_word": 61766,
    "words": 344,
-   "page": 8,
+   "page": 456,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -4937,7 +4937,7 @@
    ],
    "start_word": 62110,
    "words": 25,
-   "page": 8,
+   "page": 459,
    "flags": {
     "amends/repeals other law": true,
     "position": 48
@@ -4956,7 +4956,7 @@
    ],
    "start_word": 62135,
    "words": 25,
-   "page": 8,
+   "page": 459,
    "flags": {
     "amends/repeals other law": true,
     "position": 48
@@ -4978,7 +4978,7 @@
    ],
    "start_word": 62160,
    "words": 78,
-   "page": 8,
+   "page": 459,
    "flags": {
     "amends/repeals other law": true,
     "repeal": true,
@@ -5002,7 +5002,7 @@
    ],
    "start_word": 62238,
    "words": 51,
-   "page": 8,
+   "page": 460,
    "flags": {
     "also a separate bill": [
      "HR 5854 (119th): Sustainable Agriculture Research Act"
@@ -5024,7 +5024,7 @@
    ],
    "start_word": 62289,
    "words": 23,
-   "page": 8,
+   "page": 460,
    "flags": {
     "amends/repeals other law": true,
     "position": 48
@@ -5043,7 +5043,7 @@
    ],
    "start_word": 62312,
    "words": 23,
-   "page": 8,
+   "page": 461,
    "flags": {
     "amends/repeals other law": true,
     "position": 48
@@ -5064,7 +5064,7 @@
    ],
    "start_word": 62335,
    "words": 1331,
-   "page": 8,
+   "page": 461,
    "flags": {
     "amends/repeals other law": true,
     "deadline": true,
@@ -5087,7 +5087,7 @@
    ],
    "start_word": 63666,
    "words": 64,
-   "page": 8,
+   "page": 471,
    "flags": {
     "amends/repeals other law": true,
     "position": 49
@@ -5106,7 +5106,7 @@
    ],
    "start_word": 63730,
    "words": 23,
-   "page": 8,
+   "page": 471,
    "flags": {
     "amends/repeals other law": true,
     "position": 49
@@ -5129,7 +5129,7 @@
    ],
    "start_word": 63753,
    "words": 220,
-   "page": 8,
+   "page": 472,
    "flags": {
     "amends/repeals other law": true,
     "position": 49
@@ -5152,7 +5152,7 @@
    ],
    "start_word": 63973,
    "words": 1462,
-   "page": 8,
+   "page": 473,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -5176,7 +5176,7 @@
    ],
    "start_word": 65435,
    "words": 78,
-   "page": 8,
+   "page": 485,
    "flags": {
     "amends/repeals other law": true,
     "position": 50
@@ -5195,7 +5195,7 @@
    ],
    "start_word": 65513,
    "words": 313,
-   "page": 8,
+   "page": 485,
    "flags": {
     "rewritten since earlier version": 27,
     "amends/repeals other law": true,
@@ -5215,7 +5215,7 @@
    ],
    "start_word": 65826,
    "words": 23,
-   "page": 8,
+   "page": 488,
    "flags": {
     "amends/repeals other law": true,
     "position": 51
@@ -5234,7 +5234,7 @@
    ],
    "start_word": 65849,
    "words": 22,
-   "page": 8,
+   "page": 488,
    "flags": {
     "amends/repeals other law": true,
     "repeal": true,
@@ -5255,7 +5255,7 @@
    ],
    "start_word": 65871,
    "words": 203,
-   "page": 8,
+   "page": 488,
    "flags": {
     "added since earlier version": true,
     "spending": true,
@@ -5281,7 +5281,7 @@
    ],
    "start_word": 66074,
    "words": 47,
-   "page": 8,
+   "page": 490,
    "flags": {
     "amends/repeals other law": true,
     "position": 51
@@ -5300,7 +5300,7 @@
    ],
    "start_word": 66121,
    "words": 24,
-   "page": 8,
+   "page": 490,
    "flags": {
     "amends/repeals other law": true,
     "position": 51
@@ -5319,7 +5319,7 @@
    ],
    "start_word": 66145,
    "words": 24,
-   "page": 8,
+   "page": 491,
    "flags": {
     "amends/repeals other law": true,
     "position": 51
@@ -5338,7 +5338,7 @@
    ],
    "start_word": 66169,
    "words": 24,
-   "page": 8,
+   "page": 491,
    "flags": {
     "amends/repeals other law": true,
     "position": 51
@@ -5357,7 +5357,7 @@
    ],
    "start_word": 66193,
    "words": 445,
-   "page": 8,
+   "page": 491,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -5382,7 +5382,7 @@
    ],
    "start_word": 66638,
    "words": 317,
-   "page": 8,
+   "page": 495,
    "flags": {
     "spending": true,
     "new authority": true,
@@ -5407,7 +5407,7 @@
    ],
    "start_word": 66955,
    "words": 24,
-   "page": 8,
+   "page": 498,
    "flags": {
     "amends/repeals other law": true,
     "position": 51
@@ -5426,7 +5426,7 @@
    ],
    "start_word": 66979,
    "words": 24,
-   "page": 8,
+   "page": 498,
    "flags": {
     "amends/repeals other law": true,
     "position": 51
@@ -5445,7 +5445,7 @@
    ],
    "start_word": 67003,
    "words": 24,
-   "page": 8,
+   "page": 498,
    "flags": {
     "amends/repeals other law": true,
     "position": 52
@@ -5466,7 +5466,7 @@
    ],
    "start_word": 67027,
    "words": 32,
-   "page": 8,
+   "page": 498,
    "flags": {
     "amends/repeals other law": true,
     "position": 52
@@ -5485,7 +5485,7 @@
    ],
    "start_word": 67059,
    "words": 65,
-   "page": 9,
+   "page": 499,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -5510,7 +5510,7 @@
    ],
    "start_word": 67124,
    "words": 612,
-   "page": 9,
+   "page": 499,
    "flags": {
     "rewritten since earlier version": 38,
     "amends/repeals other law": true,
@@ -5534,7 +5534,7 @@
    ],
    "start_word": 67736,
    "words": 68,
-   "page": 9,
+   "page": 504,
    "flags": {
     "amends/repeals other law": true,
     "position": 52
@@ -5555,7 +5555,7 @@
    ],
    "start_word": 67804,
    "words": 30,
-   "page": 9,
+   "page": 504,
    "flags": {
     "amends/repeals other law": true,
     "position": 52
@@ -5575,7 +5575,7 @@
    ],
    "start_word": 67834,
    "words": 127,
-   "page": 9,
+   "page": 505,
    "flags": {
     "amends/repeals other law": true,
     "position": 52
@@ -5594,7 +5594,7 @@
    ],
    "start_word": 67961,
    "words": 18,
-   "page": 9,
+   "page": 506,
    "flags": {
     "amends/repeals other law": true,
     "position": 52
@@ -5613,7 +5613,7 @@
    ],
    "start_word": 67979,
    "words": 237,
-   "page": 9,
+   "page": 506,
    "flags": {
     "amends/repeals other law": true,
     "position": 52
@@ -5632,7 +5632,7 @@
    ],
    "start_word": 68216,
    "words": 22,
-   "page": 9,
+   "page": 508,
    "flags": {
     "amends/repeals other law": true,
     "position": 52
@@ -5651,7 +5651,7 @@
    ],
    "start_word": 68238,
    "words": 23,
-   "page": 9,
+   "page": 508,
    "flags": {
     "amends/repeals other law": true,
     "position": 52
@@ -5671,7 +5671,7 @@
    ],
    "start_word": 68261,
    "words": 44,
-   "page": 9,
+   "page": 509,
    "flags": {
     "amends/repeals other law": true,
     "drafting check": [
@@ -5696,7 +5696,7 @@
    ],
    "start_word": 68305,
    "words": 905,
-   "page": 9,
+   "page": 509,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -5731,7 +5731,7 @@
    ],
    "start_word": 69210,
    "words": 210,
-   "page": 9,
+   "page": 516,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -5756,7 +5756,7 @@
    ],
    "start_word": 69420,
    "words": 26,
-   "page": 9,
+   "page": 517,
    "flags": {
     "amends/repeals other law": true,
     "repeal": true,
@@ -5776,7 +5776,7 @@
    ],
    "start_word": 69446,
    "words": 56,
-   "page": 9,
+   "page": 517,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -5799,7 +5799,7 @@
    ],
    "start_word": 69502,
    "words": 345,
-   "page": 9,
+   "page": 518,
    "flags": {
     "also a separate bill": [
      "S 5526 (119th): Agricultural Act of 2026"
@@ -5821,7 +5821,7 @@
    ],
    "start_word": 69847,
    "words": 102,
-   "page": 9,
+   "page": 521,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -5839,7 +5839,7 @@
    "cites": [],
    "start_word": 69949,
    "words": 22,
-   "page": 9,
+   "page": 522,
    "flags": {
     "rewritten since earlier version": 59,
     "amends/repeals other law": true,
@@ -5857,7 +5857,7 @@
    "cites": [],
    "start_word": 69971,
    "words": 69,
-   "page": 9,
+   "page": 522,
    "flags": {
     "names": [
      "located in Athens, Georgia"
@@ -5878,7 +5878,7 @@
    ],
    "start_word": 70040,
    "words": 71,
-   "page": 9,
+   "page": 522,
    "flags": {
     "amends/repeals other law": true,
     "position": 54
@@ -5897,7 +5897,7 @@
    ],
    "start_word": 70111,
    "words": 926,
-   "page": 9,
+   "page": 523,
    "flags": {
     "also a separate bill": [
      "HR 2307 (119th): To establish the Commission on National Agricultural Statistics Service Modernization to modernize the data collection and reporting processes of the National Agricultural Statistics Service, and for other purposes."
@@ -5936,7 +5936,7 @@
    ],
    "start_word": 71037,
    "words": 694,
-   "page": 9,
+   "page": 529,
    "flags": {
     "deadline": true,
     "names": [
@@ -5963,7 +5963,7 @@
    ],
    "start_word": 71731,
    "words": 1748,
-   "page": 9,
+   "page": 534,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -5992,7 +5992,7 @@
    ],
    "start_word": 73479,
    "words": 322,
-   "page": 9,
+   "page": 551,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -6015,7 +6015,7 @@
    ],
    "start_word": 73801,
    "words": 197,
-   "page": 9,
+   "page": 553,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -6038,7 +6038,7 @@
    ],
    "start_word": 73998,
    "words": 122,
-   "page": 9,
+   "page": 554,
    "flags": {
     "position": 57
    },
@@ -6057,7 +6057,7 @@
    ],
    "start_word": 74120,
    "words": 330,
-   "page": 9,
+   "page": 555,
    "flags": {
     "added since earlier version": true,
     "new authority": true,
@@ -6080,7 +6080,7 @@
    "cites": [],
    "start_word": 74450,
    "words": 131,
-   "page": 9,
+   "page": 557,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -6104,7 +6104,7 @@
    ],
    "start_word": 74581,
    "words": 217,
-   "page": 9,
+   "page": 558,
    "flags": {
     "added since earlier version": true,
     "new authority": true,
@@ -6128,7 +6128,7 @@
    ],
    "start_word": 74798,
    "words": 100,
-   "page": 9,
+   "page": 559,
    "flags": {
     "amends/repeals other law": true,
     "exemption/carve-out": true,
@@ -6152,7 +6152,7 @@
    ],
    "start_word": 74898,
    "words": 45,
-   "page": 9,
+   "page": 560,
    "flags": {
     "amends/repeals other law": true,
     "position": 58
@@ -6171,7 +6171,7 @@
    ],
    "start_word": 74943,
    "words": 21,
-   "page": 9,
+   "page": 560,
    "flags": {
     "amends/repeals other law": true,
     "position": 58
@@ -6188,7 +6188,7 @@
    "cites": [],
    "start_word": 74964,
    "words": 102,
-   "page": 9,
+   "page": 561,
    "flags": {
     "added since earlier version": true,
     "new authority": true,
@@ -6209,7 +6209,7 @@
    ],
    "start_word": 75066,
    "words": 21,
-   "page": 9,
+   "page": 561,
    "flags": {
     "amends/repeals other law": true,
     "position": 58
@@ -6228,7 +6228,7 @@
    ],
    "start_word": 75087,
    "words": 21,
-   "page": 9,
+   "page": 562,
    "flags": {
     "amends/repeals other law": true,
     "position": 58
@@ -6248,7 +6248,7 @@
    ],
    "start_word": 75108,
    "words": 867,
-   "page": 9,
+   "page": 562,
    "flags": {
     "also a separate bill": [
      "S 5526 (119th): Agricultural Act of 2026"
@@ -6270,7 +6270,7 @@
    ],
    "start_word": 75975,
    "words": 24,
-   "page": 10,
+   "page": 568,
    "flags": {
     "amends/repeals other law": true,
     "position": 58
@@ -6289,7 +6289,7 @@
    ],
    "start_word": 75999,
    "words": 25,
-   "page": 10,
+   "page": 569,
    "flags": {
     "amends/repeals other law": true,
     "position": 58
@@ -6308,7 +6308,7 @@
    ],
    "start_word": 76024,
    "words": 21,
-   "page": 10,
+   "page": 569,
    "flags": {
     "amends/repeals other law": true,
     "position": 58
@@ -6327,7 +6327,7 @@
    ],
    "start_word": 76045,
    "words": 209,
-   "page": 10,
+   "page": 569,
    "flags": {
     "amends/repeals other law": true,
     "position": 59
@@ -6347,7 +6347,7 @@
    ],
    "start_word": 76254,
    "words": 856,
-   "page": 10,
+   "page": 571,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -6377,7 +6377,7 @@
    ],
    "start_word": 77110,
    "words": 282,
-   "page": 10,
+   "page": 578,
    "flags": {
     "amends/repeals other law": true,
     "names": [
@@ -6402,7 +6402,7 @@
    ],
    "start_word": 77392,
    "words": 71,
-   "page": 10,
+   "page": 580,
    "flags": {
     "amends/repeals other law": true,
     "position": 60
@@ -6424,7 +6424,7 @@
    ],
    "start_word": 77463,
    "words": 954,
-   "page": 10,
+   "page": 581,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -6451,7 +6451,7 @@
    ],
    "start_word": 78417,
    "words": 543,
-   "page": 10,
+   "page": 588,
    "flags": {
     "spending": true,
     "new authority": true,
@@ -6483,7 +6483,7 @@
    ],
    "start_word": 78960,
    "words": 363,
-   "page": 10,
+   "page": 592,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -6505,7 +6505,7 @@
    ],
    "start_word": 79323,
    "words": 23,
-   "page": 10,
+   "page": 595,
    "flags": {
     "amends/repeals other law": true,
     "position": 61
@@ -6524,7 +6524,7 @@
    ],
    "start_word": 79346,
    "words": 23,
-   "page": 10,
+   "page": 595,
    "flags": {
     "amends/repeals other law": true,
     "position": 61
@@ -6543,7 +6543,7 @@
    ],
    "start_word": 79369,
    "words": 22,
-   "page": 10,
+   "page": 596,
    "flags": {
     "amends/repeals other law": true,
     "position": 61
@@ -6562,7 +6562,7 @@
    ],
    "start_word": 79391,
    "words": 105,
-   "page": 10,
+   "page": 596,
    "flags": {
     "amends/repeals other law": true,
     "position": 61
@@ -6583,7 +6583,7 @@
    ],
    "start_word": 79496,
    "words": 308,
-   "page": 10,
+   "page": 597,
    "flags": {
     "deadline": true,
     "exemption/carve-out": true,
@@ -6608,7 +6608,7 @@
    ],
    "start_word": 79804,
    "words": 406,
-   "page": 10,
+   "page": 599,
    "flags": {
     "new authority": true,
     "position": 61
@@ -6627,7 +6627,7 @@
    ],
    "start_word": 80210,
    "words": 394,
-   "page": 10,
+   "page": 602,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -6648,7 +6648,7 @@
    "cites": [],
    "start_word": 80604,
    "words": 407,
-   "page": 10,
+   "page": 604,
    "flags": {
     "added since earlier version": true,
     "new authority": true,
@@ -6678,7 +6678,7 @@
    ],
    "start_word": 81011,
    "words": 284,
-   "page": 10,
+   "page": 607,
    "flags": {
     "amends/repeals other law": true,
     "position": 62
@@ -6698,7 +6698,7 @@
    ],
    "start_word": 81295,
    "words": 392,
-   "page": 10,
+   "page": 609,
    "flags": {
     "also a separate bill": [
      "S 5526 (119th): Agricultural Act of 2026"
@@ -6724,7 +6724,7 @@
    ],
    "start_word": 81687,
    "words": 229,
-   "page": 10,
+   "page": 612,
    "flags": {
     "also a separate bill": [
      "S 5526 (119th): Agricultural Act of 2026"
@@ -6746,7 +6746,7 @@
    ],
    "start_word": 81916,
    "words": 606,
-   "page": 10,
+   "page": 614,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -6769,7 +6769,7 @@
    ],
    "start_word": 82522,
    "words": 65,
-   "page": 10,
+   "page": 619,
    "flags": {
     "also a separate bill": [
      "S 5526 (119th): Agricultural Act of 2026"
@@ -6791,7 +6791,7 @@
    ],
    "start_word": 82587,
    "words": 102,
-   "page": 10,
+   "page": 620,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -6815,7 +6815,7 @@
    ],
    "start_word": 82689,
    "words": 201,
-   "page": 10,
+   "page": 620,
    "flags": {
     "position": 64
    },
@@ -6833,7 +6833,7 @@
    ],
    "start_word": 82890,
    "words": 309,
-   "page": 10,
+   "page": 621,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -6853,7 +6853,7 @@
    "cites": [],
    "start_word": 83199,
    "words": 40,
-   "page": 10,
+   "page": 624,
    "flags": {
     "amends/repeals other law": true,
     "position": 64
@@ -6870,7 +6870,7 @@
    "cites": [],
    "start_word": 83239,
    "words": 50,
-   "page": 10,
+   "page": 624,
    "flags": {
     "amends/repeals other law": true,
     "position": 64
@@ -6889,7 +6889,7 @@
    ],
    "start_word": 83289,
    "words": 329,
-   "page": 10,
+   "page": 624,
    "flags": {
     "added since earlier version": true,
     "dollar amounts": true,
@@ -6916,7 +6916,7 @@
    ],
    "start_word": 83618,
    "words": 274,
-   "page": 10,
+   "page": 627,
    "flags": {
     "amends/repeals other law": true,
     "dollar amounts": true,
@@ -6942,7 +6942,7 @@
    ],
    "start_word": 83892,
    "words": 258,
-   "page": 10,
+   "page": 629,
    "flags": {
     "amends/repeals other law": true,
     "position": 65
@@ -6959,7 +6959,7 @@
    "cites": [],
    "start_word": 84150,
    "words": 292,
-   "page": 10,
+   "page": 630,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -6985,7 +6985,7 @@
    ],
    "start_word": 84442,
    "words": 1363,
-   "page": 10,
+   "page": 632,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -7013,7 +7013,7 @@
    ],
    "start_word": 85805,
    "words": 23,
-   "page": 10,
+   "page": 643,
    "flags": {
     "amends/repeals other law": true,
     "position": 66
@@ -7032,7 +7032,7 @@
    ],
    "start_word": 85828,
    "words": 120,
-   "page": 10,
+   "page": 643,
    "flags": {
     "amends/repeals other law": true,
     "position": 66
@@ -7049,7 +7049,7 @@
    "cites": [],
    "start_word": 85948,
    "words": 761,
-   "page": 10,
+   "page": 644,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -7074,7 +7074,7 @@
    ],
    "start_word": 86709,
    "words": 194,
-   "page": 10,
+   "page": 650,
    "flags": {
     "exemption/carve-out": true,
     "position": 67
@@ -7103,7 +7103,7 @@
    ],
    "start_word": 86903,
    "words": 933,
-   "page": 10,
+   "page": 651,
    "flags": {
     "new authority": true,
     "names": [
@@ -7127,7 +7127,7 @@
    ],
    "start_word": 87836,
    "words": 181,
-   "page": 11,
+   "page": 657,
    "flags": {
     "amends/repeals other law": true,
     "position": 68
@@ -7147,7 +7147,7 @@
    ],
    "start_word": 88017,
    "words": 77,
-   "page": 11,
+   "page": 659,
    "flags": {
     "position": 68
    },
@@ -7165,7 +7165,7 @@
    ],
    "start_word": 88094,
    "words": 163,
-   "page": 11,
+   "page": 659,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -7186,7 +7186,7 @@
    ],
    "start_word": 88257,
    "words": 259,
-   "page": 11,
+   "page": 660,
    "flags": {
     "exemption/carve-out": true,
     "position": 68
@@ -7205,7 +7205,7 @@
    ],
    "start_word": 88516,
    "words": 716,
-   "page": 11,
+   "page": 662,
    "flags": {
     "also a separate bill": [
      "HR 5866 (119th): To require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes."
@@ -7234,7 +7234,7 @@
    ],
    "start_word": 89232,
    "words": 35,
-   "page": 11,
+   "page": 667,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -7252,7 +7252,7 @@
    "cites": [],
    "start_word": 89267,
    "words": 254,
-   "page": 11,
+   "page": 667,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -7280,7 +7280,7 @@
    ],
    "start_word": 89521,
    "words": 126,
-   "page": 11,
+   "page": 669,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -7298,7 +7298,7 @@
    "cites": [],
    "start_word": 89647,
    "words": 11,
-   "page": 11,
+   "page": 670,
    "flags": {
     "position": 69
    },
@@ -7314,7 +7314,7 @@
    "cites": [],
    "start_word": 89658,
    "words": 290,
-   "page": 11,
+   "page": 670,
    "flags": {
     "added since earlier version": true,
     "position": 69
@@ -7331,7 +7331,7 @@
    "cites": [],
    "start_word": 89948,
    "words": 119,
-   "page": 11,
+   "page": 672,
    "flags": {
     "added since earlier version": true,
     "new authority": true,
@@ -7353,7 +7353,7 @@
    ],
    "start_word": 90067,
    "words": 566,
-   "page": 11,
+   "page": 673,
    "flags": {
     "added since earlier version": true,
     "new authority": true,
@@ -7379,7 +7379,7 @@
    "cites": [],
    "start_word": 90633,
    "words": 138,
-   "page": 11,
+   "page": 677,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -7402,7 +7402,7 @@
    ],
    "start_word": 90771,
    "words": 698,
-   "page": 11,
+   "page": 678,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -7426,7 +7426,7 @@
    ],
    "start_word": 91469,
    "words": 419,
-   "page": 11,
+   "page": 684,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -7452,7 +7452,7 @@
    "cites": [],
    "start_word": 91888,
    "words": 180,
-   "page": 11,
+   "page": 687,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -7473,7 +7473,7 @@
    "cites": [],
    "start_word": 92068,
    "words": 377,
-   "page": 11,
+   "page": 688,
    "flags": {
     "added since earlier version": true,
     "names": [
@@ -7500,7 +7500,7 @@
    ],
    "start_word": 92445,
    "words": 977,
-   "page": 11,
+   "page": 691,
    "flags": {
     "added since earlier version": true,
     "new authority": true,
@@ -7529,7 +7529,7 @@
    ],
    "start_word": 93422,
    "words": 799,
-   "page": 11,
+   "page": 699,
    "flags": {
     "added since earlier version": true,
     "also a separate bill": [
@@ -7552,7 +7552,7 @@
    ],
    "start_word": 94221,
    "words": 250,
-   "page": 11,
+   "page": 705,
    "flags": {
     "added since earlier version": true,
     "also a separate bill": [
@@ -7584,7 +7584,7 @@
    ],
    "start_word": 94471,
    "words": 194,
-   "page": 11,
+   "page": 707,
    "flags": {
     "added since earlier version": true,
     "position": 73
@@ -7601,7 +7601,7 @@
    "cites": [],
    "start_word": 94665,
    "words": 231,
-   "page": 11,
+   "page": 709,
    "flags": {
     "added since earlier version": true,
     "new authority": true,
@@ -7619,7 +7619,7 @@
    "cites": [],
    "start_word": 94896,
    "words": 147,
-   "page": 11,
+   "page": 711,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -7643,7 +7643,7 @@
    ],
    "start_word": 95043,
    "words": 181,
-   "page": 11,
+   "page": 712,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -7668,7 +7668,7 @@
    ],
    "start_word": 95224,
    "words": 546,
-   "page": 11,
+   "page": 713,
    "flags": {
     "added since earlier version": true,
     "also a separate bill": [
@@ -7699,7 +7699,7 @@
    ],
    "start_word": 95770,
    "words": 26,
-   "page": 11,
+   "page": 716,
    "flags": {
     "amends/repeals other law": true,
     "position": 74
@@ -7718,7 +7718,7 @@
    ],
    "start_word": 95796,
    "words": 564,
-   "page": 11,
+   "page": 717,
    "flags": {
     "amends/repeals other law": true,
     "position": 74
@@ -7737,7 +7737,7 @@
    ],
    "start_word": 96360,
    "words": 492,
-   "page": 11,
+   "page": 722,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -7763,7 +7763,7 @@
    ],
    "start_word": 96852,
    "words": 139,
-   "page": 11,
+   "page": 726,
    "flags": {
     "amends/repeals other law": true,
     "position": 74
@@ -7782,7 +7782,7 @@
    ],
    "start_word": 96991,
    "words": 23,
-   "page": 11,
+   "page": 728,
    "flags": {
     "amends/repeals other law": true,
     "position": 75
@@ -7801,7 +7801,7 @@
    ],
    "start_word": 97014,
    "words": 17,
-   "page": 11,
+   "page": 728,
    "flags": {
     "amends/repeals other law": true,
     "repeal": true,
@@ -7821,7 +7821,7 @@
    ],
    "start_word": 97031,
    "words": 674,
-   "page": 11,
+   "page": 728,
    "flags": {
     "rewritten since earlier version": 39,
     "also a separate bill": [
@@ -7849,7 +7849,7 @@
    ],
    "start_word": 97705,
    "words": 36,
-   "page": 11,
+   "page": 733,
    "flags": {
     "amends/repeals other law": true,
     "position": 75
@@ -7868,7 +7868,7 @@
    ],
    "start_word": 97741,
    "words": 23,
-   "page": 11,
+   "page": 733,
    "flags": {
     "amends/repeals other law": true,
     "position": 75
@@ -7887,7 +7887,7 @@
    ],
    "start_word": 97764,
    "words": 17,
-   "page": 11,
+   "page": 733,
    "flags": {
     "amends/repeals other law": true,
     "repeal": true,
@@ -7911,7 +7911,7 @@
    ],
    "start_word": 97781,
    "words": 600,
-   "page": 11,
+   "page": 733,
    "flags": {
     "amends/repeals other law": true,
     "position": 75
@@ -7935,7 +7935,7 @@
    ],
    "start_word": 98381,
    "words": 586,
-   "page": 11,
+   "page": 738,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -7954,7 +7954,7 @@
    "cites": [],
    "start_word": 98967,
    "words": 99,
-   "page": 11,
+   "page": 743,
    "flags": {
     "new authority": true,
     "position": 76
@@ -7973,7 +7973,7 @@
    ],
    "start_word": 99066,
    "words": 773,
-   "page": 11,
+   "page": 743,
    "flags": {
     "added since earlier version": true,
     "new authority": true,
@@ -8003,7 +8003,7 @@
    ],
    "start_word": 99839,
    "words": 28,
-   "page": 11,
+   "page": 749,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -8023,7 +8023,7 @@
    ],
    "start_word": 99867,
    "words": 301,
-   "page": 11,
+   "page": 749,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -8044,7 +8044,7 @@
    ],
    "start_word": 100168,
    "words": 646,
-   "page": 11,
+   "page": 750,
    "flags": {
     "added since earlier version": true,
     "spending": true,
@@ -8079,7 +8079,7 @@
    ],
    "start_word": 100814,
    "words": 195,
-   "page": 12,
+   "page": 756,
    "flags": {
     "amends/repeals other law": true,
     "position": 78
@@ -8098,7 +8098,7 @@
    ],
    "start_word": 101009,
    "words": 22,
-   "page": 12,
+   "page": 758,
    "flags": {
     "amends/repeals other law": true,
     "position": 78
@@ -8117,7 +8117,7 @@
    ],
    "start_word": 101031,
    "words": 556,
-   "page": 12,
+   "page": 758,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -8141,7 +8141,7 @@
    ],
    "start_word": 101587,
    "words": 20,
-   "page": 12,
+   "page": 763,
    "flags": {
     "amends/repeals other law": true,
     "position": 78
@@ -8162,7 +8162,7 @@
    ],
    "start_word": 101607,
    "words": 1338,
-   "page": 12,
+   "page": 763,
    "flags": {
     "new authority": true,
     "overrides other law": true,
@@ -8187,7 +8187,7 @@
    ],
    "start_word": 102945,
    "words": 1858,
-   "page": 12,
+   "page": 774,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -8214,7 +8214,7 @@
    ],
    "start_word": 104803,
    "words": 47,
-   "page": 12,
+   "page": 787,
    "flags": {
     "amends/repeals other law": true,
     "position": 81
@@ -8233,7 +8233,7 @@
    ],
    "start_word": 104850,
    "words": 675,
-   "page": 12,
+   "page": 788,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -8257,7 +8257,7 @@
    ],
    "start_word": 105525,
    "words": 130,
-   "page": 12,
+   "page": 794,
    "flags": {
     "also a separate bill": [
      "S 5526 (119th): Agricultural Act of 2026"
@@ -8283,7 +8283,7 @@
    ],
    "start_word": 105655,
    "words": 244,
-   "page": 12,
+   "page": 795,
    "flags": {
     "amends/repeals other law": true,
     "position": 81
@@ -8304,7 +8304,7 @@
    ],
    "start_word": 105899,
    "words": 160,
-   "page": 12,
+   "page": 797,
    "flags": {
     "amends/repeals other law": true,
     "position": 81
@@ -8321,7 +8321,7 @@
    "cites": [],
    "start_word": 106059,
    "words": 138,
-   "page": 12,
+   "page": 798,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -8343,7 +8343,7 @@
    ],
    "start_word": 106197,
    "words": 134,
-   "page": 12,
+   "page": 799,
    "flags": {
     "amends/repeals other law": true,
     "position": 82
@@ -8362,7 +8362,7 @@
    ],
    "start_word": 106331,
    "words": 150,
-   "page": 12,
+   "page": 800,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -8385,7 +8385,7 @@
    ],
    "start_word": 106481,
    "words": 522,
-   "page": 12,
+   "page": 801,
    "flags": {
     "added since earlier version": true,
     "new authority": true,
@@ -8414,7 +8414,7 @@
    ],
    "start_word": 107003,
    "words": 944,
-   "page": 12,
+   "page": 805,
    "flags": {
     "amends/repeals other law": true,
     "exemption/carve-out": true,
@@ -8439,7 +8439,7 @@
    ],
    "start_word": 107947,
    "words": 440,
-   "page": 12,
+   "page": 812,
    "flags": {
     "amends/repeals other law": true,
     "position": 83
@@ -8459,7 +8459,7 @@
    ],
    "start_word": 108387,
    "words": 272,
-   "page": 12,
+   "page": 816,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -8482,7 +8482,7 @@
    ],
    "start_word": 108659,
    "words": 272,
-   "page": 12,
+   "page": 818,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -8504,7 +8504,7 @@
    ],
    "start_word": 108931,
    "words": 108,
-   "page": 12,
+   "page": 821,
    "flags": {
     "amends/repeals other law": true,
     "names": [
@@ -8528,7 +8528,7 @@
    ],
    "start_word": 109039,
    "words": 341,
-   "page": 12,
+   "page": 821,
    "flags": {
     "deadline": true,
     "position": 84
@@ -8548,7 +8548,7 @@
    ],
    "start_word": 109380,
    "words": 308,
-   "page": 12,
+   "page": 824,
    "flags": {
     "spending": true,
     "new authority": true,
@@ -8575,7 +8575,7 @@
    ],
    "start_word": 109688,
    "words": 541,
-   "page": 12,
+   "page": 826,
    "flags": {
     "amends/repeals other law": true,
     "deadline": true,
@@ -8598,7 +8598,7 @@
    ],
    "start_word": 110229,
    "words": 201,
-   "page": 12,
+   "page": 830,
    "flags": {
     "amends/repeals other law": true,
     "exemption/carve-out": true,
@@ -8618,7 +8618,7 @@
    ],
    "start_word": 110430,
    "words": 69,
-   "page": 12,
+   "page": 832,
    "flags": {
     "amends/repeals other law": true,
     "position": 85
@@ -8637,7 +8637,7 @@
    ],
    "start_word": 110499,
    "words": 53,
-   "page": 12,
+   "page": 832,
    "flags": {
     "amends/repeals other law": true,
     "position": 85
@@ -8658,7 +8658,7 @@
    ],
    "start_word": 110552,
    "words": 140,
-   "page": 12,
+   "page": 832,
    "flags": {
     "also a separate bill": [
      "S 5526 (119th): Agricultural Act of 2026"
@@ -8680,7 +8680,7 @@
    ],
    "start_word": 110692,
    "words": 97,
-   "page": 12,
+   "page": 833,
    "flags": {
     "amends/repeals other law": true,
     "position": 85
@@ -8700,7 +8700,7 @@
    ],
    "start_word": 110789,
    "words": 70,
-   "page": 12,
+   "page": 834,
    "flags": {
     "amends/repeals other law": true,
     "position": 85
@@ -8719,7 +8719,7 @@
    ],
    "start_word": 110859,
    "words": 389,
-   "page": 12,
+   "page": 834,
    "flags": {
     "amends/repeals other law": true,
     "position": 85
@@ -8738,7 +8738,7 @@
    ],
    "start_word": 111248,
    "words": 181,
-   "page": 12,
+   "page": 837,
    "flags": {
     "amends/repeals other law": true,
     "position": 86
@@ -8757,7 +8757,7 @@
    ],
    "start_word": 111429,
    "words": 222,
-   "page": 12,
+   "page": 839,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -8780,7 +8780,7 @@
    ],
    "start_word": 111651,
    "words": 395,
-   "page": 12,
+   "page": 841,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -8808,7 +8808,7 @@
    ],
    "start_word": 112046,
    "words": 128,
-   "page": 12,
+   "page": 843,
    "flags": {
     "amends/repeals other law": true,
     "deadline": true,
@@ -8832,7 +8832,7 @@
    ],
    "start_word": 112174,
    "words": 415,
-   "page": 12,
+   "page": 844,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -8856,7 +8856,7 @@
    ],
    "start_word": 112589,
    "words": 2057,
-   "page": 12,
+   "page": 847,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -8883,7 +8883,7 @@
    ],
    "start_word": 114646,
    "words": 327,
-   "page": 13,
+   "page": 863,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -8908,7 +8908,7 @@
    ],
    "start_word": 114973,
    "words": 211,
-   "page": 13,
+   "page": 865,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -8931,7 +8931,7 @@
    "cites": [],
    "start_word": 115184,
    "words": 163,
-   "page": 13,
+   "page": 866,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -8954,7 +8954,7 @@
    ],
    "start_word": 115347,
    "words": 258,
-   "page": 13,
+   "page": 868,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -8978,7 +8978,7 @@
    ],
    "start_word": 115605,
    "words": 242,
-   "page": 13,
+   "page": 869,
    "flags": {
     "amends/repeals other law": true,
     "position": 89
@@ -8998,7 +8998,7 @@
    ],
    "start_word": 115847,
    "words": 363,
-   "page": 13,
+   "page": 871,
    "flags": {
     "also a separate bill": [
      "HR 388 (119th): Cattle Fever Tick Eradication Program Enhancement Act"
@@ -9024,7 +9024,7 @@
    ],
    "start_word": 116210,
    "words": 137,
-   "page": 13,
+   "page": 874,
    "flags": {
     "amends/repeals other law": true,
     "position": 89
@@ -9043,7 +9043,7 @@
    ],
    "start_word": 116347,
    "words": 208,
-   "page": 13,
+   "page": 875,
    "flags": {
     "new authority": true,
     "amends/repeals other law": true,
@@ -9065,7 +9065,7 @@
    ],
    "start_word": 116555,
    "words": 998,
-   "page": 13,
+   "page": 876,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -9088,7 +9088,7 @@
    "cites": [],
    "start_word": 117553,
    "words": 277,
-   "page": 13,
+   "page": 883,
    "flags": {
     "position": 90
    },
@@ -9104,7 +9104,7 @@
    "cites": [],
    "start_word": 117830,
    "words": 338,
-   "page": 13,
+   "page": 885,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -9128,7 +9128,7 @@
    ],
    "start_word": 118168,
    "words": 394,
-   "page": 13,
+   "page": 887,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -9153,7 +9153,7 @@
    ],
    "start_word": 118562,
    "words": 134,
-   "page": 13,
+   "page": 890,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -9174,7 +9174,7 @@
    ],
    "start_word": 118696,
    "words": 447,
-   "page": 13,
+   "page": 891,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -9199,7 +9199,7 @@
    ],
    "start_word": 119143,
    "words": 194,
-   "page": 13,
+   "page": 894,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -9222,7 +9222,7 @@
    ],
    "start_word": 119337,
    "words": 573,
-   "page": 13,
+   "page": 895,
    "flags": {
     "amends/repeals other law": true,
     "drafting check": [
@@ -9251,7 +9251,7 @@
    ],
    "start_word": 119910,
    "words": 217,
-   "page": 13,
+   "page": 899,
    "flags": {
     "amends/repeals other law": true,
     "position": 92
@@ -9273,7 +9273,7 @@
    ],
    "start_word": 120127,
    "words": 1068,
-   "page": 13,
+   "page": 900,
    "flags": {
     "deadline": true,
     "exemption/carve-out": true,
@@ -9303,7 +9303,7 @@
    ],
    "start_word": 121195,
    "words": 470,
-   "page": 13,
+   "page": 908,
    "flags": {
     "amends/repeals other law": true,
     "exemption/carve-out": true,
@@ -9328,7 +9328,7 @@
    ],
    "start_word": 121665,
    "words": 22,
-   "page": 13,
+   "page": 912,
    "flags": {
     "amends/repeals other law": true,
     "position": 94
@@ -9347,7 +9347,7 @@
    ],
    "start_word": 121687,
    "words": 43,
-   "page": 13,
+   "page": 912,
    "flags": {
     "amends/repeals other law": true,
     "position": 94
@@ -9366,7 +9366,7 @@
    ],
    "start_word": 121730,
    "words": 47,
-   "page": 13,
+   "page": 912,
    "flags": {
     "amends/repeals other law": true,
     "position": 94
@@ -9387,7 +9387,7 @@
    ],
    "start_word": 121777,
    "words": 134,
-   "page": 13,
+   "page": 912,
    "flags": {
     "amends/repeals other law": true,
     "position": 94
@@ -9407,7 +9407,7 @@
    ],
    "start_word": 121911,
    "words": 660,
-   "page": 13,
+   "page": 913,
    "flags": {
     "amends/repeals other law": true,
     "penalty": true,
@@ -9436,7 +9436,7 @@
    ],
    "start_word": 122571,
    "words": 572,
-   "page": 13,
+   "page": 918,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -9460,7 +9460,7 @@
    ],
    "start_word": 123143,
    "words": 571,
-   "page": 13,
+   "page": 922,
    "flags": {
     "amends/repeals other law": true,
     "position": 95
@@ -9481,7 +9481,7 @@
    ],
    "start_word": 123714,
    "words": 283,
-   "page": 13,
+   "page": 926,
    "flags": {
     "amends/repeals other law": true,
     "repeal": true,
@@ -9506,7 +9506,7 @@
    ],
    "start_word": 123997,
    "words": 340,
-   "page": 13,
+   "page": 928,
    "flags": {
     "deadline": true,
     "amends/repeals other law": true,
@@ -9529,7 +9529,7 @@
    ],
    "start_word": 124337,
    "words": 259,
-   "page": 13,
+   "page": 931,
    "flags": {
     "added since earlier version": true,
     "overrides other law": true,
@@ -9552,7 +9552,7 @@
    ],
    "start_word": 124596,
    "words": 304,
-   "page": 14,
+   "page": 932,
    "flags": {
     "also a separate bill": [
      "HR 6385 (119th): Farm Transitions Act of 2025"
@@ -9580,7 +9580,7 @@
    ],
    "start_word": 124900,
    "words": 20,
-   "page": 14,
+   "page": 935,
    "flags": {
     "amends/repeals other law": true,
     "position": 96
@@ -9599,7 +9599,7 @@
    ],
    "start_word": 124920,
    "words": 20,
-   "page": 14,
+   "page": 935,
    "flags": {
     "amends/repeals other law": true,
     "position": 96
@@ -9618,7 +9618,7 @@
    ],
    "start_word": 124940,
    "words": 195,
-   "page": 14,
+   "page": 935,
    "flags": {
     "amends/repeals other law": true,
     "position": 96
@@ -9637,7 +9637,7 @@
    ],
    "start_word": 125135,
    "words": 191,
-   "page": 14,
+   "page": 937,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -9660,7 +9660,7 @@
    ],
    "start_word": 125326,
    "words": 266,
-   "page": 14,
+   "page": 938,
    "flags": {
     "amends/repeals other law": true,
     "deadline": true,
@@ -9683,7 +9683,7 @@
    ],
    "start_word": 125592,
    "words": 20,
-   "page": 14,
+   "page": 940,
    "flags": {
     "amends/repeals other law": true,
     "position": 97
@@ -9700,7 +9700,7 @@
    "cites": [],
    "start_word": 125612,
    "words": 129,
-   "page": 14,
+   "page": 940,
    "flags": {
     "deadline": true,
     "deadlines": [
@@ -9720,7 +9720,7 @@
    "cites": [],
    "start_word": 125741,
    "words": 392,
-   "page": 14,
+   "page": 941,
    "flags": {
     "new authority": true,
     "deadline": true,
@@ -9745,7 +9745,7 @@
    ],
    "start_word": 126133,
    "words": 94,
-   "page": 14,
+   "page": 944,
    "flags": {
     "amends/repeals other law": true,
     "position": 97
@@ -9762,7 +9762,7 @@
    "cites": [],
    "start_word": 126227,
    "words": 103,
-   "page": 14,
+   "page": 945,
    "flags": {
     "added since earlier version": true,
     "position": 97
@@ -9779,7 +9779,7 @@
    "cites": [],
    "start_word": 126330,
    "words": 576,
-   "page": 14,
+   "page": 946,
    "flags": {
     "added since earlier version": true,
     "new authority": true,
@@ -9804,7 +9804,7 @@
    ],
    "start_word": 126906,
    "words": 661,
-   "page": 14,
+   "page": 950,
    "flags": {
     "added since earlier version": true,
     "also a separate bill": [
@@ -9831,7 +9831,7 @@
    "cites": [],
    "start_word": 127567,
    "words": 109,
-   "page": 14,
+   "page": 955,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -9854,7 +9854,7 @@
    ],
    "start_word": 127676,
    "words": 200,
-   "page": 14,
+   "page": 956,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -9881,7 +9881,7 @@
    ],
    "start_word": 127876,
    "words": 241,
-   "page": 14,
+   "page": 958,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -9903,7 +9903,7 @@
    "cites": [],
    "start_word": 128117,
    "words": 136,
-   "page": 14,
+   "page": 959,
    "flags": {
     "added since earlier version": true,
     "deadline": true,
@@ -9927,7 +9927,7 @@
    "cites": [],
    "start_word": 128253,
    "words": 142,
-   "page": 14,
+   "page": 960,
    "flags": {
     "added since earlier version": true,
     "also a separate bill": [
@@ -9954,7 +9954,7 @@
    ],
    "start_word": 128395,
    "words": 139,
-   "page": 14,
+   "page": 961,
    "flags": {
     "added since earlier version": true,
     "new authority": true,
@@ -9980,7 +9980,7 @@
    ],
    "start_word": 128534,
    "words": 716,
-   "page": 14,
+   "page": 962,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -10004,7 +10004,7 @@
    ],
    "start_word": 129250,
    "words": 143,
-   "page": 14,
+   "page": 968,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -10028,7 +10028,7 @@
    ],
    "start_word": 129393,
    "words": 80,
-   "page": 14,
+   "page": 969,
    "flags": {
     "added since earlier version": true,
     "also a separate bill": [
@@ -10052,7 +10052,7 @@
    ],
    "start_word": 129473,
    "words": 67,
-   "page": 14,
+   "page": 969,
    "flags": {
     "rewritten since earlier version": 16,
     "amends/repeals other law": true,
@@ -10072,7 +10072,7 @@
    ],
    "start_word": 129540,
    "words": 143,
-   "page": 14,
+   "page": 970,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -10092,7 +10092,7 @@
    ],
    "start_word": 129683,
    "words": 66,
-   "page": 14,
+   "page": 971,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -10112,7 +10112,7 @@
    ],
    "start_word": 129749,
    "words": 23,
-   "page": 14,
+   "page": 971,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -10132,7 +10132,7 @@
    ],
    "start_word": 129772,
    "words": 32,
-   "page": 14,
+   "page": 971,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -10152,7 +10152,7 @@
    ],
    "start_word": 129804,
    "words": 43,
-   "page": 14,
+   "page": 972,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -10172,7 +10172,7 @@
    ],
    "start_word": 129847,
    "words": 23,
-   "page": 14,
+   "page": 972,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -10192,7 +10192,7 @@
    ],
    "start_word": 129870,
    "words": 107,
-   "page": 14,
+   "page": 972,
    "flags": {
     "added since earlier version": true,
     "amends/repeals other law": true,
@@ -10212,7 +10212,7 @@
    ],
    "start_word": 129977,
    "words": 50,
-   "page": 14,
+   "page": 973,
    "flags": {
     "rewritten since earlier version": 8,
     "amends/repeals other law": true,
@@ -10232,7 +10232,7 @@
    ],
    "start_word": 130027,
    "words": 77,
-   "page": 14,
+   "page": 973,
    "flags": {
     "added since earlier version": true,
     "overrides other law": true,
