@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pork Tracker v1: a section-by-section flag report for a U.S. bill.
+"""Bill Audit v1: a section-by-section flag report for a U.S. bill.
 
 What it does
   1. Finds a bill (Congress.gov API) and its text versions.
@@ -15,12 +15,12 @@ What it does
 Flags are text pattern matches, not judgments. A flag means "look here".
 
 Usage
-  python3 pork_tracker.py review 119 hr 185                 # latest text version
-  python3 pork_tracker.py review 119 hr 185 --version enr   # a given version
-  python3 pork_tracker.py review 119 hr 185 --track         # add tracking
-  python3 pork_tracker.py find 119 --laws                   # recent enacted laws
-  python3 pork_tracker.py find 119 --type hr --title farm   # recent bills by title word
-  python3 pork_tracker.py review --xml bill.xml [--pdf bill.pdf] [--summary sum.txt]
+  python3 bill_audit.py review 119 hr 185                 # latest text version
+  python3 bill_audit.py review 119 hr 185 --version enr   # a given version
+  python3 bill_audit.py review 119 hr 185 --track         # add tracking
+  python3 bill_audit.py find 119 --laws                   # recent enacted laws
+  python3 bill_audit.py find 119 --type hr --title farm   # recent bills by title word
+  python3 bill_audit.py review --xml bill.xml [--pdf bill.pdf] [--summary sum.txt]
 
 Key: set API_DATA_GOV_KEY (free at https://api.data.gov/signup/). DEMO_KEY is
 used if unset; it has low rate limits. govinfo content/bulkdata need no key.
@@ -50,7 +50,7 @@ from datetime import date
 API_KEY = os.environ.get("API_DATA_GOV_KEY") or "DEMO_KEY"
 CONGRESS_API = "https://api.congress.gov/v3"
 GOVINFO = "https://www.govinfo.gov"
-UA = "pork-tracker/1.0"
+UA = "bill-audit/1.0"
 VERSION_ORDER = ["enr", "eas", "eah", "ras", "rah", "rfs", "rds", "es", "eh",
                  "pcs", "pch", "rs", "rh", "rts", "is", "ih"]
 
@@ -729,7 +729,7 @@ def build_report(meta, units, summary_text, summary_src, bill_label, version, pa
     rep = [u for u in units if "repeal" in u.flags]
     amd = [u for u in units if "amends/repeals other law" in u.flags]
     pg = lambda u: str(u.page) if u.page else "-"
-    L = [f"# Pork Tracker report: {bill_label}", ""]
+    L = [f"# Bill Audit report: {bill_label}", ""]
     L.append(f"- **Version:** {version or 'n/a'}{(' (' + meta['stage'] + ')') if meta.get('stage') else ''}")
     L.append(f"- **Official title:** {meta['official_title'] or 'n/a'}")
     if meta["short_titles"]:
@@ -930,7 +930,7 @@ def cmd_review(a):
     bill_label = (f"{a.type.upper()} {a.number}, {a.congress}th Congress" if a.number else meta["legis_num"] or "bill")
     report = build_report(meta, units, summary_text, summary_src, bill_label, version, len(pages) or None, sources, tracking,
                           compared_to, related)
-    out = a.out or f"pork-tracker-{a.congress or ''}{(a.type or '').lower()}{a.number or ''}{version or ''}.md".replace("--", "-")
+    out = a.out or f"bill-audit-{a.congress or ''}{(a.type or '').lower()}{a.number or ''}{version or ''}.md".replace("--", "-")
     with open(out, "w", encoding="utf-8") as fh:
         fh.write(report)
     if a.json:
@@ -1034,7 +1034,7 @@ def cmd_find(a):
 
 
 def main(argv=None):
-    p = argparse.ArgumentParser(prog="pork_tracker", description="Section-by-section flag report for a U.S. bill.")
+    p = argparse.ArgumentParser(prog="bill_audit", description="Section-by-section flag report for a U.S. bill.")
     sub = p.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("review", help="Review one bill")
     r.add_argument("congress", nargs="?", type=int)
@@ -1059,7 +1059,7 @@ def main(argv=None):
     r.add_argument("--allow-over", action="store_true", help="pass the usage gate (only on Kent's yes)")
     r.add_argument("--sections", action="store_true",
                    help="also write every section's full text (<report>-sections.jsonl) for the search command")
-    r.add_argument("--out", help="report path (default pork-tracker-<bill>.md)")
+    r.add_argument("--out", help="report path (default bill-audit-<bill>.md)")
     r.set_defaults(func=cmd_review)
     q = sub.add_parser("search", help="Find the sections that answer a question (reads a -sections.jsonl file)")
     q.add_argument("sections_file")

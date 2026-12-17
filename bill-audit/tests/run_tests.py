@@ -1,9 +1,9 @@
-"""Self-test for pork_tracker.py on a made-up sample bill (not a real bill).
-Run: python3 -I tests/run_tests.py   (from the pork-tracker folder or anywhere)"""
+"""Self-test for bill_audit.py on a made-up sample bill (not a real bill).
+Run: python3 -I tests/run_tests.py   (from the bill-audit folder or anywhere)"""
 import os, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
-import pork_tracker as pt
+import bill_audit as pt
 
 xml = open(os.path.join(HERE, "sample_bill.xml")).read()
 meta, units = pt.parse_bill(xml)
@@ -40,6 +40,6 @@ top = pt.top_units(units)
 assert top[0].enum == "4", [u.enum for u in top]
 rep = pt.build_report(meta, units, summary, "sample", "H.R. 9999 (sample)", "enr", 4, ["sample"], "", "introduced", [])
 assert "What to look at first" in rep and "4 pages" in rep
-out = os.path.join(tempfile.gettempdir(), "pork-tracker-sample-report.md")
+out = os.path.join(tempfile.gettempdir(), "bill-audit-sample-report.md")
 open(out, "w").write(rep)
 print("All checks passed. Sample report:", out)

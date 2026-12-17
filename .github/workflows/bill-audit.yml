@@ -1,4 +1,4 @@
-name: Pork Tracker
+name: Bill Audit
 
 on:
   workflow_dispatch:
@@ -21,7 +21,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: pork-tracker
+  group: bill-audit
   cancel-in-progress: false
 
 jobs:
@@ -50,27 +50,27 @@ jobs:
           BILL_TYPE="$(echo "$BILL_TYPE" | tr 'A-Z' 'a-z')"
           [[ "$BILL_TYPE" =~ ^(hr|s|hjres|sjres|hconres|sconres|hres|sres)$ ]] || { echo "bad type"; exit 1; }
           [[ -z "$VERSION" || "$VERSION" =~ ^[a-z]{2,4}$ ]] || { echo "bad version"; exit 1; }
-          cd pork-tracker
+          cd bill-audit
           python3 tests/run_tests.py
           DIR="runs/${CONGRESS}${BILL_TYPE}${NUMBER}${VERSION}"
           mkdir -p "$DIR"
           ARGS=(review "$CONGRESS" "$BILL_TYPE" "$NUMBER" --json --flagged-text --sections --out "$DIR/report.md")
           [[ -n "$VERSION" ]] && ARGS+=(--version "$VERSION")
           set +e
-          python3 pork_tracker.py "${ARGS[@]}" > "$DIR/stdout.txt" 2> "$DIR/log.txt"
+          python3 bill_audit.py "${ARGS[@]}" > "$DIR/stdout.txt" 2> "$DIR/log.txt"
           CODE=$?
           set -e
           echo "$CODE" > "$DIR/exit_code.txt"
           cat "$DIR/log.txt"
           echo "exit code $CODE"
-          echo "dir=pork-tracker/$DIR" >> "$GITHUB_OUTPUT"
+          echo "dir=bill-audit/$DIR" >> "$GITHUB_OUTPUT"
       - name: Save results to the repo
         env:
           DIR: ${{ steps.review.outputs.dir }}
         run: |
-          git config user.name "pork-tracker-bot"
+          git config user.name "bill-audit-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$DIR"
-          git commit -m "Pork Tracker run: $DIR" || echo "nothing to commit"
+          git commit -m "Bill Audit run: $DIR" || echo "nothing to commit"
           git pull --rebase -q
           git push

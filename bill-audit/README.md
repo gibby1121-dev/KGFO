@@ -1,4 +1,4 @@
-# Pork Tracker (v1, built Dec 17, 2026)
+# Bill Audit (v1, built Dec 17, 2026)
 
 Section-by-section flag report for a U.S. bill. Plain Python code does the fetching, splitting, counting and flagging. No AI model reads anything unless you choose to hand it the flagged sections.
 
@@ -7,7 +7,7 @@ Section-by-section flag report for a U.S. bill. Plain Python code does the fetch
 Needs Python 3.9 or newer. Page numbers need `pip install pypdf` (or the `pdftotext` command).
 
 ```
-python3 pork_tracker.py review 119 hr 185
+python3 bill_audit.py review 119 hr 185
 ```
 
 Useful options:
@@ -18,7 +18,7 @@ Useful options:
 - `--flagged-text` also writes the full text of the top flagged sections to a second file, for reading.
 - `--json` also writes the data as JSON.
 
-To find bills: `python3 pork_tracker.py find 119 --laws` or `python3 pork_tracker.py find 119 --type hr --title farm`.
+To find bills: `python3 bill_audit.py find 119 --laws` or `python3 bill_audit.py find 119 --type hr --title farm`.
 
 Key: set `API_DATA_GOV_KEY` to a free key from https://api.data.gov/signup/ . Without one it uses `DEMO_KEY`, which has a low hourly limit. govinfo text and PDF downloads need no key.
 
@@ -37,7 +37,7 @@ Flags are text pattern matches, not judgments. The report states what a section 
 - Tracking: govinfo BILLSTATUS.
 
 ## Files
-- `pork_tracker.py`: the tool.
+- `bill_audit.py`: the tool.
 - `tests/`: a made-up sample bill (not a real bill) and `run_tests.py`, which checks parsing, page mapping, version compare, related-bill matching and flags.
 
 ## Usage gates (added Dec 17, 2026 at Kent's ask)
@@ -50,10 +50,10 @@ Flags are text pattern matches, not judgments. The report states what a section 
 
 Cloud Claude sessions can't reach congress.gov or govinfo.gov, so the download runs on GitHub's own machines.
 
-- Workflow: `.github/workflows/pork-tracker.yml` (manual trigger only, nothing runs on a schedule).
+- Workflow: `.github/workflows/bill-audit.yml` (manual trigger only, nothing runs on a schedule).
 - Inputs: congress, type, number, and an optional text version.
-- Output: `pork-tracker/runs/<bill>/` with `report.md`, `report-flagged-text.md`, `report.json`, `log.txt` and `exit_code.txt` (0 ok, 3 download gate, 4 reading gate).
-- Start it from the repo's Actions tab, or: `gh api -X POST repos/gibby1121-dev/kgfo/actions/workflows/pork-tracker.yml/dispatches -f ref=main -f inputs[congress]=119 -f inputs[type]=hr -f inputs[number]=185`
+- Output: `bill-audit/runs/<bill>/` with `report.md`, `report-flagged-text.md`, `report.json`, `log.txt` and `exit_code.txt` (0 ok, 3 download gate, 4 reading gate).
+- Start it from the repo's Actions tab, or: `gh api -X POST repos/gibby1121-dev/kgfo/actions/workflows/bill-audit.yml/dispatches -f ref=main -f inputs[congress]=119 -f inputs[type]=hr -f inputs[number]=185`
 - Uses `DEMO_KEY` unless a repo secret `API_DATA_GOV_KEY` is set.
 
 ## Asking questions about a bill
@@ -61,8 +61,8 @@ Cloud Claude sessions can't reach congress.gov or govinfo.gov, so the download r
 Each GitHub run also writes `report-sections.jsonl`, the full text of every section. `search` finds the sections that answer a question and prints only those, so a model reads a few sections instead of the whole bill.
 
 ```bash
-python3 pork_tracker.py search runs/119hr7567eh/report-sections.jsonl 'crop insurance premium subsidy' --list-only
-python3 pork_tracker.py search runs/119hr7567eh/report-sections.jsonl '"SNAP" work requirements'
+python3 bill_audit.py search runs/119hr7567/report-sections.jsonl 'crop insurance premium subsidy' --list-only
+python3 bill_audit.py search runs/119hr7567/report-sections.jsonl '"SNAP" work requirements'
 ```
 
 - Exact phrases go in double quotes.
