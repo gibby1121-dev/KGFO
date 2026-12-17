@@ -343,15 +343,32 @@ def norm(s: str) -> str:
     return re.sub(r"[^A-Z0-9]+", " ", s.upper()).strip()
 
 
+PROCEDURAL_TOC = re.compile(r"short title|table of contents", re.I)
+
+
 def map_pages(units: list[Unit], pages: list[str]) -> None:
     if not pages:
         return
     npages = [norm(p) for p in pages]
+    # A table-of-contents page lists many "Sec. 123." entries in mixed case; the body heads
+    # sections "SEC. 123." in capitals. Skip TOC-like pages so sections don't land on the TOC.
+    toc = [len(re.findall(r"\bSec\. \d", p)) >= 5 for p in pages]
     cur = 0
     for u in units:
         found = None
+        if u.enum and u.enum != "¶":  # body heading in capitals, as GPO prints it
+            for i in range(cur, len(pages)):
+                if re.search(rf"\bSEC(TION)?\.? {re.escape(u.enum.strip().rstrip('.'))}\.", pages[i]):
+                    found = i
+                    break
+            if found is not None:
+                cur = found
+                u.page = cur + 1
+                continue
         head = " ".join(norm(u.header).split()[:4])
         for i in range(cur, len(npages)):
+            if toc[i] and not PROCEDURAL_TOC.search(u.header or ""):
+                continue
             pg = npages[i]
             if u.enum and u.enum != "¶":
                 if re.search(rf"\bSEC(TION)? {re.escape(norm(u.enum))}\b", pg) and (not head or head in pg):
@@ -362,6 +379,8 @@ def map_pages(units: list[Unit], pages: list[str]) -> None:
                 break
         if found is None and u.enum and u.enum != "¶":  # header may wrap lines
             for i in range(cur, len(npages)):
+                if toc[i]:
+                    continue
                 if re.search(rf"\bSEC(TION)? {re.escape(norm(u.enum))}\b", npages[i]):
                     found = i
                     break
@@ -959,10 +978,12 @@ def cmd_search(a):
     scored = []
     for r in rows:
         head, body = (r["header"] or "").lower(), (r["text"] or "").lower()
+        if "table of contents" in head and not a.include_toc:
+            continue
         hits = {t: len(re.findall(r"\b" + re.escape(t), body)) + 3 * len(re.findall(r"\b" + re.escape(t), head))
                 for t in terms}
         matched = sum(1 for v in hits.values() if v)
-        score = matched * 10 + sum(min(v, 10) for v in hits.values())
+        score = matched * 25 + sum(min(v, 10) for v in hits.values())
         score += sum(25 for p in phrases if p in body or p in head)
         if score and (matched >= a.min_terms or any(p in body or p in head for p in phrases)):
             scored.append((score, r, hits))
@@ -1046,6 +1067,7 @@ def main(argv=None):
     q.add_argument("--max-words", type=int, default=4000, help="usage gate on text printed (default 4,000 words)")
     q.add_argument("--limit", type=int, default=10, help="most sections to list (default 10)")
     q.add_argument("--min-terms", type=int, default=1, help="least number of search words a section must contain")
+    q.add_argument("--include-toc", action="store_true", help="also search the table of contents section")
     q.add_argument("--list-only", action="store_true", help="list matching sections without their text")
     q.set_defaults(func=cmd_search)
     f = sub.add_parser("find", help="List recent bills or laws from Congress.gov")
