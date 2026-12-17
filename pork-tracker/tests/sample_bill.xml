@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<bill bill-stage="Enrolled-Bill" dms-id="A1">
+<form><congress>One Hundred Nineteenth Congress</congress><legis-num>H.R. 9999</legis-num>
+<official-title>To improve rural broadband access for farm operations, and for other purposes.</official-title></form>
+<legis-body>
+<section id="s1" section-type="section-one"><enum>1.</enum><header>Short title</header><text>This Act may be cited as the <quote><short-title>Rural Broadband for Farms Act</short-title></quote>.</text></section>
+<section id="s2"><enum>2.</enum><header>Rural broadband grants</header><text>The Secretary of Agriculture shall award grants to expand broadband service to farm operations in rural areas. There is authorized to be appropriated to carry out this section $50,000,000 for each of fiscal years 2027 through 2031.</text></section>
+<section id="s3"><enum>3.</enum><header>Report on broadband coverage</header><text>Not later than 180 days after the date of enactment of this Act, the Secretary shall submit to Congress a report on rural broadband coverage for farm operations.</text></section>
+<division><enum>B</enum><header>Other matters</header>
+<section id="s4"><enum>4.</enum><header>Land conveyance, Example County, Iowa</header><text>Notwithstanding any other provision of law, the Secretary of the Interior shall convey to Acme Marina LLC, without consideration, all right, title, and interest of the United States in approximately 120 acres located in Example County, Iowa.</text></section>
+<section id="s5"><enum>5.</enum><header>Exemption for certain vessel operators</header><text>Section 12 of the <external-xref legal-doc="usc" parsable-cite="usc/46/1234">46 U.S.C. 1234</external-xref> is amended by adding at the end the following: <quoted-block><subsection><enum>(e)</enum><text>This section shall not apply to a vessel operated by Gulf Example Shipping Company.</text></subsection></quoted-block>.</text></section>
+<section id="s6"><enum>6.</enum><header>Repeal of reporting requirement</header><text>Section 9 of the Widget Act (<external-xref legal-doc="usc" parsable-cite="usc/15/999">15 U.S.C. 999</external-xref>) is repealed.</text></section>
+</division>
+</legis-body></bill>

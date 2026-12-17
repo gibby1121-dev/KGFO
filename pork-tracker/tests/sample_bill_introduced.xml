@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<bill bill-stage="Enrolled-Bill" dms-id="A1">
+<form><congress>One Hundred Nineteenth Congress</congress><legis-num>H.R. 9999</legis-num>
+<official-title>To improve rural broadband access for farm operations, and for other purposes.</official-title></form>
+<legis-body>
+<section id="s1" section-type="section-one"><enum>1.</enum><header>Short title</header><text>This Act may be cited as the <quote><short-title>Rural Broadband for Farms Act</short-title></quote>.</text></section>
+<section id="s2"><enum>2.</enum><header>Rural broadband grants</header><text>The Secretary of Agriculture shall award grants to expand broadband service to farm operations in rural areas. There is authorized to be appropriated to carry out this section $50,000,000 for each of fiscal years 2027 through 2031.</text></section>
+<section id="s3"><enum>3.</enum><header>Report on broadband coverage</header><text>Not later than 180 days after the date of enactment of this Act, the Secretary shall submit to Congress a report on rural broadband coverage for farm operations.</text></section>
+
+</legis-body></bill>

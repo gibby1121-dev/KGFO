@@ -1,0 +1,76 @@
+name: Pork Tracker
+
+on:
+  workflow_dispatch:
+    inputs:
+      congress:
+        description: "Congress number, e.g. 119"
+        required: true
+      type:
+        description: "Bill type: hr, s, hjres, sjres, hconres, sconres, hres, sres"
+        required: true
+      number:
+        description: "Bill number, e.g. 185"
+        required: true
+      version:
+        description: "Text version code, e.g. ih, eh, enr (blank = latest)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pork-tracker
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pdftotext
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Run the review
+        id: review
+        env:
+          CONGRESS: ${{ inputs.congress }}
+          BILL_TYPE: ${{ inputs.type }}
+          NUMBER: ${{ inputs.number }}
+          VERSION: ${{ inputs.version }}
+          API_DATA_GOV_KEY: ${{ secrets.API_DATA_GOV_KEY }}
+        run: |
+          set -u
+          [[ "$CONGRESS" =~ ^[0-9]{1,3}$ ]] || { echo "bad congress"; exit 1; }
+          [[ "$NUMBER" =~ ^[0-9]{1,5}$ ]] || { echo "bad number"; exit 1; }
+          BILL_TYPE="$(echo "$BILL_TYPE" | tr 'A-Z' 'a-z')"
+          [[ "$BILL_TYPE" =~ ^(hr|s|hjres|sjres|hconres|sconres|hres|sres)$ ]] || { echo "bad type"; exit 1; }
+          [[ -z "$VERSION" || "$VERSION" =~ ^[a-z]{2,4}$ ]] || { echo "bad version"; exit 1; }
+          cd pork-tracker
+          python3 tests/run_tests.py
+          DIR="runs/${CONGRESS}${BILL_TYPE}${NUMBER}${VERSION}"
+          mkdir -p "$DIR"
+          ARGS=(review "$CONGRESS" "$BILL_TYPE" "$NUMBER" --json --flagged-text --out "$DIR/report.md")
+          [[ -n "$VERSION" ]] && ARGS+=(--version "$VERSION")
+          set +e
+          python3 pork_tracker.py "${ARGS[@]}" > "$DIR/stdout.txt" 2> "$DIR/log.txt"
+          CODE=$?
+          set -e
+          echo "$CODE" > "$DIR/exit_code.txt"
+          cat "$DIR/log.txt"
+          echo "exit code $CODE"
+          echo "dir=pork-tracker/$DIR" >> "$GITHUB_OUTPUT"
+      - name: Save results to the repo
+        env:
+          DIR: ${{ steps.review.outputs.dir }}
+        run: |
+          git config user.name "pork-tracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DIR"
+          git commit -m "Pork Tracker run: $DIR" || echo "nothing to commit"
+          git pull --rebase -q
+          git push
