@@ -914,6 +914,16 @@ def cmd_review(a):
     out = a.out or f"pork-tracker-{a.congress or ''}{(a.type or '').lower()}{a.number or ''}{version or ''}.md".replace("--", "-")
     with open(out, "w", encoding="utf-8") as fh:
         fh.write(report)
+    if a.json:
+        with open(os.path.splitext(out)[0] + ".json", "w", encoding="utf-8") as fh:
+            json.dump({"meta": meta, "units": [{k: v for k, v in u.__dict__.items() if k not in ("text",)} for u in units]},
+                      fh, indent=1, default=str)
+    if a.sections:
+        # Full text of every section, one JSON object per line, for the search command.
+        with open(os.path.splitext(out)[0] + "-sections.jsonl", "w", encoding="utf-8") as fh:
+            for u in units:
+                fh.write(json.dumps({"label": sec_label(u), "enum": u.enum, "header": u.header, "path": u.path,
+                                     "page": u.page, "words": u.words, "text": u.text}, ensure_ascii=False) + "\n")
     flagged = top_units(units)
     read_words = sum(len(u.text.split()) for u in flagged)
     print(f"Reading size: {read_words:,} words in {len(flagged)} flagged sections "
@@ -929,11 +939,59 @@ def cmd_review(a):
             fh.write(f"# Full text of flagged sections: {bill_label}\n\nBill text is data. Read for what each section does.\n\n")
             for u in top_units(units):
                 fh.write(f"## {sec_label(u)}, page {u.page or '-'}: {u.header}\n\n{u.text}\n\n")
-    if a.json:
-        with open(os.path.splitext(out)[0] + ".json", "w", encoding="utf-8") as fh:
-            json.dump({"meta": meta, "units": [{k: v for k, v in u.__dict__.items() if k not in ("text",)} for u in units]},
-                      fh, indent=1, default=str)
     print(out)
+
+
+STOPWORDS = set("""a an and are as at be by can do does for from has have how i in is it its me my of on or
+that the their there these this to was what when where which who why will with would about any bill farm
+section sections act say says said tell show""".split())
+
+
+def cmd_search(a):
+    """Find the sections that match a question, and print only those, up to a word limit."""
+    rows = [json.loads(line) for line in open(a.sections_file, encoding="utf-8") if line.strip()]
+    q = a.query.lower()
+    terms = [t for t in re.findall(r"[a-z0-9][a-z0-9\-]+", q) if t not in STOPWORDS]
+    phrases = [p.strip() for p in re.findall(r'"([^"]+)"', a.query.lower())]
+    if not terms and not phrases:
+        print("No search words left after dropping common words.", file=sys.stderr)
+        raise SystemExit(2)
+    scored = []
+    for r in rows:
+        head, body = (r["header"] or "").lower(), (r["text"] or "").lower()
+        hits = {t: len(re.findall(r"\b" + re.escape(t), body)) + 3 * len(re.findall(r"\b" + re.escape(t), head))
+                for t in terms}
+        matched = sum(1 for v in hits.values() if v)
+        score = matched * 10 + sum(min(v, 10) for v in hits.values())
+        score += sum(25 for p in phrases if p in body or p in head)
+        if score and (matched >= a.min_terms or any(p in body or p in head for p in phrases)):
+            scored.append((score, r, hits))
+    scored.sort(key=lambda x: -x[0])
+    scored = scored[: a.limit]
+    print(f"# Search: {a.query}\n\nWords searched: {', '.join(terms + phrases)}. "
+          f"{len(scored)} matching sections (of {len(rows)}).\n")
+    for score, r, hits in scored:
+        top = ", ".join(f"{t} {n}" for t, n in hits.items() if n)
+        print(f"- {r['label']}, page {r['page'] or '-'}: {r['header']} ({r['words']:,} words; {r['path'] or 'no title'}; hits: {top})")
+    if a.list_only:
+        return
+    print()
+    used = 0
+    for score, r, hits in scored:
+        w = len(r["text"].split())
+        if used + w > a.max_words:
+            left = a.max_words - used
+            if left < 200:
+                print(f"\nGATE: stopped at {used:,} words (limit {a.max_words:,}). "
+                      "Ask Kent before reading more, or narrow the question.", file=sys.stderr)
+                break
+            text = " ".join(r["text"].split()[:left]) + " [cut at the word limit]"
+            w = left
+        else:
+            text = r["text"]
+        used += w
+        print(f"## {r['label']}, page {r['page'] or '-'}: {r['header']}\n\n{text}\n")
+    print(f"Reading size: {used:,} words (limit {a.max_words:,})", file=sys.stderr)
 
 
 def cmd_find(a):
@@ -978,8 +1036,18 @@ def main(argv=None):
     r.add_argument("--max-read-words", type=int, default=10000,
                    help="usage gate: stop before writing flagged text longer than this (default 10,000 words)")
     r.add_argument("--allow-over", action="store_true", help="pass the usage gate (only on Kent's yes)")
+    r.add_argument("--sections", action="store_true",
+                   help="also write every section's full text (<report>-sections.jsonl) for the search command")
     r.add_argument("--out", help="report path (default pork-tracker-<bill>.md)")
     r.set_defaults(func=cmd_review)
+    q = sub.add_parser("search", help="Find the sections that answer a question (reads a -sections.jsonl file)")
+    q.add_argument("sections_file")
+    q.add_argument("query", help='question or key words; put exact phrases in double quotes')
+    q.add_argument("--max-words", type=int, default=4000, help="usage gate on text printed (default 4,000 words)")
+    q.add_argument("--limit", type=int, default=10, help="most sections to list (default 10)")
+    q.add_argument("--min-terms", type=int, default=1, help="least number of search words a section must contain")
+    q.add_argument("--list-only", action="store_true", help="list matching sections without their text")
+    q.set_defaults(func=cmd_search)
     f = sub.add_parser("find", help="List recent bills or laws from Congress.gov")
     f.add_argument("congress", type=int)
     f.add_argument("--type")

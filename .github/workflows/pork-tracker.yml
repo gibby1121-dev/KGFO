@@ -54,7 +54,7 @@ jobs:
           python3 tests/run_tests.py
           DIR="runs/${CONGRESS}${BILL_TYPE}${NUMBER}${VERSION}"
           mkdir -p "$DIR"
-          ARGS=(review "$CONGRESS" "$BILL_TYPE" "$NUMBER" --json --flagged-text --out "$DIR/report.md")
+          ARGS=(review "$CONGRESS" "$BILL_TYPE" "$NUMBER" --json --flagged-text --sections --out "$DIR/report.md")
           [[ -n "$VERSION" ]] && ARGS+=(--version "$VERSION")
           set +e
           python3 pork_tracker.py "${ARGS[@]}" > "$DIR/stdout.txt" 2> "$DIR/log.txt"

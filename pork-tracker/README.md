@@ -55,3 +55,16 @@ Cloud Claude sessions can't reach congress.gov or govinfo.gov, so the download r
 - Output: `pork-tracker/runs/<bill>/` with `report.md`, `report-flagged-text.md`, `report.json`, `log.txt` and `exit_code.txt` (0 ok, 3 download gate, 4 reading gate).
 - Start it from the repo's Actions tab, or: `gh api -X POST repos/gibby1121-dev/kgfo/actions/workflows/pork-tracker.yml/dispatches -f ref=main -f inputs[congress]=119 -f inputs[type]=hr -f inputs[number]=185`
 - Uses `DEMO_KEY` unless a repo secret `API_DATA_GOV_KEY` is set.
+
+## Asking questions about a bill
+
+Each GitHub run also writes `report-sections.jsonl`, the full text of every section. `search` finds the sections that answer a question and prints only those, so a model reads a few sections instead of the whole bill.
+
+```bash
+python3 pork_tracker.py search runs/119hr7567eh/report-sections.jsonl 'crop insurance premium subsidy' --list-only
+python3 pork_tracker.py search runs/119hr7567eh/report-sections.jsonl '"SNAP" work requirements'
+```
+
+- Exact phrases go in double quotes.
+- Usage gate: prints at most 4,000 words of text (`--max-words`). Over that it stops and says so. Raise it only on Kent's yes.
+- `--list-only` shows section, page and word count without the text.
