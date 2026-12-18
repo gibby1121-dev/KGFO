@@ -3,115 +3,115 @@
 - **Version:** eh (Engrossed-in-House)
 - **Official title:** To provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.
 - **Short title(s):** Farm, Food, and National Security Act of 2026; Consolidated Farm and Rural Development Act; arm, Food, and National Security Act of 2026; Agriculture Improvement Act of 2018; Save Our Sequoias Act
-- **Length:** 977 pages; 130,104 words; 457 sections or appropriation paragraphs
-- **Reading load:** whole bill about 173,040 model tokens; the 15 sections under "What to look at first" about 10,770 tokens (8,099 words). Estimate: 1.33 tokens per word.
+- **Length:** 977 pages; 138,605 words; 457 sections or appropriation paragraphs
+- **Reading load:** whole bill about 184,340 model tokens; the 15 sections under "What to look at first" about 12,030 tokens (9,047 words). Estimate: 1.33 tokens per word.
 - **Summary used:** CRS summary, Introduced in House 2026-02-13
-- **Run:** 2026-12-17
+- **Run:** 2026-12-18
 
 ## Bill structure
 
 | Part | Sections | Words | Share | First heading |
 |---|---|---|---|---|
-| (no title) | 2 | 3,905 | 3% | Short title; table of contents |
-| Title I (Commodities) | 16 | 2,928 | 2% | Suspension of permanent price support authority |
-| Title II (Conservation) > Subtitle A (Definitions) | 2 | 344 | 0% | Definitions |
-| Title II (Conservation) > Subtitle B (Conservation Reserve Program) | 2 | 300 | 0% | Conservation reserve |
-| Title II (Conservation) > Subtitle C (Environmental Quality Incentives Program) | 5 | 1,125 | 1% | Definitions |
-| Title II (Conservation) > Subtitle D (Conservation Stewardship Program) | 3 | 1,031 | 1% | Conservation stewardship program |
-| Title II (Conservation) > Subtitle E (Other Conservation Programs) | 7 | 2,588 | 2% | Conservation of private grazing land |
-| Title II (Conservation) > Subtitle F (Funding and Administration) | 3 | 4,784 | 4% | Commodity Credit Corporation |
-| Title II (Conservation) > Subtitle G (Agricultural Conservation Easement Program) | 4 | 2,517 | 2% | Definitions |
-| Title II (Conservation) > Subtitle H (Forest Conservation Easement Program) | 2 | 4,474 | 3% | Forest conservation easement program |
-| Title II (Conservation) > Subtitle I (Regional Conservation Partnership Program) | 7 | 1,421 | 1% | Establishment and purposes |
-| Title III (Trade) > Subtitle A (Food for Peace Act) | 13 | 1,679 | 1% | Transfer of authorities to the Secretary of Agriculture |
-| Title III (Trade) > Subtitle B (Agricultural Trade Act of 1978) | 3 | 1,962 | 2% | Agricultural trade promotion and facilitation |
-| Title III (Trade) > Subtitle C (Other Agricultural Trade Laws) | 12 | 1,767 | 1% | Growing American food exports |
-| Title III (Trade) > Subtitle D (Other Trade Matters) | 2 | 631 | 0% | Report on modifications to USMCA |
-| Title IV (Nutrition) > Subtitle A (Supplemental Nutrition Assistance Program) | 15 | 1,566 | 1% | Declaration of policy |
-| Title IV (Nutrition) > Subtitle B (Commodity Distribution Programs) | 4 | 1,288 | 1% | Commodity distribution program |
-| Title IV (Nutrition) > Subtitle C (Miscellaneous) | 10 | 3,435 | 3% | Purchase of fresh fruits and vegetables for distribution to schools and service institutions |
-| Title V (Credit) > Subtitle A (Farm Ownership Loans) | 11 | 3,151 | 2% | Persons eligible for real estate loans |
-| Title V (Credit) > Subtitle B (Operating Loans) | 4 | 241 | 0% | Persons eligible for operating loans |
-| Title V (Credit) > Subtitle C (Emergency Loans) | 1 | 296 | 0% | Persons eligible for emergency loans |
+| (no title) | 2 | 3,913 | 3% | Short title; table of contents |
+| Title I (Commodities) | 16 | 3,113 | 2% | Suspension of permanent price support authority |
+| Title II (Conservation) > Subtitle A (Definitions) | 2 | 369 | 0% | Definitions |
+| Title II (Conservation) > Subtitle B (Conservation Reserve Program) | 2 | 322 | 0% | Conservation reserve |
+| Title II (Conservation) > Subtitle C (Environmental Quality Incentives Program) | 5 | 1,208 | 1% | Definitions |
+| Title II (Conservation) > Subtitle D (Conservation Stewardship Program) | 3 | 1,111 | 1% | Conservation stewardship program |
+| Title II (Conservation) > Subtitle E (Other Conservation Programs) | 7 | 2,745 | 2% | Conservation of private grazing land |
+| Title II (Conservation) > Subtitle F (Funding and Administration) | 3 | 5,154 | 4% | Commodity Credit Corporation |
+| Title II (Conservation) > Subtitle G (Agricultural Conservation Easement Program) | 4 | 2,709 | 2% | Definitions |
+| Title II (Conservation) > Subtitle H (Forest Conservation Easement Program) | 2 | 4,810 | 3% | Forest conservation easement program |
+| Title II (Conservation) > Subtitle I (Regional Conservation Partnership Program) | 7 | 1,518 | 1% | Establishment and purposes |
+| Title III (Trade) > Subtitle A (Food for Peace Act) | 13 | 1,775 | 1% | Transfer of authorities to the Secretary of Agriculture |
+| Title III (Trade) > Subtitle B (Agricultural Trade Act of 1978) | 3 | 2,080 | 2% | Agricultural trade promotion and facilitation |
+| Title III (Trade) > Subtitle C (Other Agricultural Trade Laws) | 12 | 1,888 | 1% | Growing American food exports |
+| Title III (Trade) > Subtitle D (Other Trade Matters) | 2 | 671 | 0% | Report on modifications to USMCA |
+| Title IV (Nutrition) > Subtitle A (Supplemental Nutrition Assistance Program) | 15 | 1,644 | 1% | Declaration of policy |
+| Title IV (Nutrition) > Subtitle B (Commodity Distribution Programs) | 4 | 1,382 | 1% | Commodity distribution program |
+| Title IV (Nutrition) > Subtitle C (Miscellaneous) | 10 | 3,660 | 3% | Purchase of fresh fruits and vegetables for distribution to schools and service institutions |
+| Title V (Credit) > Subtitle A (Farm Ownership Loans) | 11 | 3,317 | 2% | Persons eligible for real estate loans |
+| Title V (Credit) > Subtitle B (Operating Loans) | 4 | 250 | 0% | Persons eligible for operating loans |
+| Title V (Credit) > Subtitle C (Emergency Loans) | 1 | 317 | 0% | Persons eligible for emergency loans |
 | Title V (Credit) > Subtitle D (Administrative Provisions) | 4 | 90 | 0% | Beginning farmer and rancher individual development accounts pilot program |
-| Title V (Credit) > Subtitle E (Miscellaneous) | 10 | 2,652 | 2% | Extension of credit to businesses providing services to producers or harvesters of aquatic products |
-| Title VI (Rural Development) > Subtitle A (Improving Health Outcomes in Rural America) | 2 | 245 | 0% | Prioritizations for distance learning and telemedicine and community facilities program |
-| Title VI (Rural Development) > Subtitle B (Connecting Rural Americans to High Speed Broadband) | 7 | 4,081 | 3% | Rural broadband program loans and grants |
-| Title VI (Rural Development) > Subtitle C (Miscellaneous) | 8 | 4,266 | 3% | Rural energy savings program |
-| Title VI (Rural Development) > Subtitle D (Additional Amendments to the Consolidated Farm and Rural Development Act) | 29 | 5,473 | 4% | Water, waste disposal, and wastewater facility grants |
-| Title VI (Rural Development) > Subtitle E (Additional Amendments to the Rural Electrification Act of) | 3 | 162 | 0% | Guarantees for bonds and notes issued for utility infrastructure purposes |
-| Title VII (Research, Extension, and Related Matters) > Subtitle A (National Agricultural Research, Extension, and Teaching Policy Act of 1977) | 31 | 3,836 | 3% | National Agricultural Research, Extension, Education, and Economics Advisory Board |
-| Title VII (Research, Extension, and Related Matters) > Subtitle B (Food, Agriculture, Conservation, and Trade Act of 1990) | 13 | 3,836 | 3% | Sustainable agriculture research and education |
-| Title VII (Research, Extension, and Related Matters) > Subtitle C (Agricultural Research, Extension, and Education Reform Act of 1998) | 10 | 985 | 1% | National food safety training, education, extension, outreach, and technical assistance program |
-| Title VII (Research, Extension, and Related Matters) > Subtitle D (Food, Conservation, and Energy Act of 2008) | 4 | 775 | 1% | Grazinglands research laboratory |
-| Title VII (Research, Extension, and Related Matters) > Subtitle E (Amendments to Other Laws) | 10 | 1,668 | 1% | Equity in Educational Land-Grant Status Act of 1994 |
-| Title VII (Research, Extension, and Related Matters) > Subtitle F (Other Matters) | 14 | 5,296 | 4% | Foundation for food and agriculture research |
-| Title VIII (Forestry) > Subtitle A (Cooperative Forestry Assistance Act of 1978) | 4 | 268 | 0% | Support for State assessments and strategies for forest resources |
-| Title VIII (Forestry) > Subtitle B (Healthy Forests Restoration Act of 2003) | 7 | 1,188 | 1% | Promoting cross-boundary wildfire mitigation |
-| Title VIII (Forestry) > Subtitle C (Other Forestry Programs) | 5 | 2,706 | 2% | National and regional agroforestry centers |
-| Title VIII (Forestry) > Subtitle D (Forest Management) > Part I (National Forest System Management) | 9 | 2,051 | 2% | Categorical exclusion for high priority hazard trees |
-| Title VIII (Forestry) > Subtitle D (Forest Management) > Part II (Forest Management Activities) | 11 | 2,607 | 2% | No additional consultation required |
-| Title VIII (Forestry) > Subtitle D (Forest Management) > Part III (Timber Innovation) | 4 | 2,187 | 2% | Community wood facilities program |
-| Title VIII (Forestry) > Subtitle E (Other Matters) | 13 | 3,842 | 3% | Rural revitalization technologies |
-| Title VIII (Forestry) > Subtitle F (White Oak Resilience) | 6 | 1,822 | 1% | Short title |
-| Title VIII (Forestry) > Subtitle G (Save Our Sequoias) | 11 | 4,301 | 3% | Short title; definitions |
-| Title IX (Energy) | 17 | 5,044 | 4% | Definition of advanced biofuel |
-| Title X (Horticulture, Marketing, and Regulatory Reform) > Subtitle A (Horticulture) | 6 | 3,989 | 3% | Specialty crop block grants |
-| Title X (Horticulture, Marketing, and Regulatory Reform) > Subtitle B (Marketing) | 9 | 2,200 | 2% | Marketing orders |
-| Title X (Horticulture, Marketing, and Regulatory Reform) > Subtitle C (Regulatory Reform) > Part I (Federal Insecticide, Fungicide, and Rodenticide Act) | 4 | 1,928 | 1% | Exclusion of certain substances |
-| Title X (Horticulture, Marketing, and Regulatory Reform) > Subtitle C (Regulatory Reform) > Part II (Other Regulatory Reform Provisions) | 3 | 757 | 1% | Multiple crop and pesticide use survey |
-| Title XI (Crop Insurance) | 18 | 5,917 | 5% | Specialty Crop Advisory Committee |
-| Title XII (Miscellaneous Provisions) > Subtitle A (Livestock and Other Animals) > Part I (Animal Health and Production) | 10 | 3,538 | 3% | Animal disease prevention and management |
-| Title XII (Miscellaneous Provisions) > Subtitle A (Livestock and Other Animals) > Part II (Meat and Poultry Processing and Inspection) | 4 | 2,052 | 2% | Amplifying Processing of Livestock in the United States (A–PLUS) |
-| Title XII (Miscellaneous Provisions) > Subtitle B (Department of Agriculture Reorganization Act of 1994) | 5 | 716 | 1% | Office of Homeland Security |
-| Title XII (Miscellaneous Provisions) > Subtitle C (National Security) | 6 | 2,685 | 2% | Agricultural foreign investment disclosure improvements |
-| Title XII (Miscellaneous Provisions) > Subtitle D (Other Miscellaneous Provisions) | 22 | 4,877 | 4% | Commission on Farm Transitions—Needs for 2050 |
-| Title XII (Miscellaneous Provisions) > Subtitle E (United States Grain Standards Reauthorization) | 10 | 631 | 0% | Declaration of policy |
+| Title V (Credit) > Subtitle E (Miscellaneous) | 10 | 2,810 | 2% | Extension of credit to businesses providing services to producers or harvesters of aquatic products |
+| Title VI (Rural Development) > Subtitle A (Improving Health Outcomes in Rural America) | 2 | 261 | 0% | Prioritizations for distance learning and telemedicine and community facilities program |
+| Title VI (Rural Development) > Subtitle B (Connecting Rural Americans to High Speed Broadband) | 7 | 4,377 | 3% | Rural broadband program loans and grants |
+| Title VI (Rural Development) > Subtitle C (Miscellaneous) | 8 | 4,555 | 3% | Rural energy savings program |
+| Title VI (Rural Development) > Subtitle D (Additional Amendments to the Consolidated Farm and Rural Development Act) | 29 | 5,833 | 4% | Water, waste disposal, and wastewater facility grants |
+| Title VI (Rural Development) > Subtitle E (Additional Amendments to the Rural Electrification Act of) | 3 | 169 | 0% | Guarantees for bonds and notes issued for utility infrastructure purposes |
+| Title VII (Research, Extension, and Related Matters) > Subtitle A (National Agricultural Research, Extension, and Teaching Policy Act of 1977) | 31 | 4,083 | 3% | National Agricultural Research, Extension, Education, and Economics Advisory Board |
+| Title VII (Research, Extension, and Related Matters) > Subtitle B (Food, Agriculture, Conservation, and Trade Act of 1990) | 13 | 4,051 | 3% | Sustainable agriculture research and education |
+| Title VII (Research, Extension, and Related Matters) > Subtitle C (Agricultural Research, Extension, and Education Reform Act of 1998) | 10 | 1,065 | 1% | National food safety training, education, extension, outreach, and technical assistance program |
+| Title VII (Research, Extension, and Related Matters) > Subtitle D (Food, Conservation, and Energy Act of 2008) | 4 | 822 | 1% | Grazinglands research laboratory |
+| Title VII (Research, Extension, and Related Matters) > Subtitle E (Amendments to Other Laws) | 10 | 1,784 | 1% | Equity in Educational Land-Grant Status Act of 1994 |
+| Title VII (Research, Extension, and Related Matters) > Subtitle F (Other Matters) | 14 | 5,642 | 4% | Foundation for food and agriculture research |
+| Title VIII (Forestry) > Subtitle A (Cooperative Forestry Assistance Act of 1978) | 4 | 277 | 0% | Support for State assessments and strategies for forest resources |
+| Title VIII (Forestry) > Subtitle B (Healthy Forests Restoration Act of 2003) | 7 | 1,268 | 1% | Promoting cross-boundary wildfire mitigation |
+| Title VIII (Forestry) > Subtitle C (Other Forestry Programs) | 5 | 2,920 | 2% | National and regional agroforestry centers |
+| Title VIII (Forestry) > Subtitle D (Forest Management) > Part I (National Forest System Management) | 9 | 2,197 | 2% | Categorical exclusion for high priority hazard trees |
+| Title VIII (Forestry) > Subtitle D (Forest Management) > Part II (Forest Management Activities) | 11 | 2,796 | 2% | No additional consultation required |
+| Title VIII (Forestry) > Subtitle D (Forest Management) > Part III (Timber Innovation) | 4 | 2,341 | 2% | Community wood facilities program |
+| Title VIII (Forestry) > Subtitle E (Other Matters) | 13 | 4,073 | 3% | Rural revitalization technologies |
+| Title VIII (Forestry) > Subtitle F (White Oak Resilience) | 6 | 1,948 | 1% | Short title |
+| Title VIII (Forestry) > Subtitle G (Save Our Sequoias) | 11 | 4,612 | 3% | Short title; definitions |
+| Title IX (Energy) | 17 | 5,431 | 4% | Definition of advanced biofuel |
+| Title X (Horticulture, Marketing, and Regulatory Reform) > Subtitle A (Horticulture) | 6 | 4,270 | 3% | Specialty crop block grants |
+| Title X (Horticulture, Marketing, and Regulatory Reform) > Subtitle B (Marketing) | 9 | 2,367 | 2% | Marketing orders |
+| Title X (Horticulture, Marketing, and Regulatory Reform) > Subtitle C (Regulatory Reform) > Part I (Federal Insecticide, Fungicide, and Rodenticide Act) | 4 | 2,070 | 1% | Exclusion of certain substances |
+| Title X (Horticulture, Marketing, and Regulatory Reform) > Subtitle C (Regulatory Reform) > Part II (Other Regulatory Reform Provisions) | 3 | 806 | 1% | Multiple crop and pesticide use survey |
+| Title XI (Crop Insurance) | 18 | 6,290 | 5% | Specialty Crop Advisory Committee |
+| Title XII (Miscellaneous Provisions) > Subtitle A (Livestock and Other Animals) > Part I (Animal Health and Production) | 10 | 3,769 | 3% | Animal disease prevention and management |
+| Title XII (Miscellaneous Provisions) > Subtitle A (Livestock and Other Animals) > Part II (Meat and Poultry Processing and Inspection) | 4 | 2,179 | 2% | Amplifying Processing of Livestock in the United States (A–PLUS) |
+| Title XII (Miscellaneous Provisions) > Subtitle B (Department of Agriculture Reorganization Act of 1994) | 5 | 760 | 1% | Office of Homeland Security |
+| Title XII (Miscellaneous Provisions) > Subtitle C (National Security) | 6 | 2,866 | 2% | Agricultural foreign investment disclosure improvements |
+| Title XII (Miscellaneous Provisions) > Subtitle D (Other Miscellaneous Provisions) | 22 | 5,205 | 4% | Commission on Farm Transitions—Needs for 2050 |
+| Title XII (Miscellaneous Provisions) > Subtitle E (United States Grain Standards Reauthorization) | 10 | 662 | 0% | Declaration of policy |
 
 ## What to look at first
 
 Sections whose topic is not in the bill's title, that name a specific place, entity or facility, that were added after an earlier version, or that match a separately introduced bill. Ranked by how many of these apply, plus spending, exemptions, overrides of other law, new authority and position late in the text.
 
 1. **Sec. 9017, page 750: Tree planting grant program** (in title: No; in summary: No; 77% into the text; names: An Indian Tribe; Indian Tribe; amounts as written: $50,000,000). Flags: added since earlier version, named beneficiary, spending, exemption/carve-out, new authority, deadline.
-   Text: "(a)EstablishmentNot later than 90 days after the date of enactment of this Act, the Secretary shall establish a program under which the Secretary may award grants to eligible entities to facilitate covered projects in accordance with this section. (b)ConsultationIn carrying out the Program, the Secretary …"
+   Text: "(a) Establishment Not later than 90 days after the date of enactment of this Act, the Secretary shall establish a program under which the Secretary may award grants to eligible entities to facilitate covered projects in accordance with this section. (b) Consultation In carrying out …"
 2. **Sec. 12413, page 950: Cost-share grants for rollover protection structures** (in title: No; in summary: No; 98% into the text; amounts as written: $500, $725,000; matches: HR 6944 (119th): To require the Secretary of Agriculture to make cost-share grants for retrofitting agricultural tractors with rollover protection structures, and for other purposes.). Flags: added since earlier version, also a separate bill, spending, new authority.
-   Text: "(a)DefinitionsIn this section: (1)Approved rollover protection structureThe term approved rollover protection structure means a rollover protection structure that the Program Administrator determines— (A)may be installed on eligible equipment; (B)includes a seatbelt; and (C)meets or exceeds the rollover protection structure standards. (2)Eligible entityThe term eligible entity …"
+   Text: "(a) Definitions In this section: (1) Approved rollover protection structure The term approved rollover protection structure means a rollover protection structure that the Program Administrator determines— (A) may be installed on eligible equipment; (B) includes a seatbelt; and (C) meets or exceeds the rollover protection …"
 3. **Sec. 4306, page 253: Local farmers feeding our communities program** (in title: No; in summary: No; 27% into the text; names: Indian Tribe; amounts as written: $200,000,000, $350,000 (x2), $999,999; matches: HR 4782 (119th): Local Farmers Feeding our Communities Act). Flags: also a separate bill, named beneficiary, spending, new authority.
-   Text: "(a)In generalThe Secretary of Agriculture shall establish a program under which the Secretary will enter into cooperative agreements (on a noncompetitive basis) with eligible entities— (1)to help support covered local producers through building and expanding economic opportunities; (2)to establish and broaden partnerships with such covered …"
+   Text: "(a) In general The Secretary of Agriculture shall establish a program under which the Secretary will enter into cooperative agreements (on a noncompetitive basis) with eligible entities— (1) to help support covered local producers through building and expanding economic opportunities; (2) to establish and broaden …"
 4. **Sec. 6203, page 333: Innovative broadband advancement program** (in title: No; in summary: No; 36% into the text; names: known as the Innovative Broadband Advancement Program; located in States; amounts as written: $10,000,000). Flags: named beneficiary, spending, new authority, amends/repeals other law.
-   Text: "Section 603 of the Rural Electrification Act of 1936 (7 U.S.C. 950bb–2) is amended to read as follows: 603.Innovative broadband advancement program (a)In generalThe Secretary shall establish a program to be known as the Innovative Broadband Advancement Program, under which the Secretary may provide a …"
+   Text: "Section 603 of the Rural Electrification Act of 1936 (7 U.S.C. 950bb–2) is amended to read as follows: 603. Innovative broadband advancement program (a) In general The Secretary shall establish a program to be known as the Innovative Broadband Advancement Program, under which the Secretary …"
 5. **Sec. 6304, page 367: New, mobile, and expanded meat processing and rendering grants** (in title: No; in summary: No; 39% into the text; names: Indian Tribe; amounts as written: $500,000, $100,000 (x2), $3,000,000). Flags: named beneficiary, spending, new authority.
-   Text: "(a)DefinitionsIn this section: (1)Eligible entityThe term eligible entity means— (A)a public, private, or cooperative organization organized on a for-profit or nonprofit basis, including a small establishment and very small establishment; (B)an Indian Tribe (as defined in section 4 of the Indian Self-Determination and Education Assistance …"
+   Text: "(a) Definitions In this section: (1) Eligible entity The term eligible entity means— (A) a public, private, or cooperative organization organized on a for-profit or nonprofit basis, including a small establishment and very small establishment; (B) an Indian Tribe (as defined in section 4 of …"
 6. **Sec. 8510, page 662: Release of reversionary interest in Black River State Forest** (in title: No; in summary: No; 68% into the text; names: Town of Millston; Jackson County; Lee Lake; Black River; located in Millston, Wisconsin; located in the SW¼SW¼; matches: HR 5866 (119th): To require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes.). Flags: also a separate bill, named beneficiary.
-   Text: "(a)DefinitionsIn this section: (1)Deli, incThe term Deli, Inc. means Deli, Inc., a sphagnum moss production business located in Millston, Wisconsin. (2)Deli landThe term Deli land means the approximately 37.27 acres of land owned or optioned to acquire, subject to the approval of the land exchange …"
+   Text: "(a) Definitions In this section: (1) Deli, inc The term Deli, Inc. means Deli, Inc., a sphagnum moss production business located in Millston, Wisconsin. (2) Deli land The term Deli land means the approximately 37.27 acres of land owned or optioned to acquire, subject to …"
 7. **Sec. 9014, page 743: Leveraging efficiency awareness for pumping systems** (in title: No; in summary: No; 76% into the text; amounts as written: $1,800,000,000, $2,300,000,000). Flags: added since earlier version, new authority, amends/repeals other law, deadline.
-   Text: "(a)FindingsCongress finds the following: (1)There are over 600,000 pumping systems used for irrigation on agricultural land in the United States, many of which still rely on fossil fuels. (2)Improving the efficiency of agricultural irrigation pumping systems can save up to 22,000,000,000 kilowatt hours of energy …"
+   Text: "(a) Findings Congress finds the following: (1) There are over 600,000 pumping systems used for irrigation on agricultural land in the United States, many of which still rely on fossil fuels. (2) Improving the efficiency of agricultural irrigation pumping systems can save up to 22,000,000,000 …"
 8. **Sec. 2402, page 57: Feral swine eradication and control program** (in title: Partly; in summary: No; 8% into the text; names: Commodity Credit Corporation; Land Grant University; amounts as written: $75,000,000, $15,000,000, $150,000,000; matches: HR 3457 (119th): To amend the Food Security Act of 1985 with respect to the feral swine eradication and control program, and for other purposes.). Flags: also a separate bill, named beneficiary, new authority, repeal, amends/repeals other law.
-   Text: "(a)Feral swine eradication and control programChapter 5 of subtitle D of title XII of the Food Security Act of 1985 (16 U.S.C. 3839bb et seq.) is amended by inserting after section 1240M the following: 1240N.Feral swine eradication and control program (a)In generalThe Secretary shall establish …"
+   Text: "(a) Feral swine eradication and control program Chapter 5 of subtitle D of title XII of the Food Security Act of 1985 (16 U.S.C. 3839bb et seq.) is amended by inserting after section 1240M the following: 1240N. Feral swine eradication and control program (a) In …"
 9. **Sec. 7606, page 523: Commission on national agricultural statistics service modernization** (in title: Partly; in summary: Partly; 54% into the text; names: Commodity Credit Corporation; known as the Commission; amounts as written: $1,000,000; matches: HR 2307 (119th): To establish the Commission on National Agricultural Statistics Service Modernization to modernize the data collection and reporting processes of the National Agricultural Statistics Service, and for other purposes.). Flags: also a separate bill, named beneficiary, exemption/carve-out, new authority, deadline.
-   Text: "(a)EstablishmentThere is established a commission to be known as the Commission on National Agricultural Statistics Service Modernization (referred to in this section as the Commission). (b)StudyThe Commission shall conduct a study of the National Agricultural Statistics Service and provide recommendations on— (1)how data collection can …"
+   Text: "(a) Establishment There is established a commission to be known as the Commission on National Agricultural Statistics Service Modernization (referred to in this section as the Commission). (b) Study The Commission shall conduct a study of the National Agricultural Statistics Service and provide recommendations on— …"
 10. **Sec. 8305, page 588: Reforestation, nursery, and seed orchard support** (in title: No; in summary: Partly; 60% into the text; names: Indian Tribe; amounts as written: $5,000,000). Flags: named beneficiary, spending, new authority, deadline.
-   Text: "(a)Partnerships, collaboration, and other assistance in support of nurseries and seed orchardsThe Secretary, acting through the Chief of the Forest Service, shall— (1)partner with Federal and State agencies, Indian Tribes, private nurseries, and other relevant entities to provide training, technical assistance, and research to nursery …"
+   Text: "(a) Partnerships, collaboration, and other assistance in support of nurseries and seed orchards The Secretary, acting through the Chief of the Forest Service, shall— (1) partner with Federal and State agencies, Indian Tribes, private nurseries, and other relevant entities to provide training, technical assistance, and …"
 11. **Sec. 8603, page 672: Forest service pilot program** (in title: No; in summary: No; 69% into the text). Flags: added since earlier version, new authority, deadline.
-   Text: "(a)In generalThe Secretary, acting through the Chief of the Forest Service, shall establish and carry out 5 pilot projects in national forests to restore white oak in such forests through white oak restoration and natural regeneration practices that are consistent with applicable forest management plans. …"
+   Text: "(a) In general The Secretary, acting through the Chief of the Forest Service, shall establish and carry out 5 pilot projects in national forests to restore white oak in such forests through white oak restoration and natural regeneration practices that are consistent with applicable forest …"
 12. **Sec. 12510, page 973: Advisory committee** (in title: No; in summary: No; 100% into the text). Flags: added since earlier version, overrides other law, amends/repeals other law.
-   Text: "Section 21 of the United States Grain Standards Act (7 U.S.C. 87j) is amended— (1)in subsection (a), by adding at the end the following: Notwithstanding the previous sentence, if the Secretary does not make a new appointment upon the completion of a term of an …"
+   Text: "Section 21 of the United States Grain Standards Act (7 U.S.C. 87j) is amended— (1) in subsection (a), by adding at the end the following: Notwithstanding the previous sentence, if the Secretary does not make a new appointment upon the completion of a term of …"
 13. **Sec. 1014, page 34: Electronic forms for covered disaster assistance programs** (in title: No; in summary: Partly; 5% into the text; matches: S 5526 (119th): Agricultural Act of 2026). Flags: added since earlier version, also a separate bill.
-   Text: "(a)In generalAs soon as practicable after the date of the enactment of this Act, the Secretary shall, in addition to paper forms, make available on the website of the Department of Agriculture electronic forms that enable producers to enroll in a covered disaster assistance program …"
+   Text: "(a) In general As soon as practicable after the date of the enactment of this Act, the Secretary shall, in addition to paper forms, make available on the website of the Department of Agriculture electronic forms that enable producers to enroll in a covered disaster …"
 14. **Sec. 1016, page 35: Revision of evidence standards for livestock indemnity payments for losses by Mexican wolves** (in title: No; in summary: Partly; 5% into the text; matches: S 5526 (119th): Agricultural Act of 2026). Flags: added since earlier version, also a separate bill, deadline.
    Text: "Not later than 180 days after the date of the enactment of this Act, the Secretary shall accept proof of death that does not rely predominately on subcutaneous hemorrhaging when determining livestock depredation losses by Mexican wolves under paragraph (1)(A) of section 1501(b) of the …"
-15. **Sec. 5509, page 314: Report on improving creditworthiness of direct and guaranteed loan borrowers** (in title: No; in summary: No; 34% into the text). Flags: added since earlier version, exemption/carve-out, deadline.
-   Text: "(a)In generalNot later than 1 year after the date of enactment of this Act, the Secretary shall submit to the Committee on Agriculture of the House of Representatives and the Committee on Agriculture, Nutrition, and Forestry of the Senate a report evaluating the feasibility of …"
+15. **Sec. 4204, page 241: Commodity supplemental food program demonstration project for Tribal organizations** (in title: Partly; in summary: Partly; 26% into the text; names: Indian Tribe; amounts as written: $1,000,000, $1,200,000). Flags: named beneficiary, spending, new authority, overrides other law, deadline.
+   Text: "(a) Demonstration project for tribal organizations (1) Definitions In this subsection: (A) Demonstration project The term demonstration project means the demonstration project established under paragraph (2). (B) Food distribution program The term food distribution program means the commodity supplemental food program identified in section 4 …"
 
 ## Counts
 
-- **Topic not in title:** 219
-- **Names a specific place, entity or facility with money, a transfer or an exemption:** 24
+- **Topic not in title:** 220
+- **Names a specific place, entity or facility with money, a transfer or an exemption:** 25
 - **Spending language or dollar amounts:** 53
-- **New authority:** 81
+- **New authority:** 82
 - **Deadlines:** 130
 - **Amends other law:** 368; **repeals:** 15
-- **Compared with ih version:** 76 sections added, 12 rewritten
+- **Compared with ih version:** 76 sections added, 11 rewritten
 - **Related bills on Congress.gov:** 100; sections matching one by heading: 38
 
 ## Dollar amounts as written
@@ -177,12 +177,12 @@ Sections whose topic is not in the bill's title, that name a specific place, ent
 | Sec. 2 | 14 | - | Definitions | n/a | n/a | - |
 | Sec. 1001 | 15 | Title I (Commodities) | Suspension of permanent price support authority | No | Partly | also a separate bill, amends/repeals other law |
 | Sec. 1002 | 15 | Title I (Commodities) | Tree assistance program | No | Partly | also a separate bill, new authority, amends/repeals other law, deadline |
-| Sec. 1003 | 20 | Title I (Commodities) | Specialty crop emergency assistance framework | No | Partly | new authority, amends/repeals other law |
+| Sec. 1003 | 20 | Title I (Commodities) | Specialty crop emergency assistance framework | No | Yes | new authority, amends/repeals other law |
 | Sec. 1004 | 24 | Title I (Commodities) | Assistance in the form of block grants | No | Partly | also a separate bill, amends/repeals other law |
 | Sec. 1005 | 25 | Title I (Commodities) | Dairy-related extensions | No | Yes | amends/repeals other law |
 | Sec. 1006 | 25 | Title I (Commodities) | Mandatory reporting of dairy product processing costs | No | No | amends/repeals other law, deadline |
 | Sec. 1007 | 27 | Title I (Commodities) | Dairy reports | No | No | amends/repeals other law, deadline |
-| Sec. 1008 | 27 | Title I (Commodities) | Processing of certain loans | No | No | also a separate bill, amends/repeals other law |
+| Sec. 1008 | 27 | Title I (Commodities) | Processing of certain loans | No | Partly | also a separate bill, amends/repeals other law |
 | Sec. 1009 | 28 | Title I (Commodities) | Storage facility loans | No | Partly | amends/repeals other law |
 | Sec. 1010 | 29 | Title I (Commodities) | Strengthening domestic food production supply chains | Partly | Partly | also a separate bill, amends/repeals other law |
 | Sec. 1011 | 30 | Title I (Commodities) | Regulations | No | No | also a separate bill, exemption/carve-out, amends/repeals other law |
@@ -210,7 +210,7 @@ Sections whose topic is not in the bill's title, that name a specific place, ent
 | Sec. 2405 | 69 | Title II (Conservation) > Subtitle E (Other Conservation Programs) | Emergency watershed program | No | Partly | new authority, amends/repeals other law, deadline |
 | Sec. 2406 | 73 | Title II (Conservation) > Subtitle E (Other Conservation Programs) | National agriculture flood vulnerability study | Partly | Partly | deadline |
 | Sec. 2407 | 74 | Title II (Conservation) > Subtitle E (Other Conservation Programs) | Study on environmental benefits of winter wheat as a cover crop | No | Partly | added since earlier version |
-| Sec. 2501 | 75 | Title II (Conservation) > Subtitle F (Funding and Administration) | Commodity Credit Corporation | Partly | Yes | rewritten since earlier version, exemption/carve-out, amends/repeals other law |
+| Sec. 2501 | 75 | Title II (Conservation) > Subtitle F (Funding and Administration) | Commodity Credit Corporation | Partly | Yes | exemption/carve-out, amends/repeals other law |
 | Sec. 2502 | 79 | Title II (Conservation) > Subtitle F (Funding and Administration) | Delivery of technical assistance | Partly | Yes | named beneficiary, exemption/carve-out, new authority, amends/repeals other law, deadline |
 | Sec. 2503 | 108 | Title II (Conservation) > Subtitle F (Funding and Administration) | Administrative requirements for conservation programs | Partly | Yes | new authority, amends/repeals other law, deadline |
 | Sec. 2601 | 114 | Title II (Conservation) > Subtitle G (Agricultural Conservation Easement Program) | Definitions | n/a | n/a | amends/repeals other law |
@@ -218,7 +218,7 @@ Sections whose topic is not in the bill's title, that name a specific place, ent
 | Sec. 2603 | 124 | Title II (Conservation) > Subtitle G (Agricultural Conservation Easement Program) | Wetland reserve easements | Partly | Partly | new authority, amends/repeals other law, deadline |
 | Sec. 2604 | 129 | Title II (Conservation) > Subtitle G (Agricultural Conservation Easement Program) | Administration | Partly | Partly | named beneficiary, exemption/carve-out, amends/repeals other law |
 | Sec. 2701 | 134 | Title II (Conservation) > Subtitle H (Forest Conservation Easement Program) | Forest conservation easement program | Partly | Yes | named beneficiary, exemption/carve-out, new authority, amends/repeals other law |
-| Sec. 2702 | 167 | Title II (Conservation) > Subtitle H (Forest Conservation Easement Program) | Healthy Forests Reserve Program | No | No | repeal, amends/repeals other law |
+| Sec. 2702 | 167 | Title II (Conservation) > Subtitle H (Forest Conservation Easement Program) | Healthy Forests Reserve Program | No | No | overrides other law, repeal, amends/repeals other law |
 | Sec. 2801 | 169 | Title II (Conservation) > Subtitle I (Regional Conservation Partnership Program) | Establishment and purposes | Partly | Partly | amends/repeals other law |
 | Sec. 2802 | 170 | Title II (Conservation) > Subtitle I (Regional Conservation Partnership Program) | Definitions | n/a | n/a | amends/repeals other law |
 | Sec. 2803 | 170 | Title II (Conservation) > Subtitle I (Regional Conservation Partnership Program) | Regional conservation partnerships | Partly | Yes | new authority, amends/repeals other law, deadline |
@@ -254,11 +254,11 @@ Sections whose topic is not in the bill's title, that name a specific place, ent
 | Sec. 3310 | 214 | Title III (Trade) > Subtitle C (Other Agricultural Trade Laws) | Local and regional food aid procurement projects | Partly | Partly | amends/repeals other law |
 | Sec. 3311 | 214 | Title III (Trade) > Subtitle C (Other Agricultural Trade Laws) | Agricultural trade enforcement task force | Partly | Partly | new authority, deadline |
 | Sec. 3312 | 218 | Title III (Trade) > Subtitle C (Other Agricultural Trade Laws) | Report on international shrimp trade | No | Partly | deadline |
-| Sec. 3401 | 220 | Title III (Trade) > Subtitle D (Other Trade Matters) | Report on modifications to USMCA | Partly | Partly | added since earlier version |
+| Sec. 3401 | 220 | Title III (Trade) > Subtitle D (Other Trade Matters) | Report on modifications to USMCA | No | Partly | added since earlier version |
 | Sec. 3402 | 222 | Title III (Trade) > Subtitle D (Other Trade Matters) | Sense of Congress and report on Argentine beef imports | n/a | n/a | deadline |
 | Sec. 4101 | 225 | Title IV (Nutrition) > Subtitle A (Supplemental Nutrition Assistance Program) | Declaration of policy | No | Partly | amends/repeals other law |
 | Sec. 4102 | 226 | Title IV (Nutrition) > Subtitle A (Supplemental Nutrition Assistance Program) | Prohibited fees | No | Partly | amends/repeals other law, deadline |
-| Sec. 4103 | 226 | Title IV (Nutrition) > Subtitle A (Supplemental Nutrition Assistance Program) | SNAP staffing flexibility | No | Partly | also a separate bill, amends/repeals other law, deadline |
+| Sec. 4103 | 226 | Title IV (Nutrition) > Subtitle A (Supplemental Nutrition Assistance Program) | SNAP staffing flexibility | No | Partly | also a separate bill, overrides other law, amends/repeals other law, deadline |
 | Sec. 4104 | 230 | Title IV (Nutrition) > Subtitle A (Supplemental Nutrition Assistance Program) | Updates to administrative processes for SNAP retailers | No | No | amends/repeals other law |
 | Sec. 4105 | 230 | Title IV (Nutrition) > Subtitle A (Supplemental Nutrition Assistance Program) | Report on all identified payment errors | No | Partly | amends/repeals other law |
 | Sec. 4106 | 231 | Title IV (Nutrition) > Subtitle A (Supplemental Nutrition Assistance Program) | Authorization of appropriations | No | Partly | amends/repeals other law |
@@ -274,15 +274,15 @@ Sections whose topic is not in the bill's title, that name a specific place, ent
 | Sec. 4201 | 236 | Title IV (Nutrition) > Subtitle B (Commodity Distribution Programs) | Commodity distribution program | No | Partly | amends/repeals other law |
 | Sec. 4202 | 237 | Title IV (Nutrition) > Subtitle B (Commodity Distribution Programs) | Commodity supplemental food program | Partly | Yes | spending, new authority, amends/repeals other law, deadline |
 | Sec. 4203 | 241 | Title IV (Nutrition) > Subtitle B (Commodity Distribution Programs) | Distribution of surplus commodities to special nutrition projects | No | Partly | amends/repeals other law |
-| Sec. 4204 | 241 | Title IV (Nutrition) > Subtitle B (Commodity Distribution Programs) | Commodity supplemental food program demonstration project for Tribal organizations | Partly | Partly | named beneficiary, spending, new authority, deadline |
+| Sec. 4204 | 241 | Title IV (Nutrition) > Subtitle B (Commodity Distribution Programs) | Commodity supplemental food program demonstration project for Tribal organizations | Partly | Partly | named beneficiary, spending, new authority, overrides other law, deadline |
 | Sec. 4301 | 246 | Title IV (Nutrition) > Subtitle C (Miscellaneous) | Purchase of fresh fruits and vegetables for distribution to schools and service institutions | No | No | amends/repeals other law |
-| Sec. 4302 | 246 | Title IV (Nutrition) > Subtitle C (Miscellaneous) | Buy American requirements for certain school meals | No | No | amends/repeals other law, deadline |
+| Sec. 4302 | 246 | Title IV (Nutrition) > Subtitle C (Miscellaneous) | Buy American requirements for certain school meals | No | No | exemption/carve-out, amends/repeals other law, deadline |
 | Sec. 4303 | 248 | Title IV (Nutrition) > Subtitle C (Miscellaneous) | Reauthorization of the Gus Schumacher nutrition incentive program | No | Partly | new authority, amends/repeals other law |
 | Sec. 4304 | 250 | Title IV (Nutrition) > Subtitle C (Miscellaneous) | Food loss and waste reduction liaison annual report | Partly | Partly | amends/repeals other law |
 | Sec. 4305 | 251 | Title IV (Nutrition) > Subtitle C (Miscellaneous) | Dairy nutrition incentives projects | No | Partly | amends/repeals other law |
 | Sec. 4306 | 253 | Title IV (Nutrition) > Subtitle C (Miscellaneous) | Local farmers feeding our communities program | No | No | also a separate bill, named beneficiary, spending, new authority |
 | Sec. 4307 | 258 | Title IV (Nutrition) > Subtitle C (Miscellaneous) | Healthy food financing initiative | Partly | Partly | amends/repeals other law |
-| Sec. 4308 | 259 | Title IV (Nutrition) > Subtitle C (Miscellaneous) | Dietary guidelines | No | Partly | also a separate bill, new authority, amends/repeals other law, deadline |
+| Sec. 4308 | 259 | Title IV (Nutrition) > Subtitle C (Miscellaneous) | Dietary guidelines | No | Partly | also a separate bill, new authority, overrides other law, amends/repeals other law, deadline |
 | Sec. 4309 | 267 | Title IV (Nutrition) > Subtitle C (Miscellaneous) | Fresh fruits and vegetables categorization | No | No | added since earlier version |
 | Sec. 4310 | 268 | Title IV (Nutrition) > Subtitle C (Miscellaneous) | Promoting Access to Local Agriculture | Partly | Partly | added since earlier version, also a separate bill, new authority, amends/repeals other law, deadline |
 | Sec. 5101 | 272 | Title V (Credit) > Subtitle A (Farm Ownership Loans) | Persons eligible for real estate loans | No | No | amends/repeals other law |
@@ -294,7 +294,7 @@ Sections whose topic is not in the bill's title, that name a specific place, ent
 | Sec. 5107 | 279 | Title V (Credit) > Subtitle A (Farm Ownership Loans) | Authority of Farm Credit System institutions to provide financial support for essential rural community facilities projects | Partly | Yes | amends/repeals other law |
 | Sec. 5108 | 281 | Title V (Credit) > Subtitle A (Farm Ownership Loans) | Down payment loan program | Partly | Partly | amends/repeals other law |
 | Sec. 5109 | 282 | Title V (Credit) > Subtitle A (Farm Ownership Loans) | Heirs property | Partly | Partly | spending, new authority, amends/repeals other law, deadline |
-| Sec. 5110 | 289 | Title V (Credit) > Subtitle A (Farm Ownership Loans) | Prompt approval of loans and loan guarantees | No | No | amends/repeals other law |
+| Sec. 5110 | 289 | Title V (Credit) > Subtitle A (Farm Ownership Loans) | Prompt approval of loans and loan guarantees | No | No | overrides other law, amends/repeals other law |
 | Sec. 5111 | 291 | Title V (Credit) > Subtitle A (Farm Ownership Loans) | Expedited approval pilot program | Partly | No | amends/repeals other law, deadline |
 | Sec. 5201 | 293 | Title V (Credit) > Subtitle B (Operating Loans) | Persons eligible for operating loans | Partly | No | amends/repeals other law |
 | Sec. 5202 | 294 | Title V (Credit) > Subtitle B (Operating Loans) | Limitations on amount of operating loans | Partly | Partly | amends/repeals other law |
@@ -324,13 +324,13 @@ Sections whose topic is not in the bill's title, that name a specific place, ent
 | Sec. 6205 | 341 | Title VI (Rural Development) > Subtitle B (Connecting Rural Americans to High Speed Broadband) | Rate regulation | No | No | amends/repeals other law |
 | Sec. 6206 | 341 | Title VI (Rural Development) > Subtitle B (Connecting Rural Americans to High Speed Broadband) | Public notice, assessments, technical assistance, and reporting requirements | No | Partly | named beneficiary, spending, amends/repeals other law |
 | Sec. 6207 | 351 | Title VI (Rural Development) > Subtitle B (Connecting Rural Americans to High Speed Broadband) | Limitation on overbuilding | No | No | amends/repeals other law |
-| Sec. 6301 | 351 | Title VI (Rural Development) > Subtitle C (Miscellaneous) | Rural energy savings program | Partly | Partly | named beneficiary, amends/repeals other law |
+| Sec. 6301 | 351 | Title VI (Rural Development) > Subtitle C (Miscellaneous) | Rural energy savings program | Partly | Partly | named beneficiary, overrides other law, amends/repeals other law |
 | Sec. 6302 | 359 | Title VI (Rural Development) > Subtitle C (Miscellaneous) | Promoting precision agriculture | Partly | Partly | deadline |
 | Sec. 6303 | 364 | Title VI (Rural Development) > Subtitle C (Miscellaneous) | Food supply chain guaranteed loans | Yes | Yes | amends/repeals other law |
 | Sec. 6304 | 367 | Title VI (Rural Development) > Subtitle C (Miscellaneous) | New, mobile, and expanded meat processing and rendering grants | No | No | named beneficiary, spending, new authority |
-| Sec. 6305 | 372 | Title VI (Rural Development) > Subtitle C (Miscellaneous) | Expanding Childcare in Rural America Initiative | Partly | Partly | named beneficiary, new authority, deadline |
+| Sec. 6305 | 372 | Title VI (Rural Development) > Subtitle C (Miscellaneous) | Expanding Childcare in Rural America Initiative | Partly | Partly | named beneficiary, new authority, overrides other law, deadline |
 | Sec. 6306 | 376 | Title VI (Rural Development) > Subtitle C (Miscellaneous) | Technical assistance for geographically underserved and distressed areas | No | Partly | - |
-| Sec. 6307 | 378 | Title VI (Rural Development) > Subtitle C (Miscellaneous) | Establishment of the Rural Development Innovation Center | Yes | Yes | amends/repeals other law |
+| Sec. 6307 | 378 | Title VI (Rural Development) > Subtitle C (Miscellaneous) | Establishment of the Rural Development Innovation Center | Yes | Yes | new authority, amends/repeals other law |
 | Sec. 6308 | 381 | Title VI (Rural Development) > Subtitle C (Miscellaneous) | Rural Health Liaison report | Partly | Partly | amends/repeals other law |
 | Sec. 6401 | 382 | Title VI (Rural Development) > Subtitle D (Additional Amendments to the Consolidated Farm and Rural Development Act) | Water, waste disposal, and wastewater facility grants | No | No | amends/repeals other law |
 | Sec. 6402 | 383 | Title VI (Rural Development) > Subtitle D (Additional Amendments to the Consolidated Farm and Rural Development Act) | Rural water and wastewater circuit rider program | Yes | Yes | spending, new authority, amends/repeals other law, deadline |
@@ -348,7 +348,7 @@ Sections whose topic is not in the bill's title, that name a specific place, ent
 | Sec. 6414 | 404 | Title VI (Rural Development) > Subtitle D (Additional Amendments to the Consolidated Farm and Rural Development Act) | Appropriate technology transfer for rural areas program | Partly | Partly | named beneficiary, amends/repeals other law |
 | Sec. 6415 | 405 | Title VI (Rural Development) > Subtitle D (Additional Amendments to the Consolidated Farm and Rural Development Act) | Rural economic area partnership zones | Partly | Partly | amends/repeals other law |
 | Sec. 6416 | 405 | Title VI (Rural Development) > Subtitle D (Additional Amendments to the Consolidated Farm and Rural Development Act) | Intermediary relending program | Yes | Partly | amends/repeals other law |
-| Sec. 6417 | 405 | Title VI (Rural Development) > Subtitle D (Additional Amendments to the Consolidated Farm and Rural Development Act) | Rural health care facility assistance | Partly | Partly | named beneficiary, spending, new authority, amends/repeals other law, deadline |
+| Sec. 6417 | 405 | Title VI (Rural Development) > Subtitle D (Additional Amendments to the Consolidated Farm and Rural Development Act) | Rural health care facility assistance | Partly | Partly | named beneficiary, spending, exemption/carve-out, new authority, amends/repeals other law, deadline |
 | Sec. 6418 | 414 | Title VI (Rural Development) > Subtitle D (Additional Amendments to the Consolidated Farm and Rural Development Act) | Prohibition on use of loan or grant for certain purposes | Yes | Partly | added since earlier version, exemption/carve-out, amends/repeals other law, deadline |
 | Sec. 6419 | 415 | Title VI (Rural Development) > Subtitle D (Additional Amendments to the Consolidated Farm and Rural Development Act) | Rural Business-Cooperative Service programs technical assistance and training | Partly | Partly | amends/repeals other law |
 | Sec. 6420 | 416 | Title VI (Rural Development) > Subtitle D (Additional Amendments to the Consolidated Farm and Rural Development Act) | National Rural Development Partnership | Yes | Yes | amends/repeals other law |
@@ -377,7 +377,7 @@ Sections whose topic is not in the bill's title, that name a specific place, ent
 | Sec. 7111 | 436 | Title VII (Research, Extension, and Related Matters) > Subtitle A (National Agricultural Research, Extension, and Teaching Policy Act of 1977) | Scholarships for students at 1890 Institutions | Partly | Partly | rewritten since earlier version, amends/repeals other law |
 | Sec. 7112 | 437 | Title VII (Research, Extension, and Related Matters) > Subtitle A (National Agricultural Research, Extension, and Teaching Policy Act of 1977) | Grants to upgrade agricultural and food sciences facilities at 1890 land-grant colleges, including Tuskegee University | Partly | Partly | amends/repeals other law |
 | Sec. 7113 | 437 | Title VII (Research, Extension, and Related Matters) > Subtitle A (National Agricultural Research, Extension, and Teaching Policy Act of 1977) | Grants to upgrade agriculture and food sciences facilities and equipment and support tropical and subtropical agricultural research at insular area land-grant colleges and universities | Partly | Partly | amends/repeals other law |
-| Sec. 7114 | 438 | Title VII (Research, Extension, and Related Matters) > Subtitle A (National Agricultural Research, Extension, and Teaching Policy Act of 1977) | Matching funds requirement for research and extension activities at eligible institutions | No | Yes | amends/repeals other law, deadline |
+| Sec. 7114 | 438 | Title VII (Research, Extension, and Related Matters) > Subtitle A (National Agricultural Research, Extension, and Teaching Policy Act of 1977) | Matching funds requirement for research and extension activities at eligible institutions | No | Yes | overrides other law, amends/repeals other law, deadline |
 | Sec. 7115 | 439 | Title VII (Research, Extension, and Related Matters) > Subtitle A (National Agricultural Research, Extension, and Teaching Policy Act of 1977) | New beginning for Tribal students | Partly | Partly | rewritten since earlier version, exemption/carve-out, amends/repeals other law |
 | Sec. 7116 | 439 | Title VII (Research, Extension, and Related Matters) > Subtitle A (National Agricultural Research, Extension, and Teaching Policy Act of 1977) | Education grants programs for Hispanic-serving institutions | Partly | Partly | amends/repeals other law |
 | Sec. 7117 | 439 | Title VII (Research, Extension, and Related Matters) > Subtitle A (National Agricultural Research, Extension, and Teaching Policy Act of 1977) | Binational agricultural research and development | Yes | Yes | new authority, amends/repeals other law |
@@ -435,7 +435,7 @@ Sections whose topic is not in the bill's title, that name a specific place, ent
 | Sec. 7601 | 518 | Title VII (Research, Extension, and Related Matters) > Subtitle F (Other Matters) | Foundation for food and agriculture research | Partly | Yes | also a separate bill, amends/repeals other law |
 | Sec. 7602 | 521 | Title VII (Research, Extension, and Related Matters) > Subtitle F (Other Matters) | Agriculture innovation center demonstration program | Yes | Yes | new authority, amends/repeals other law |
 | Sec. 7603 | 522 | Title VII (Research, Extension, and Related Matters) > Subtitle F (Other Matters) | Livestock insects laboratory | No | Partly | rewritten since earlier version, amends/repeals other law |
-| Sec. 7604 | 522 | Title VII (Research, Extension, and Related Matters) > Subtitle F (Other Matters) | U.S. Abit Massey National Poultry Research Center | Partly | Partly | - |
+| Sec. 7604 | 522 | Title VII (Research, Extension, and Related Matters) > Subtitle F (Other Matters) | U.S. Abit Massey National Poultry Research Center | Partly | Partly | named beneficiary |
 | Sec. 7605 | 522 | Title VII (Research, Extension, and Related Matters) > Subtitle F (Other Matters) | Hatch Act of | No | No | amends/repeals other law |
 | Sec. 7606 | 523 | Title VII (Research, Extension, and Related Matters) > Subtitle F (Other Matters) | Commission on national agricultural statistics service modernization | Partly | Partly | also a separate bill, named beneficiary, exemption/carve-out, new authority, deadline |
 | Sec. 7607 | 529 | Title VII (Research, Extension, and Related Matters) > Subtitle F (Other Matters) | Restoration of 4–H name and emblem authority | No | No | deadline |
@@ -471,7 +471,7 @@ Sections whose topic is not in the bill's title, that name a specific place, ent
 | Sec. 8407 | 599 | Title VIII (Forestry) > Subtitle D (Forest Management) > Part I (National Forest System Management) | Forest management activities on National Forest System lands | Partly | Yes | new authority |
 | Sec. 8408 | 602 | Title VIII (Forestry) > Subtitle D (Forest Management) > Part I (National Forest System Management) | Suppression of wildfires | No | Partly | new authority, deadline |
 | Sec. 8409 | 604 | Title VIII (Forestry) > Subtitle D (Forest Management) > Part I (National Forest System Management) | Kaibab National Forest restoration | Partly | Partly | added since earlier version, new authority, deadline |
-| Sec. 8411 | 607 | Title VIII (Forestry) > Subtitle D (Forest Management) > Part II (Forest Management Activities) | No additional consultation required | No | No | amends/repeals other law |
+| Sec. 8411 | 607 | Title VIII (Forestry) > Subtitle D (Forest Management) > Part II (Forest Management Activities) | No additional consultation required | No | No | overrides other law, amends/repeals other law |
 | Sec. 8412 | 609 | Title VIII (Forestry) > Subtitle D (Forest Management) > Part II (Forest Management Activities) | Good neighbor authority | No | No | also a separate bill, amends/repeals other law |
 | Sec. 8413 | 612 | Title VIII (Forestry) > Subtitle D (Forest Management) > Part II (Forest Management Activities) | Collaborative forest landscape restoration program | No | No | also a separate bill, amends/repeals other law |
 | Sec. 8414 | 614 | Title VIII (Forestry) > Subtitle D (Forest Management) > Part II (Forest Management Activities) | Public-private wildfire technology deployment and testbed partnership | No | No | new authority, deadline |
@@ -494,7 +494,7 @@ Sections whose topic is not in the bill's title, that name a specific place, ent
 | Sec. 8506 | 657 | Title VIII (Forestry) > Subtitle E (Other Matters) | Forest service legacy road and trail remediation program transparency | No | No | amends/repeals other law |
 | Sec. 8507 | 659 | Title VIII (Forestry) > Subtitle E (Other Matters) | Direct hire authority | No | No | - |
 | Sec. 8508 | 659 | Title VIII (Forestry) > Subtitle E (Other Matters) | Improving the emergency forest restoration program | No | Partly | amends/repeals other law, deadline |
-| Sec. 8509 | 660 | Title VIII (Forestry) > Subtitle E (Other Matters) | Exemption for previously analyzed areas of National Forest System Lands | Partly | Partly | exemption/carve-out |
+| Sec. 8509 | 660 | Title VIII (Forestry) > Subtitle E (Other Matters) | Exemption for previously analyzed areas of National Forest System Lands | Partly | Partly | exemption/carve-out, overrides other law |
 | Sec. 8510 | 662 | Title VIII (Forestry) > Subtitle E (Other Matters) | Release of reversionary interest in Black River State Forest | No | No | also a separate bill, named beneficiary |
 | Sec. 8511 | 667 | Title VIII (Forestry) > Subtitle E (Other Matters) | Doug LaMalfa Secure Rural Schools Act | Partly | Partly | added since earlier version, amends/repeals other law |
 | Sec. 8512 | 667 | Title VIII (Forestry) > Subtitle E (Other Matters) | Minor range improvements under Forest Service grazing permits | Partly | No | added since earlier version, deadline |
@@ -568,7 +568,7 @@ Sections whose topic is not in the bill's title, that name a specific place, ent
 | Sec. 11011 | 841 | Title XI (Crop Insurance) | Pilot program to review effectiveness of coverage penalty | No | Partly | new authority, amends/repeals other law, deadline |
 | Sec. 11012 | 843 | Title XI (Crop Insurance) | Whole farm improvements | Partly | Yes | amends/repeals other law, deadline |
 | Sec. 11013 | 844 | Title XI (Crop Insurance) | Program compliance and integrity | No | Partly | exemption/carve-out, amends/repeals other law, deadline |
-| Sec. 11014 | 847 | Title XI (Crop Insurance) | Research and development priorities | Partly | Yes | amends/repeals other law, deadline |
+| Sec. 11014 | 847 | Title XI (Crop Insurance) | Research and development priorities | Partly | Yes | overrides other law, amends/repeals other law, deadline |
 | Sec. 11015 | 863 | Title XI (Crop Insurance) | Report on Standard Reinsurance Agreement | No | Partly | deadline |
 | Sec. 11016 | 865 | Title XI (Crop Insurance) | Hurricane insurance protection-wind index report | No | Yes | deadline |
 | Sec. 11017 | 866 | Title XI (Crop Insurance) | Risk management study for lamb | No | No | added since earlier version, deadline |
@@ -617,7 +617,7 @@ Sections whose topic is not in the bill's title, that name a specific place, ent
 | Sec. 12417 | 959 | Title XII (Miscellaneous Provisions) > Subtitle D (Other Miscellaneous Provisions) | Report on assistance available to agricultural producers in Arizona for certain losses | Partly | Partly | added since earlier version, deadline |
 | Sec. 12418 | 960 | Title XII (Miscellaneous Provisions) > Subtitle D (Other Miscellaneous Provisions) | Precision agriculture satellite connectivity | Partly | Partly | added since earlier version, also a separate bill, new authority, deadline |
 | Sec. 12419 | 961 | Title XII (Miscellaneous Provisions) > Subtitle D (Other Miscellaneous Provisions) | Establishment of Office of Seafood in the Department of Agriculture | Partly | Partly | added since earlier version, new authority, amends/repeals other law |
-| Sec. 12420 | 962 | Title XII (Miscellaneous Provisions) > Subtitle D (Other Miscellaneous Provisions) | Department of Agriculture loans and grants for commercial fishing and fish processing businesses | Partly | Partly | added since earlier version, amends/repeals other law, deadline |
+| Sec. 12420 | 962 | Title XII (Miscellaneous Provisions) > Subtitle D (Other Miscellaneous Provisions) | Department of Agriculture loans and grants for commercial fishing and fish processing businesses | Partly | Partly | added since earlier version, overrides other law, amends/repeals other law, deadline |
 | Sec. 12421 | 968 | Title XII (Miscellaneous Provisions) > Subtitle D (Other Miscellaneous Provisions) | Honey testing standards | No | No | added since earlier version, amends/repeals other law |
 | Sec. 12422 | 969 | Title XII (Miscellaneous Provisions) > Subtitle D (Other Miscellaneous Provisions) | Exemption of farm equipment from Clean Air Act emission standards | Partly | Partly | added since earlier version, also a separate bill, exemption/carve-out, amends/repeals other law |
 | Sec. 12501 | 969 | Title XII (Miscellaneous Provisions) > Subtitle E (United States Grain Standards Reauthorization) | Declaration of policy | No | No | rewritten since earlier version, amends/repeals other law |
@@ -680,13 +680,13 @@ Sections whose topic is not in the bill's title, that name a specific place, ent
 - Sec. 7208, page 473: Not later than one year after the date of enactment of this subsection
 - Sec. 7402, page 499: Not later than 2 years after the date of the enactment of this Act
 - Sec. 7507, page 509: Not later than 180 days after the date of enactment of the Farm; not later than 180 days after the date of enactment of this section; Not later than 180 days after the date on which the members are appointed u; Not later than 1 year after the date of the enactment of the Farm
-- Sec. 7508, page 516: Not later than and inserting the following: (a)In generalNot later than; Not later than February 1 of each fiscal year; Not later than December 31 of each calendar year
+- Sec. 7508, page 516: Not later than and inserting the following: (a) In general Not later than; Not later than February 1 of each fiscal year; Not later than December 31 of each calendar year
 - Sec. 7606, page 523: not later than 60 days after the date of enactment of this Act; Not later than 60 days after the date on which all members of the Commissio; Not later than 3 years after the date of enactment of this Act
 - Sec. 7608, page 534: Not later than 1 year after the date of enactment of the Farm; Not later than two years after the date of enactment of the Farm
 - Sec. 7609, page 551: Not later than September 30
 - Sec. 7610, page 553: Not later than September 30
 - Sec. 7612, page 555: Not later than 30 days before granting a waiver under subsection (c)
-- Sec. 7613, page 557: not later than 1 year after the date of enactment of this Act— (A)conduct a; not later than 2 years after the date of enactment of this Act
+- Sec. 7613, page 557: not later than 1 year after the date of enactment of this Act— (A) conduct; not later than 2 years after the date of enactment of this Act
 - Sec. 7614, page 558: Not later than 30 days before granting a waiver under subsection (b)
 - Sec. 8301, page 571: Not later than 5 years after the date of the enactment of the Farm
 - Sec. 8304, page 581: Not later than 180 days after the date of enactment of this subsection; Not later than 180 days after the date of enactment of this paragraph; Not later than 5 years after the date on which the update is submitted unde
