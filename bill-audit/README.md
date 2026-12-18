@@ -73,11 +73,11 @@ python3 bill_audit.py search runs/119hr7567/report-sections.jsonl '"SNAP" work r
 
 - **Program names:** a question can use the names farmers use. `CRP`, `ARC`, `PLC`, `EQIP`, `CSP`, `ACEP`, `RCPP`, `SNAP`, `STAX`, `NAP`, `REAP`, `DMC`, `FSA loans`, `operating loans`, `marketing loans`, `base acres`, `crop insurance` and others map to the law and section that holds the program (for example CRP = Food Security Act of 1985 sec. 1231-1235A; ARC = Agricultural Act of 2014 sec. 1117; FSA farm ownership loans = Consolidated Farm and Rural Development Act secs. 302-305, 310E). The list is `PROGRAMS` in `bill_audit.py`. The search output says how many sections of the bill amend each named program, or that none do.
 - **"amends" tag:** every section in `report-sections.jsonl` carries `amends` (which law and section it changes, with the program name) and `programs`. Read from the bill's own text outside quoted law: "Section N of the X Act (...) is amended", and "The X Act (...) is amended— in section N". Search matches on these tags.
-- **Long sections:** a section over 4,000 words is also stored as its top-level subsections (`Sec. 2701(a)`, `Sec. 2701(b)`, ...), each with its own page where the PDF shows it. Search reads the subsections, so a long section is not skipped.
+- **Long sections:** a section over 4,000 words is also stored in pieces: its top-level subsections (`Sec. 2101(a)`, `Sec. 2101(b)`, ...), or, when it inserts a whole new subtitle of law (like Sec. 2701, the forest conservation easement program), its amending words (`Sec. 2701(lead)`) and each new section it adds (`Sec. 2701(1267)`, `Sec. 2701(1267A)`, ...). Each piece has its own page where the PDF shows it. Search reads the pieces, so a long section is not skipped.
 - **`show`:** prints one whole section, or one subsection of a long one. Same 4,000-word gate: over it, `show` lists the subsections and stops (exit 4).
 
 ```bash
 python3 bill_audit.py search runs/119hr7567/report-sections.jsonl 'CRP' --list-only
 python3 bill_audit.py show runs/119hr7567/report-sections.jsonl 2101
-python3 bill_audit.py show runs/119hr7567/report-sections.jsonl '2701(a)'
+python3 bill_audit.py show runs/119hr7567/report-sections.jsonl '2701(1267B)'
 ```

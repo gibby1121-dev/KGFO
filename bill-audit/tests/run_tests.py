@@ -51,6 +51,12 @@ long_xml = f"""<bill><legis-body>
 </section>
 <section><enum>11005.</enum><header>Limitation on farm program participation</header><text>The Federal Crop Insurance Act (7 U.S.C. 1501 et seq.) is amended— (1) in section 508B(f), by striking 2019 and inserting 2027; and (2) in section 457.8 of title 7, Code of Federal Regulations, nothing.</text></section>
 </legis-body></bill>"""
+long_xml = long_xml.replace("</legis-body>", f"""<section><enum>2701.</enum><header>Forest conservation easement program</header>
+<text>Title XII of the Food Security Act of 1985 (16 U.S.C. 3801 et seq.) is amended— (1) by redesignating subtitle I as subtitle J; and (2) by inserting after subtitle H the following: <quoted-block><subtitle><enum>I</enum><header>Forest Conservation Easement Program</header>
+<section><enum>1267.</enum><header>Establishment and purposes</header><text>The Secretary shall establish a program. {filler}</text></section>
+<section><enum>1267A.</enum><header>Definitions</header><text>In this subtitle: {filler}</text></section>
+</subtitle></quoted-block>.</text></section>
+</legis-body>""")
 _, lu = pt.parse_bill(long_xml)
 pt.tag_amends(lu)
 lb = {u.enum: u for u in lu}
@@ -59,7 +65,9 @@ assert lb["11005"].amends == ["Federal Crop Insurance Act sec. 508B (Crop insura
 assert lb["2101"].words > pt.SPLIT_WORDS and [p["enum"] for p in lb["2101"].parts] == ["a", "b"]
 rows = pt.section_rows(lu)
 labels = [r["label"] for r in rows]
-assert labels == ["Sec. 1", "Sec. 2101", "Sec. 2101(a)", "Sec. 2101(b)", "Sec. 11005"], labels
+assert labels == ["Sec. 1", "Sec. 2101", "Sec. 2101(a)", "Sec. 2101(b)", "Sec. 11005",
+                  "Sec. 2701", "Sec. 2701(lead)", "Sec. 2701(1267)", "Sec. 2701(1267A)"], labels
+assert rows[-1]["header"] == "Forest conservation easement program: new sec. 1267A, Definitions", rows[-1]["header"]
 assert rows[2]["programs"] == ["CRP"] and rows[3]["programs"] == ["ACEP"], (rows[2]["programs"], rows[3]["programs"])
 sf = os.path.join(tempfile.gettempdir(), "bill-audit-sample-sections.jsonl")
 with open(sf, "w") as fh:
@@ -85,6 +93,12 @@ code, out, err = run("show", sf, "2101")
 assert code == 4 and "Sec. 2101(a)" in out and "GATE" in err, (code, out[:300], err)
 code, out, err = run("show", sf, "Sec. 2101(a)")
 assert code == 0 and "Section 1231(a)" in out and "Amends: Food Security Act of 1985 sec. 1231 (CRP)" in out, out[:400]
+code, out, err = run("show", sf, "2701")
+assert code == 4 and "- Sec. 2701(1267A)" in out, out[:500]
+code, out, err = run("show", sf, "2701(1267A)")
+assert code == 0 and "In this subtitle" in out
+code, out, _ = run("search", sf, "forest easement definitions", "--list-only")
+assert "Sec. 2701(1267A)" in out and "- Sec. 2701," not in out, out
 code, out, err = run("show", sf, "11005")
 assert code == 0 and "508B" in out
 out = os.path.join(tempfile.gettempdir(), "bill-audit-sample-report.md")

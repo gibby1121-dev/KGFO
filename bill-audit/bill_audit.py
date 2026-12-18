@@ -220,14 +220,35 @@ def label(el) -> str:
     return f"{tag(el).title()} {e} {('(' + h + ')') if h else ''}".strip()
 
 
+_SPLIT_TAGS = {"section", "subsection", "paragraph", "subparagraph"}
+_WRAP_TAGS = {"title", "subtitle", "part", "subpart", "chapter", "subchapter"}
+
+
+def _part(el, enum=None, kind="") -> dict:
+    e = (enum if enum is not None else (el.findtext("enum") or "")).strip().strip("()").rstrip(".")
+    return {"enum": e, "kind": kind, "header": (el.findtext("header") or "").strip(), "text": text_of(el)}
+
+
 def subsections_of(sec) -> list:
-    """The section's own top-level subsections (not ones inside quoted law), for splitting long sections."""
-    out = []
-    for c in sec:
-        if tag(c) == "subsection":
-            e = (c.findtext("enum") or "").strip()
-            out.append({"enum": e.strip("()"), "header": (c.findtext("header") or "").strip(), "text": text_of(c)})
-    return out
+    """Pieces to split a long section into, so search and show never skip it.
+    1) its own top-level subsections; else 2) the sections of new law it inserts (a quoted block),
+    with the section's own amending words as a first piece."""
+    own = [c for c in sec if tag(c) == "subsection"]
+    if len(own) > 1:
+        return [_part(c) for c in own]
+    qbs = [q for q in sec.iter() if tag(q) == "quoted-block"]
+    if not qbs:
+        return []
+    qb = max(qbs, key=lambda q: len(" ".join(q.itertext()).split()))
+    kids = [c for c in qb if isinstance(c.tag, str)]
+    while len(kids) == 1 and tag(kids[0]) in _WRAP_TAGS:  # a new subtitle: go inside it
+        kids = [c for c in kids[0] if isinstance(c.tag, str) and tag(c) not in ("enum", "header")]
+    kids = [c for c in kids if tag(c) in _SPLIT_TAGS]
+    if len(kids) < 2:
+        return []
+    lead = text_of(sec, skip_quoted=True)
+    parts = [{"enum": "lead", "kind": "amending words", "header": "", "text": lead}]
+    return parts + [_part(c, kind="new law") for c in kids]
 
 
 def parse_bill(xml_text: str):
@@ -469,7 +490,7 @@ def map_part_pages(units, pages) -> None:
         cur = u.page - 1
         for part in u.parts:
             head = " ".join(norm(part["header"]).split()[:3])
-            pat = rf"\b{re.escape(part['enum'].upper())} {re.escape(head)}\b" if head else None
+            pat = rf"\b{re.escape(part['enum'].upper())} {re.escape(head)}\b" if head and part["enum"] != "lead" else None
             found = None
             if pat:
                 for j in range(cur, min(end, len(npages))):
@@ -490,18 +511,26 @@ def section_rows(units) -> list:
                "words": u.words, "amends": u.amends, "programs": programs, "text": u.text}
         split = u.words > SPLIT_WORDS and len(u.parts) > 1
         if split:
-            row["parts"] = [f"{sec_label(u)}({p['enum']})" for p in u.parts]
+            row["parts"] = [f"{sec_label(u)}({part_enum(u, p)})" for p in u.parts]
         rows.append(row)
         if split:
             for p in u.parts:
                 ptxt = p["text"]
                 ptags = [t for t in u.amends if _tag_in(t, ptxt)]
-                rows.append({"label": f"{sec_label(u)}({p['enum']})", "enum": f"{u.enum}({p['enum']})",
-                             "header": f"{u.header}: {p['header']}" if p["header"] else u.header,
+                sub = part_enum(u, p)
+                head = p["header"] or p.get("kind") or ""
+                if p.get("kind") == "new law" and p["enum"]:
+                    head = f"new sec. {p['enum']}" + (f", {p['header']}" if p["header"] else "")
+                rows.append({"label": f"{sec_label(u)}({sub})", "enum": f"{u.enum}({sub})",
+                             "header": f"{u.header}: {head}" if head else u.header,
                              "path": u.path, "page": p.get("page") or u.page, "words": len(ptxt.split()),
                              "amends": ptags, "programs": _programs_of(ptags),
                              "part_of": sec_label(u), "text": ptxt})
     return rows
+
+
+def part_enum(u, p) -> str:
+    return p["enum"] or str(u.parts.index(p) + 1)
 
 
 def _programs_of(tags) -> list:
