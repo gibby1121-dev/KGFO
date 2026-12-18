@@ -55,7 +55,7 @@ long_xml = long_xml.replace("</legis-body>", f"""<section><enum>2701.</enum><hea
 <text>Title XII of the Food Security Act of 1985 (16 U.S.C. 3801 et seq.) is amended— (1) by redesignating subtitle I as subtitle J; and (2) by inserting after subtitle H the following: <quoted-block><subtitle><enum>I</enum><header>Forest Conservation Easement Program</header>
 <section><enum>1267.</enum><header>Establishment and purposes</header><text>The Secretary shall establish a program. {filler}</text></section>
 <section><enum>1267A.</enum><header>Definitions</header><text>In this subtitle: {filler}</text></section>
-</subtitle></quoted-block>.</text></section>
+</subtitle><after-quoted-block>.</after-quoted-block></quoted-block>.</text></section>
 </legis-body>""")
 _, lu = pt.parse_bill(long_xml)
 pt.tag_amends(lu)

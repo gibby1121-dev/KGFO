@@ -240,7 +240,7 @@ def subsections_of(sec) -> list:
     if not qbs:
         return []
     qb = max(qbs, key=lambda q: len(" ".join(q.itertext()).split()))
-    kids = [c for c in qb if isinstance(c.tag, str)]
+    kids = [c for c in qb if isinstance(c.tag, str) and tag(c) != "after-quoted-block"]
     while len(kids) == 1 and tag(kids[0]) in _WRAP_TAGS:  # a new subtitle: go inside it
         kids = [c for c in kids[0] if isinstance(c.tag, str) and tag(c) not in ("enum", "header")]
     kids = [c for c in kids if tag(c) in _SPLIT_TAGS]
