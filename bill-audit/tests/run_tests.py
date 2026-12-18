@@ -40,6 +40,53 @@ top = pt.top_units(units)
 assert top[0].enum == "4", [u.enum for u in top]
 rep = pt.build_report(meta, units, summary, "sample", "H.R. 9999 (sample)", "enr", 4, ["sample"], "", "introduced", [])
 assert "What to look at first" in rep and "4 pages" in rep
+# --- programs, "amends" tags, long-section split, search by program, show ---
+import contextlib, io, json
+filler = " ".join(["farmland"] * 2100)
+long_xml = f"""<bill><legis-body>
+<section><enum>1.</enum><header>Short title</header><text>This Act may be cited as the Sample Farm Act.</text></section>
+<section><enum>2101.</enum><header>Conservation reserve</header>
+<subsection><enum>(a)</enum><header>In general</header><text>Section 1231(a) of the Food Security Act of 1985 (16 U.S.C. 3831(a)) is amended by striking 2023 and inserting 2031. {filler}</text></subsection>
+<subsection><enum>(b)</enum><header>Easements</header><text>Section 1265B of the Food Security Act of 1985 (16 U.S.C. 3865b) is amended by adding at the end the following: <quoted-block><paragraph><enum>(9)</enum><text>Land under section 1116 of the Agricultural Act of 2014 is not eligible.</text></paragraph></quoted-block>. {filler}</text></subsection>
+</section>
+<section><enum>11005.</enum><header>Limitation on farm program participation</header><text>The Federal Crop Insurance Act (7 U.S.C. 1501 et seq.) is amended— (1) in section 508B(f), by striking 2019 and inserting 2027; and (2) in section 457.8 of title 7, Code of Federal Regulations, nothing.</text></section>
+</legis-body></bill>"""
+_, lu = pt.parse_bill(long_xml)
+pt.tag_amends(lu)
+lb = {u.enum: u for u in lu}
+assert lb["2101"].amends == ["Food Security Act of 1985 sec. 1231 (CRP)", "Food Security Act of 1985 sec. 1265B (ACEP)"], lb["2101"].amends
+assert lb["11005"].amends == ["Federal Crop Insurance Act sec. 508B (Crop insurance, STAX)"], lb["11005"].amends
+assert lb["2101"].words > pt.SPLIT_WORDS and [p["enum"] for p in lb["2101"].parts] == ["a", "b"]
+rows = pt.section_rows(lu)
+labels = [r["label"] for r in rows]
+assert labels == ["Sec. 1", "Sec. 2101", "Sec. 2101(a)", "Sec. 2101(b)", "Sec. 11005"], labels
+assert rows[2]["programs"] == ["CRP"] and rows[3]["programs"] == ["ACEP"], (rows[2]["programs"], rows[3]["programs"])
+sf = os.path.join(tempfile.gettempdir(), "bill-audit-sample-sections.jsonl")
+with open(sf, "w") as fh:
+    for r in rows:
+        fh.write(json.dumps(r) + "\n")
+
+def run(*args):
+    buf, err = io.StringIO(), io.StringIO()
+    code = 0
+    with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(err):
+        try:
+            pt.main(list(args))
+        except SystemExit as e:
+            code = e.code or 0
+    return code, buf.getvalue(), err.getvalue()
+
+code, out, _ = run("search", sf, "What changed in CRP?", "--list-only")
+assert code == 0 and "Program: CRP = Food Security Act of 1985 sec. 1231-1235A" in out, out
+assert "- Sec. 2101(a)" in out and "amends CRP" in out and "- Sec. 2101," not in out, out
+code, out, _ = run("search", sf, "ARC payments", "--list-only")
+assert "Program: ARC" in out and "No section of this bill amends it." in out and "Sec. 2101(b)" not in out, out  # 1116 sits inside quoted text: not an amendment
+code, out, err = run("show", sf, "2101")
+assert code == 4 and "Sec. 2101(a)" in out and "GATE" in err, (code, out[:300], err)
+code, out, err = run("show", sf, "Sec. 2101(a)")
+assert code == 0 and "Section 1231(a)" in out and "Amends: Food Security Act of 1985 sec. 1231 (CRP)" in out, out[:400]
+code, out, err = run("show", sf, "11005")
+assert code == 0 and "508B" in out
 out = os.path.join(tempfile.gettempdir(), "bill-audit-sample-report.md")
 open(out, "w").write(rep)
 print("All checks passed. Sample report:", out)

@@ -162,10 +162,16 @@ class Unit:
     in_title: str = ""
     in_summary: str = ""
     score: int = 0
+    parts: list = field(default_factory=list)   # top-level subsections: dicts enum, header, text, page
+    amends: list = field(default_factory=list)  # "Food Security Act of 1985 sec. 1231 (CRP)"
 
 
 def tag(el) -> str:
     return el.tag.split("}")[-1] if isinstance(el.tag, str) else ""
+
+
+BLOCK_TAGS = {"enum", "header", "text", "subsection", "paragraph", "subparagraph", "clause", "subclause", "item",
+              "subitem", "quoted-block", "section", "continuation-text", "toc-entry"}
 
 
 def text_of(el, skip_quoted=False) -> str:
@@ -173,6 +179,8 @@ def text_of(el, skip_quoted=False) -> str:
 
     def walk(e):
         t = tag(e)
+        if t in BLOCK_TAGS:  # keep "(a) In general Section 1231" apart, not "(a)In generalSection 1231"
+            parts.append(" ")
         if skip_quoted and t in ("quoted-block", "quote"):
             parts.append(" [quoted text] ")
             if e.tail:
@@ -212,6 +220,16 @@ def label(el) -> str:
     return f"{tag(el).title()} {e} {('(' + h + ')') if h else ''}".strip()
 
 
+def subsections_of(sec) -> list:
+    """The section's own top-level subsections (not ones inside quoted law), for splitting long sections."""
+    out = []
+    for c in sec:
+        if tag(c) == "subsection":
+            e = (c.findtext("enum") or "").strip()
+            out.append({"enum": e.strip("()"), "header": (c.findtext("header") or "").strip(), "text": text_of(c)})
+    return out
+
+
 def parse_bill(xml_text: str):
     root = ET.fromstring(xml_text)
     meta = {
@@ -240,7 +258,8 @@ def parse_bill(xml_text: str):
                 units.append(Unit(enum=(c.findtext("enum") or "").strip().rstrip("."),
                                   header=(c.findtext("header") or "").strip(),
                                   path=" > ".join(path), text=text_of(c),
-                                  own_text=text_of(c, skip_quoted=True), cites=cites_of(c)))
+                                  own_text=text_of(c, skip_quoted=True), cites=cites_of(c),
+                                  parts=subsections_of(c)))
             elif t in CONTAINERS:
                 walk(c, path + [label(c)])
             elif t in APPROPS:
@@ -321,6 +340,184 @@ def parse_text(raw: str):
     meta["word_count"] = pos
     meta["word_count_all"] = len(t.split())
     return meta, units
+
+
+# --------------------------------------------------------------------------
+# Programs: plain names -> the law and sections the bill amends
+# --------------------------------------------------------------------------
+# Each entry: name, plain words people use (matched in questions), the law and section range
+# that holds the program (None = any section of that law), and words the bill text itself uses.
+# A bill section that amends a listed law and section gets the program name in its "amends" tag.
+PROGRAMS = [
+    ("CRP", ["crp", "conservation reserve"], [("Food Security Act of 1985", "1231", "1235A")],
+     ["conservation reserve"]),
+    ("PLC", ["plc", "price loss coverage"], [("Agricultural Act of 2014", "1116", "1116")], ["price loss coverage"]),
+    ("ARC", ["arc", "agriculture risk coverage"], [("Agricultural Act of 2014", "1117", "1117")],
+     ["agriculture risk coverage"]),
+    ("Base acres", ["base acres", "base acre"], [("Agricultural Act of 2014", "1112", "1112")], ["base acres"]),
+    ("Marketing loans", ["marketing loan", "marketing loans", "marketing assistance loan", "ldp", "loan deficiency"],
+     [("Agricultural Act of 2014", "1201", "1210")], ["marketing assistance loan", "loan deficiency payment"]),
+    ("Dairy Margin Coverage", ["dmc", "dairy margin"], [("Agricultural Act of 2014", "1401", "1410")],
+     ["dairy margin coverage"]),
+    ("Livestock and tree disaster programs", ["lip", "lfp", "elap", "tap", "livestock indemnity", "livestock forage",
+                                               "tree assistance", "disaster"],
+     [("Agricultural Act of 2014", "1501", "1501")], ["livestock indemnity", "livestock forage", "tree assistance"]),
+    ("FSA farm ownership loans", ["fsa loan", "fsa loans", "farm loan", "farm loans", "farm ownership",
+                                  "ownership loan", "real estate loan", "land loan"],
+     [("Consolidated Farm and Rural Development Act", ["302", "303", "304", "305", "310E"], None)],
+     ["farm ownership loan", "real estate loan"]),
+    ("FSA operating loans", ["fsa loan", "fsa loans", "farm loan", "farm loans", "operating loan", "operating loans"],
+     [("Consolidated Farm and Rural Development Act", "311", "320")], ["operating loan"]),
+    ("FSA emergency loans", ["fsa loan", "fsa loans", "farm loan", "farm loans", "emergency loan", "emergency loans"],
+     [("Consolidated Farm and Rural Development Act", "321", "330")], ["emergency loan"]),
+    ("EQIP", ["eqip", "environmental quality incentives"], [("Food Security Act of 1985", "1240", "1240H")],
+     ["environmental quality incentives"]),
+    ("CSP", ["csp", "conservation stewardship"], [("Food Security Act of 1985", "1240I", "1240L")],
+     ["conservation stewardship"]),
+    ("ACEP", ["acep", "agricultural conservation easement"], [("Food Security Act of 1985", "1265", "1265D")],
+     ["agricultural conservation easement"]),
+    ("RCPP", ["rcpp", "regional conservation partnership"], [("Food Security Act of 1985", "1271", "1271F")],
+     ["regional conservation partnership"]),
+    ("SNAP", ["snap", "food stamp", "food stamps", "supplemental nutrition"], [("Food and Nutrition Act of 2008", None, None)],
+     ["supplemental nutrition assistance"]),
+    ("Crop insurance", ["crop insurance", "fcic", "rma", "insurance"], [("Federal Crop Insurance Act", None, None)],
+     ["crop insurance"]),
+    ("STAX", ["stax", "stacked income"], [("Federal Crop Insurance Act", "508B", "508B")], ["stacked income protection"]),
+    ("NAP", ["nap", "noninsured"], [("Federal Agriculture Improvement and Reform Act of 1996", "196", "196")],
+     ["noninsured crop"]),
+    ("REAP", ["reap", "rural energy for america"], [("Farm Security and Rural Investment Act of 2002", "9007", "9007")],
+     ["rural energy for america"]),
+]
+
+SPLIT_WORDS = 4000  # sections longer than this are also stored as their top-level subsections
+
+_REF_RX = re.compile(
+    r"(?:(?<![A-Za-z])[Ss]|S)ections? (\d+[A-Za-z]*(?:\([^)\s]*\))*(?:(?:,|, and| and| or| through) \d+[A-Za-z]*(?:\([^)\s]*\))*)*) "
+    r"of (?:the )?([A-Z][A-Za-z0-9 ,.'\-]*?(?:Act|Code)(?: of \d{4})?)(?=[\s(,;.]|$)")
+_AMENDED_RX = re.compile(r"^(?:\s*\((?:[^()]|\([^()]*\))*\))?\s*(?:,[^.;]{0,80},)?\s*(?:is|are)\s+(?:further\s+)?"
+                         r"(?:amended|repealed)")
+
+
+def sec_key(n: str):
+    m = re.match(r"(\d+)([A-Za-z]*)", n or "")
+    return (int(m.group(1)), m.group(2).upper()) if m else (0, "")
+
+
+def programs_for(law: str, sec: str) -> list:
+    out = []
+    for name, _aliases, refs, _words in PROGRAMS:
+        for rlaw, lo, hi in refs:
+            if law.lower() != rlaw.lower():
+                continue
+            if isinstance(lo, (list, tuple)):
+                ok = sec.upper() in [x.upper() for x in lo]
+            else:
+                ok = lo is None or sec_key(lo) <= sec_key(sec) <= sec_key(hi)
+            if ok and name not in out:
+                out.append(name)
+    return out
+
+
+_LEAD_RX = re.compile(r"(?:(?<![A-Za-z])[Tt]|T)he ([A-Z][A-Za-z0-9 ,.'\-]*?(?:Act|Code)(?: of \d{4})?)"
+                      r"\s*(?:\((?:[^()]|\([^()]*\))*\))?\s*is (?:further )?amended")
+_IN_SEC_RX = re.compile(r"(?<![A-Za-z])in sections? (\d+[A-Za-z]*)(?![.\d])(?![^ ]* of )")
+
+
+def find_refs(text: str):
+    """(law, section, amended?) for each 'section N of the X Act' in the text, and for each
+    'in section N' under a lead line 'The X Act (...) is amended'."""
+    text = text or ""
+    out = []
+    for m in _REF_RX.finditer(text):
+        law = re.sub(r"\s+", " ", m.group(2)).strip()
+        amended = bool(_AMENDED_RX.match(text[m.end(): m.end() + 160]))
+        for n in re.findall(r"(?:^|[ ,])(\d+[A-Za-z]*)", m.group(1)):
+            out.append((law, n, amended))
+    leads = list(_LEAD_RX.finditer(text))
+    for i, m in enumerate(leads):
+        law = re.sub(r"\s+", " ", m.group(1)).strip()
+        end = leads[i + 1].start() if i + 1 < len(leads) else len(text)
+        for n in _IN_SEC_RX.findall(text[m.end(): end]):
+            if (law, n, True) not in out:
+                out.append((law, n, True))
+    return out
+
+
+def tag_amends(units) -> None:
+    """Add 'amends' tags: which law and section each bill section changes, with the program name."""
+    for u in units:
+        tags = []
+        for law, n, amended in find_refs(u.own_text or u.text):
+            if not amended:
+                continue
+            progs = programs_for(law, n)
+            t = f"{law} sec. {n}" + (f" ({', '.join(progs)})" if progs else "")
+            if t not in tags:
+                tags.append(t)
+        u.amends = tags
+
+
+def map_part_pages(units, pages) -> None:
+    """Page where each subsection of a long section starts, read from the PDF; else the section's first page."""
+    if not pages:
+        return
+    npages = [norm(p) for p in pages]
+    for i, u in enumerate(units):
+        if u.words <= SPLIT_WORDS or not u.parts or not u.page:
+            continue
+        end = next((v.page for v in units[i + 1:] if v.page), len(pages))
+        cur = u.page - 1
+        for part in u.parts:
+            head = " ".join(norm(part["header"]).split()[:3])
+            pat = rf"\b{re.escape(part['enum'].upper())} {re.escape(head)}\b" if head else None
+            found = None
+            if pat:
+                for j in range(cur, min(end, len(npages))):
+                    if re.search(pat, npages[j]):
+                        found = j
+                        break
+            if found is not None:
+                cur = found
+            part["page"] = cur + 1
+
+
+def section_rows(units) -> list:
+    """Rows for <report>-sections.jsonl. Long sections also get one row per top-level subsection."""
+    rows = []
+    for u in units:
+        programs = _programs_of(u.amends)
+        row = {"label": sec_label(u), "enum": u.enum, "header": u.header, "path": u.path, "page": u.page,
+               "words": u.words, "amends": u.amends, "programs": programs, "text": u.text}
+        split = u.words > SPLIT_WORDS and len(u.parts) > 1
+        if split:
+            row["parts"] = [f"{sec_label(u)}({p['enum']})" for p in u.parts]
+        rows.append(row)
+        if split:
+            for p in u.parts:
+                ptxt = p["text"]
+                ptags = [t for t in u.amends if _tag_in(t, ptxt)]
+                rows.append({"label": f"{sec_label(u)}({p['enum']})", "enum": f"{u.enum}({p['enum']})",
+                             "header": f"{u.header}: {p['header']}" if p["header"] else u.header,
+                             "path": u.path, "page": p.get("page") or u.page, "words": len(ptxt.split()),
+                             "amends": ptags, "programs": _programs_of(ptags),
+                             "part_of": sec_label(u), "text": ptxt})
+    return rows
+
+
+def _programs_of(tags) -> list:
+    out = []
+    for t in tags:
+        m = re.search(r"\(([^)]*)\)$", t)
+        for name in (m.group(1).split(", ") if m else []):
+            if name not in out:
+                out.append(name)
+    return out
+
+
+def _tag_in(tag_text: str, text: str) -> bool:
+    law, rest = tag_text.split(" sec. ", 1)
+    n = rest.split(" ")[0]
+    return any(l == law and s == n for l, s, _ in find_refs(text))
 
 # --------------------------------------------------------------------------
 # Page mapping from PDF
@@ -897,6 +1094,7 @@ def cmd_review(a):
     if pdf_path and not (a.xml or a.text):
         os.unlink(pdf_path)
     map_pages(units, pages)
+    map_part_pages(units, pages)
     compared_to = None
     if a.compare_xml:
         _, old_units = parse_bill(open(a.compare_xml, encoding="utf-8").read())
@@ -921,6 +1119,7 @@ def cmd_review(a):
         related = fetch_related(a.congress, a.type.lower(), a.number)
         match_related(units, related)
     analyze(meta, units, summary_text)
+    tag_amends(units)
     tracking = ""
     if a.track:
         if a.congress and a.type and a.number:
@@ -935,14 +1134,14 @@ def cmd_review(a):
         fh.write(report)
     if a.json:
         with open(os.path.splitext(out)[0] + ".json", "w", encoding="utf-8") as fh:
-            json.dump({"meta": meta, "units": [{k: v for k, v in u.__dict__.items() if k not in ("text",)} for u in units]},
+            json.dump({"meta": meta, "units": [{k: v for k, v in u.__dict__.items() if k not in ("text", "parts")}
+                                               for u in units]},
                       fh, indent=1, default=str)
     if a.sections:
         # Full text of every section, one JSON object per line, for the search command.
         with open(os.path.splitext(out)[0] + "-sections.jsonl", "w", encoding="utf-8") as fh:
-            for u in units:
-                fh.write(json.dumps({"label": sec_label(u), "enum": u.enum, "header": u.header, "path": u.path,
-                                     "page": u.page, "words": u.words, "text": u.text}, ensure_ascii=False) + "\n")
+            for row in section_rows(units):
+                fh.write(json.dumps(row, ensure_ascii=False) + "\n")
     flagged = top_units(units)
     read_words = sum(len(u.text.split()) for u in flagged)
     print(f"Reading size: {read_words:,} words in {len(flagged)} flagged sections "
@@ -966,39 +1165,77 @@ that the their there these this to was what when where which who why will with w
 section sections act say says said tell show""".split())
 
 
+def query_programs(q: str) -> list:
+    """Programs whose plain names appear in the question."""
+    q = " " + re.sub(r"[^a-z0-9]+", " ", q.lower()) + " "
+    return [pr for pr in PROGRAMS if any(f" {al} " in q for al in pr[1])]
+
+
+def program_note(pr) -> str:
+    name, _al, refs, words = pr
+    def span(lo, hi):
+        if lo is None:
+            return "(any section)"
+        if isinstance(lo, (list, tuple)):
+            return "secs. " + ", ".join(lo)
+        return f"sec. {lo}" + (f"-{hi}" if hi != lo else "")
+    where = "; ".join(f"{law} {span(lo, hi)}" for law, lo, hi in refs)
+    return f"{name} = {where}; bill wording: " + ", ".join(f'"{w}"' for w in words)
+
+
+def load_rows(path):
+    return [json.loads(line) for line in open(path, encoding="utf-8") if line.strip()]
+
+
 def cmd_search(a):
     """Find the sections that match a question, and print only those, up to a word limit."""
-    rows = [json.loads(line) for line in open(a.sections_file, encoding="utf-8") if line.strip()]
+    rows = load_rows(a.sections_file)
     q = a.query.lower()
-    terms = [t for t in re.findall(r"[a-z0-9][a-z0-9\-]+", q) if t not in STOPWORDS]
+    progs = query_programs(a.query)
+    aliases = {al for pr in progs for al in pr[1]}
+    terms = [t for t in re.findall(r"[a-z0-9][a-z0-9\-]+", q) if t not in STOPWORDS and t not in aliases]
     phrases = [p.strip() for p in re.findall(r'"([^"]+)"', a.query.lower())]
+    phrases += [w for pr in progs for w in pr[3] if w not in phrases]
+    prog_names = {pr[0] for pr in progs}
     if not terms and not phrases:
         print("No search words left after dropping common words.", file=sys.stderr)
         raise SystemExit(2)
     scored = []
     for r in rows:
-        head, body = (r["header"] or "").lower(), (r["text"] or "").lower()
+        if r.get("parts"):  # long section: search its subsections instead
+            continue
+        head = ((r["header"] or "") + " " + " ".join(r.get("amends") or [])).lower()
+        body = (r["text"] or "").lower()
         if "table of contents" in head and not a.include_toc:
             continue
         hits = {t: len(re.findall(r"\b" + re.escape(t), body)) + 3 * len(re.findall(r"\b" + re.escape(t), head))
                 for t in terms}
         matched = sum(1 for v in hits.values() if v)
         score = matched * 25 + sum(min(v, 10) for v in hits.values())
-        score += sum(25 for p in phrases if p in body or p in head)
-        if score and (matched >= a.min_terms or any(p in body or p in head for p in phrases)):
-            scored.append((score, r, hits))
+        phrase_hit = [p for p in phrases if p in body or p in head]
+        score += 25 * len(phrase_hit)
+        prog_hit = sorted(prog_names & set(r.get("programs") or []))
+        score += 60 * len(prog_hit)
+        if score and (matched >= a.min_terms or phrase_hit or prog_hit):
+            scored.append((score, r, hits, prog_hit))
     scored.sort(key=lambda x: -x[0])
     scored = scored[: a.limit]
-    print(f"# Search: {a.query}\n\nWords searched: {', '.join(terms + phrases)}. "
-          f"{len(scored)} matching sections (of {len(rows)}).\n")
-    for score, r, hits in scored:
+    print(f"# Search: {a.query}\n")
+    for pr in progs:
+        n = sum(1 for r in rows if not r.get("part_of") and pr[0] in (r.get("programs") or []))
+        print(f"Program: {program_note(pr)}. "
+              + (f"{n} section(s) of this bill amend it." if n else "No section of this bill amends it."))
+    print(f"\nWords searched: {', '.join(terms + phrases) or '-'}. {len(scored)} matching sections (of {len(rows)}).\n")
+    for score, r, hits, prog_hit in scored:
         top = ", ".join(f"{t} {n}" for t, n in hits.items() if n)
-        print(f"- {r['label']}, page {r['page'] or '-'}: {r['header']} ({r['words']:,} words; {r['path'] or 'no title'}; hits: {top})")
+        why = "; ".join(x for x in (f"amends {', '.join(prog_hit)}" if prog_hit else "", f"hits: {top}" if top else "") if x)
+        print(f"- {r['label']}, page {r['page'] or '-'}: {r['header']} ({r['words']:,} words; "
+              f"{r['path'] or 'no title'}; {why or 'wording match'})")
     if a.list_only:
         return
     print()
     used = 0
-    for score, r, hits in scored:
+    for score, r, hits, prog_hit in scored:
         w = len(r["text"].split())
         if used + w > a.max_words:
             left = a.max_words - used
@@ -1013,6 +1250,33 @@ def cmd_search(a):
         used += w
         print(f"## {r['label']}, page {r['page'] or '-'}: {r['header']}\n\n{text}\n")
     print(f"Reading size: {used:,} words (limit {a.max_words:,})", file=sys.stderr)
+
+
+def cmd_show(a):
+    """Print one whole section (or one subsection of a long section), up to the word limit."""
+    rows = load_rows(a.sections_file)
+    want = re.sub(r"^(sec(tion)?\.?\s*)", "", a.section.strip(), flags=re.I).replace(" ", "")
+    r = next((x for x in rows if x["enum"].replace(" ", "") == want), None)
+    if r is None:
+        print(f"No section {a.section} in {a.sections_file}.", file=sys.stderr)
+        raise SystemExit(2)
+    amends = "; ".join(r.get("amends") or []) or "-"
+    print(f"## {r['label']}, page {r['page'] or '-'}: {r['header']}\n\n{r['path'] or 'no title'}. "
+          f"{r['words']:,} words. Amends: {amends}\n")
+    if r["words"] > a.max_words:
+        parts = [x for x in rows if x.get("part_of") == r["label"]]
+        if parts:
+            print(f"Over the {a.max_words:,}-word limit. Its subsections:\n")
+            for x in parts:
+                print(f"- {x['label']}, page {x['page'] or '-'}: {x['header']} ({x['words']:,} words)")
+            print(f"\nShow one: bill_audit.py show {a.sections_file} '{parts[0]['enum']}'", file=sys.stderr)
+        else:
+            print(" ".join(r["text"].split()[: a.max_words]) + " [cut at the word limit]\n")
+        print(f"GATE: {r['label']} is {r['words']:,} words, over the {a.max_words:,}-word limit. "
+              "Read it by subsection, or ask Kent before raising --max-words.", file=sys.stderr)
+        raise SystemExit(4)
+    print(r["text"] + "\n")
+    print(f"Reading size: {r['words']:,} words (limit {a.max_words:,})", file=sys.stderr)
 
 
 def cmd_find(a):
@@ -1070,6 +1334,11 @@ def main(argv=None):
     q.add_argument("--include-toc", action="store_true", help="also search the table of contents section")
     q.add_argument("--list-only", action="store_true", help="list matching sections without their text")
     q.set_defaults(func=cmd_search)
+    sh = sub.add_parser("show", help="Print one whole section, e.g. 2101, or one subsection of a long one, e.g. 2701(a)")
+    sh.add_argument("sections_file")
+    sh.add_argument("section", help="section number as the bill gives it: 2101, Sec. 2101, 2701(a)")
+    sh.add_argument("--max-words", type=int, default=4000, help="usage gate on text printed (default 4,000 words)")
+    sh.set_defaults(func=cmd_show)
     f = sub.add_parser("find", help="List recent bills or laws from Congress.gov")
     f.add_argument("congress", type=int)
     f.add_argument("--type")
